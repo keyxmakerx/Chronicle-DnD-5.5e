@@ -12,7 +12,7 @@
 - **Encounter totals**: a panel in the encounter builder that sums the fight: the heroes and their levels, and the creatures and their XP (from each monster page's challenge rating, using the SRD 5.1 table). Type the XP your party takes on comfortably once per campaign, and every encounter's bar fills against it. The panel never labels a fight easy or deadly, and lists a figure a page doesn't give as not counted.
 - **Shop checks**: haggling (Charisma) and looking closer (Wisdom) in a Chronicle shop roll a d20 against DC 10, 15 or 20.
 - **Relation types**: ally, enemy, patron, leader, mentor, worships, created and owns (with quantity and equipped details).
-- **Reference data**: all nine species, all twelve classes and the four backgrounds of the SRD 5.2, so the hero builder offers a species, class and background step. All fifteen conditions. Spells, monsters and magic items are a small starter sample from the SRD 5.1 that shows the format; they are not a rules reference.
+- **Reference data**: all nine species, all twelve classes and the four backgrounds of the SRD 5.2, so the hero builder offers a species, class and background step. All fifteen conditions. Spells, monsters and magic items are a small starter sample from the SRD 5.1 that shows the format; they are not a rules reference. Players never see the monster entries: only the DM and co-DMs can open or search them.
 
 ### Foundry VTT sync
 

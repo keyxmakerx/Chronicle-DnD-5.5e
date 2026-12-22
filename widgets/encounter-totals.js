@@ -26,8 +26,8 @@ var EncounterTotals = (function () {
   // The largest party number the panel stores; anything above is a typo.
   var MAX_HANDLES = 10000000;
 
-  // Experience Points by Challenge Rating, from the SRD 5.1 (Open Game
-  // License v1.0a). CR 0 is 10 XP for a creature with an attack and 0 for one
+  // Experience Points by Challenge Rating, from the SRD 5.1 (CC-BY-4.0, see
+  // LICENSE). CR 0 is 10 XP for a creature with an attack and 0 for one
   // without; the table gives both, so the page's own "(0 XP)" wins when it
   // says so, and 10 is used otherwise.
   var XP_BY_CR = {

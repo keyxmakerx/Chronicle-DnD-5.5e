@@ -204,6 +204,8 @@
       "description": "The fight's totals in the encounter builder: heroes and levels, creatures and XP, and a bar against the XP the DM says the party handles. Chronicle loads it itself; there is nothing to place.",
       "icon": "fa-scale-balanced",
       "script_file": "widgets/encounter-totals.js",
+      "on_sight": true,
+      "loads_with": ["encounters"],
       "host_mounted": true,
       "config": []
     }

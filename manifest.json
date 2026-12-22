@@ -30,6 +30,7 @@
       "slug": "monsters",
       "name": "Monsters",
       "icon": "fa-skull",
+      "director": true,
       "fields": [
         { "key": "cr", "label": "CR", "type": "string" },
         { "key": "type", "label": "Type", "type": "string" },

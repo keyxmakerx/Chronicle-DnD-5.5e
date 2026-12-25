@@ -187,8 +187,9 @@
       "category": "character",
       "foundry_actor_type": "character",
       "fields": [
-        { "key": "race", "label": "Species", "type": "string", "foundry_collection": "items", "foundry_item_type": ["race"], "foundry_item_single": true },
-        { "key": "class", "label": "Class", "type": "string" },
+        { "key": "race", "label": "Species", "type": "string", "foundry_collection": "items", "foundry_item_type": ["race"], "foundry_item_single": true, "creator": { "needed": true } },
+        { "key": "class", "label": "Class", "type": "string", "creator": { "needed": true } },
+        { "key": "subclass", "label": "Subclass", "type": "string", "creator": { "at": 3, "from": { "step": "class", "property": "subclasses" } } },
         { "key": "level", "label": "Level", "type": "number", "foundry_path": "system.details.level", "foundry_writable": false },
         { "key": "alignment", "label": "Alignment", "type": "string" },
         { "key": "str", "label": "Strength", "type": "number", "foundry_path": "system.abilities.str.value" },
@@ -207,9 +208,49 @@
         { "key": "ep", "label": "Electrum (ep)", "type": "number", "foundry_path": "system.currency.ep" },
         { "key": "gp", "label": "Gold (gp)", "type": "number", "foundry_path": "system.currency.gp" },
         { "key": "pp", "label": "Platinum (pp)", "type": "number", "foundry_path": "system.currency.pp" },
-        { "key": "background", "label": "Background", "type": "string", "foundry_collection": "items", "foundry_item_type": ["background"], "foundry_item_single": true },
+        { "key": "background", "label": "Background", "type": "string", "foundry_collection": "items", "foundry_item_type": ["background"], "foundry_item_single": true, "creator": { "needed": true } },
+        { "key": "features_json", "label": "Features", "type": "string", "json_list": true, "format": "A JSON list as text, one entry per feature: its name, or an object with `name`, `description` and `level`" },
         { "key": "player_name", "label": "Player Name", "type": "string" }
-      ]
+      ],
+      "creator_order": ["class", "background", "race"],
+      "creator_numbers": {
+        "modifier": { "base": 10, "per": 2 },
+        "characteristics": {
+          "label": "Ability scores", "step": "class",
+          "fields": ["str", "dex", "con", "int", "wis", "cha"],
+          "arrays_property": "ability_arrays",
+          "raises": { "step": "background", "property": "ability_scores", "spreads": ["2, 1", "1, 1, 1"], "max": 20 }
+        },
+        "sums": [
+          { "fields": ["hp_max", "hp_current"], "parts": [
+            { "step": "class", "property": "hit_die_max" },
+            { "step": "race", "property": "hit_points_per_level" },
+            { "modifier_of": "con" }
+          ] },
+          { "fields": ["ac"], "parts": [{ "value": 10 }, { "modifier_of": "dex" }] },
+          { "fields": ["proficiency_bonus"], "parts": [{ "value": 2 }] }
+        ],
+        "figures": [
+          { "label": "Hit Points", "field": "hp_max" },
+          { "label": "Armor Class", "field": "ac" },
+          { "label": "Speed", "step": "race", "property": "speed" },
+          { "label": "Size", "step": "race", "property": "size_category" }
+        ],
+        "levels": {
+          "max": 20,
+          "parts": [
+            { "field": "hp_max", "step": "class", "property": "hit_die_average", "from": 2 },
+            { "field": "hp_max", "modifier_of": "con", "from": 2 },
+            { "field": "hp_max", "step": "race", "property": "hit_points_per_level", "from": 2 },
+            { "field": "proficiency_bonus", "by": 1, "at": [5, 9, 13, 17] }
+          ],
+          "feature_kinds": ["feature", "ability score"],
+          "follow": [
+            { "field": "hp_max", "of": "con", "modifier": true, "per_level": true },
+            { "field": "hp_current", "of": "hp_max" }
+          ]
+        }
+      }
     },
     {
       "slug": "dnd5e-monster",
@@ -312,6 +353,13 @@
       }
     }
   ],
+  "creator_features": {
+    "file": "class-features.json",
+    "field": "features_json",
+    "class_field": "class",
+    "subclass_field": "subclass",
+    "kinds": ["feature", "feat"]
+  },
   "shop_tests": {
     "dice": "1d20",
     "style": "dc",

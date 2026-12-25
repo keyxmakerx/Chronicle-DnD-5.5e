@@ -68,8 +68,9 @@ test('a list has its plain twin, and a category field that draws it', () => {
     const keys = new Set(c.fields.map((f) => f.key));
     for (const x of data[c.slug]) {
       for (const [k, v] of Object.entries(x.properties)) {
-        // The class table's numbers are for code; its `levels` twin is for reading.
-        if (!Array.isArray(v) || k === 'level_table') continue;
+        // The class table's numbers and a feature's raises are for code; the
+        // table's `levels` twin and the feature's words are for reading.
+        if (!Array.isArray(v) || k === 'level_table' || k === 'increases') continue;
         assert.equal(typeof x.properties[k + '_display'], 'string', `${c.slug}/${x.id} ${k}`);
         assert.ok(keys.has(k + '_display'), `${c.slug} has no field for ${k}`);
       }

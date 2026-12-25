@@ -41,6 +41,13 @@ test('spells and weapons travel both ways by name; skills and conditions keep Fo
   assert.deepEqual([field('foundry_skills_json').foundry_path, field('foundry_skills_json').foundry_writable], ['system.skills', false]);
 });
 
+test('a spell or weapon sync adds is ready to use, and comes from the 2024 rules', () => {
+  // A cantrip is level 0 and needs no preparing.
+  assert.deepEqual(field('spells_json').foundry_item_added, { 'system.prepared': { value: 1, when: 'system.level' } });
+  assert.deepEqual(field('weapons_json').foundry_item_added, { 'system.equipped': { value: true } });
+  assert.deepEqual(manifest.foundry_item_prefer, { 'system.source.rules': '2024' });
+});
+
 const monster = manifest.entity_presets.find((p) => p.slug === 'dnd5e-monster');
 const monsterField = (key) => monster.fields.find((f) => f.key === key);
 

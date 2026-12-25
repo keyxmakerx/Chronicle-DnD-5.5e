@@ -255,8 +255,16 @@ var DndHeroSheet = (function () {
     var only = /Martial weapons that have the ([^.]*?) propert/.exec(t);
     return !only || only[1].split(/,| or | and /).some(function (w) { return w.trim() && new RegExp('\\b' + w.trim() + '\\b').test(properties); });
   }
+  // A renamed weapon is known by its base, which Foundry writes with no
+  // spaces ("lightcrossbow").
+  function weaponEntry(w, refs) {
+    function tight(s) { return key(s).replace(/[\s-]/g, ''); }
+    var named = refs.equipment[key(w.name)], base = tight(w.base || '');
+    if (named || !base) return named;
+    return refs.equipment[Object.keys(refs.equipment).filter(function (k) { return tight(k) === base; })[0]];
+  }
   function weaponLine(w, fields, refs) {
-    var e = refs.equipment[key(w.name)] || refs.equipment[key(String(w.base || '').replace(/-/g, ' '))], p = props(e);
+    var e = weaponEntry(w, refs), p = props(e);
     if (!p.damage) return { name: w.name, figures: '', sub: 'Weapon', text: (e && e.description) || w.description || '' };
     var str = modOf(fields, 'str'), dex = modOf(fields, 'dex'), list = String(p.weapon_properties || ''), kind = String(p.kind || '');
     var ranged = /Ranged/.test(kind), monk = classRow(refs, fields).martial_arts;

@@ -34,6 +34,10 @@ test('a monk uses the better score and its own die; a fighter is trained with ev
   const f = { class: 'Fighter', level: 1, str: 17, dex: 14 };
   assert.equal(S.weaponLine({ name: 'Longsword' }, f, refs).figures, '+5 · 1d8+3 slashing');
   assert.equal(S.weaponLine({ name: 'Old Family Blade', base: 'longsword', bonus: 1 }, f, refs).figures, '+6 · 1d8+4 slashing', 'a named weapon Foundry says is a longsword +1');
+  for (const [base, dice] of [['lightcrossbow', '1d8'], ['handcrossbow', '1d6'], ['heavycrossbow', '1d10'], ['lighthammer', '1d4'], ['warpick', '1d8'], ['light-crossbow', '1d8']]) {
+    assert.match(S.weaponLine({ name: 'Old Family Heirloom', base }, f, refs).figures, new RegExp(`\\b${dice}\\b`), `renamed, Foundry base ${base}`);
+  }
+  assert.equal(S.weaponLine({ name: 'Mystery', base: '' }, f, refs).figures, '');
   assert.equal(S.weaponLine({ name: 'Longsword' }, { ...f, class: 'Wizard' }, refs).figures, '+3 · 1d8+3 slashing', 'no proficiency');
   assert.equal(S.weaponLine({ name: 'Moon Spoon' }, f, refs).figures, '', 'nothing is invented');
 });

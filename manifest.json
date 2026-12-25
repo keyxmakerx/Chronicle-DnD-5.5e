@@ -8,6 +8,7 @@
   "api_version": "1",
   "status": "available",
   "foundry_system_id": "dnd5e",
+  "foundry_item_prefer": { "system.source.rules": "2024" },
   "terms": {
     "gm": "DM"
   },
@@ -224,8 +225,8 @@
         { "key": "skills_json", "label": "Skills", "type": "string", "json_list": true, "format": "A JSON list as text of the skills the hero is trained in, by name, e.g. [\"Arcana\", \"Sleight of Hand\"]" },
         { "key": "expertise_json", "label": "Expertise", "type": "string", "json_list": true, "format": "A JSON list as text of the skills the hero has Expertise in, by name; each is also in the skills list", "play": { "edit": "owner", "kind": "names" } },
         { "key": "foundry_skills_json", "label": "Skills from Foundry", "type": "string", "foundry_path": "system.skills", "foundry_writable": false },
-        { "key": "spells_json", "label": "Spells", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's cantrips and prepared spells: a name, or an object with `name`, `level` and `prepared`", "foundry_collection": "items", "foundry_item_type": ["spell"], "foundry_item_fields": { "name": "name", "level": "system.level", "prepared": "system.prepared" }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
-        { "key": "weapons_json", "label": "Weapons", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's weapons: a name, or an object with `name`, `equipped`, `base` and `bonus`", "foundry_collection": "items", "foundry_item_type": ["weapon"], "foundry_item_fields": { "name": "name", "equipped": "system.equipped", "base": "system.type.baseItem", "bonus": "system.magicalBonus" }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
+        { "key": "spells_json", "label": "Spells", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's cantrips and prepared spells: a name, or an object with `name`, `level` and `prepared`", "foundry_collection": "items", "foundry_item_type": ["spell"], "foundry_item_fields": { "name": "name", "level": "system.level", "prepared": "system.prepared" }, "foundry_item_added": { "system.prepared": { "value": 1, "when": "system.level" } }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
+        { "key": "weapons_json", "label": "Weapons", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's weapons: a name, or an object with `name`, `equipped`, `base` and `bonus`", "foundry_collection": "items", "foundry_item_type": ["weapon"], "foundry_item_fields": { "name": "name", "equipped": "system.equipped", "base": "system.type.baseItem", "bonus": "system.magicalBonus" }, "foundry_item_added": { "system.equipped": { "value": true } }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
         { "key": "conditions_json", "label": "Conditions", "type": "string", "json_list": true, "format": "A JSON list as text of condition ids, e.g. [\"poisoned\", \"prone\"]", "foundry_path": "statuses", "foundry_writable": false, "play": { "edit": "owner", "kind": "conditions", "options": ["blinded", "charmed", "deafened", "exhaustion", "frightened", "grappled", "incapacitated", "invisible", "paralyzed", "petrified", "poisoned", "prone", "restrained", "stunned", "unconscious"], "to_foundry": true } },
         { "key": "player_name", "label": "Player Name", "type": "string" }
       ],

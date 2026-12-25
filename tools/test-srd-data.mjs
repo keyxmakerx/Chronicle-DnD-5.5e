@@ -126,6 +126,34 @@ test('a monster’s saves are its modifier, with or without proficiency', () => 
   }
 });
 
+test('every action a Multiattack names is on the monster’s page, or is a spell it casts', () => {
+  const spells = new Set(data.spells.map((s) => s.name.toLowerCase()));
+  const bare = (n) => n.replace(/ \(.*/, '').toLowerCase();
+  let named = 0;
+  for (const m of data.monsters) {
+    const p = m.properties;
+    const has = new Set(['traits', 'actions', 'bonus_actions', 'reactions', 'legendary_actions'].flatMap((k) => (p[k] || []).map((a) => bare(a.name))));
+    const multi = (p.actions || []).find((a) => a.name.startsWith('Multiattack'));
+    if (!multi) continue;
+    // Capitalised words inside a sentence are names; the word that opens a sentence isn't.
+    for (const [phrase] of multi.description.matchAll(/(?<!^|\. )\b[A-Z][\w’'-]+(?: (?:(?:of|the|and) )*[A-Z][\w’'-]+)*/g)) {
+      const parts = has.has(phrase.toLowerCase()) ? [phrase] : phrase.split(' and ');
+      for (const n of parts.map((x) => x.toLowerCase())) {
+        named += 1;
+        const cast = multi.description.toLowerCase().includes(`cast ${n}`) && spells.has(n);
+        assert.ok(has.has(n) || cast, `${m.id}: Multiattack names ${n}`);
+      }
+    }
+  }
+  assert.ok(named > 200, `only ${named} names were read`);
+});
+
+test('no action is left inside the text of another', () => {
+  const glued = /[\w)] [A-Z][\w’'-]+(?: [A-Z][\w’'-]+)*(?: \([^)]*\))?\. (?:(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma) Saving Throw|(?:Melee|Ranged)[\w ]* Attack Roll):/;
+  for (const m of data.monsters) for (const k of ['traits', 'actions', 'bonus_actions', 'reactions', 'legendary_actions'])
+    for (const a of m.properties[k] || []) assert.ok(!glued.test(a.description), `${m.id} ${a.name}`);
+});
+
 test('spells give a level from 0 to 9, a school and the classes that cast them', () => {
   const classes = new Set(data.classes.map((c) => c.name));
   for (const { id, properties: p } of data.spells) {

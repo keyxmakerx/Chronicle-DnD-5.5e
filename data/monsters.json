@@ -5584,7 +5584,11 @@
         },
         {
           "name": "Spellcasting",
-          "description": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):\n\nAt Will: Detect Magic, Guiding Bolt (level 2 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Flame Strike, Zone of Truth Weakening Breath. Strength Saving Throw: DC 21, each creature that isn’t currently affected by this breath in a 60-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+          "description": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):\n\nAt Will: Detect Magic, Guiding Bolt (level 2 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Flame Strike, Zone of Truth"
+        },
+        {
+          "name": "Weakening Breath",
+          "description": "Strength Saving Throw: DC 21, each creature that isn’t currently affected by this breath in a 60-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
         }
       ],
       "legendary_actions": [
@@ -5604,7 +5608,7 @@
       "legendary_uses": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.",
       "group": "Gold Dragons",
       "traits_display": "Amphibious, Legendary Resistance (3/Day, or 4/Day in Lair)",
-      "actions_display": "Multiattack, Rend, Fire Breath (Recharge 5–6), Spellcasting",
+      "actions_display": "Multiattack, Rend, Fire Breath (Recharge 5–6), Spellcasting, Weakening Breath",
       "legendary_actions_display": "Banish, Guiding Light, Pounce"
     },
     "tags": [
@@ -5666,7 +5670,11 @@
         },
         {
           "name": "Spellcasting",
-          "description": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 24, +16 to hit with spell attacks):\n\nAt Will: Detect Magic, Guiding Bolt (level 4 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Flame Strike (level 6 version), Word of Recall, Zone of Truth Weakening Breath. Strength Saving Throw: DC 24, each creature that isn’t currently affected by this breath in a 90-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 5 (1d10) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+          "description": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 24, +16 to hit with spell attacks):\n\nAt Will: Detect Magic, Guiding Bolt (level 4 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Flame Strike (level 6 version), Word of Recall, Zone of Truth"
+        },
+        {
+          "name": "Weakening Breath",
+          "description": "Strength Saving Throw: DC 24, each creature that isn’t currently affected by this breath in a 90-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 5 (1d10) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
         }
       ],
       "legendary_actions": [
@@ -5686,7 +5694,7 @@
       "legendary_uses": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.",
       "group": "Gold Dragons",
       "traits_display": "Amphibious, Legendary Resistance (4/Day, or 5/Day in Lair)",
-      "actions_display": "Multiattack, Rend, Fire Breath (Recharge 5–6), Spellcasting",
+      "actions_display": "Multiattack, Rend, Fire Breath (Recharge 5–6), Spellcasting, Weakening Breath",
       "legendary_actions_display": "Banish, Guiding Light, Pounce"
     },
     "tags": [

@@ -1,5 +1,5 @@
 // Pins the encounter totals panel's maths: challenge rating to XP from the
-// SRD 5.1 table, missing figures said rather than guessed, and the bar against
+// SRD 5.2.1 table, missing figures said rather than guessed, and the bar against
 // the DM's own number with no difficulty word of its own.
 //
 //   node --test tools/*.mjs
@@ -13,7 +13,7 @@ const T = require('../widgets/encounter-totals.js');
 
 const ok = (fields) => ({ status: 'ok', entity: { fields_data: fields } });
 
-test('challenge ratings read through the SRD 5.1 table', () => {
+test('challenge ratings read through the SRD 5.2.1 table', () => {
   const cases = [
     ['1/4', '1/4', 50], ['0.25', '1/4', 50], ['.5', '1/2', 100], ['1/8', '1/8', 25],
     ['5', '5', 1800], [' 05 ', '5', 1800], ['CR 3', '3', 700], [30, '30', 155000],
@@ -27,7 +27,7 @@ test('challenge ratings read through the SRD 5.1 table', () => {
   }
 });
 
-test('the table is the SRD 5.1 one, every rating from 0 to 30', () => {
+test('the table is the SRD 5.2.1 one, every rating from 0 to 30', () => {
   assert.equal(Object.keys(T.XP_BY_CR).length, 34);
   assert.equal(T.XP_BY_CR['4'], 1100);
   assert.equal(T.XP_BY_CR['13'], 10000);

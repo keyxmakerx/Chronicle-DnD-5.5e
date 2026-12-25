@@ -2,24 +2,19 @@ This package has two parts.
 
 1. Reference content (data/*.json)
 
-This work includes material taken from the System Reference Document 5.1
-("SRD 5.1") by Wizards of the Coast LLC and available at
-https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is
-licensed under the Creative Commons Attribution 4.0 International License
-available at https://creativecommons.org/licenses/by/4.0/legalcode.
+This work includes material from the System Reference Document 5.2.1 (“SRD
+5.2.1”) by Wizards of the Coast LLC, available at
+https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative
+Commons Attribution 4.0 International License, available at
+https://creativecommons.org/licenses/by/4.0/legalcode.
 
-This work includes material from the System Reference Document 5.2 ("SRD 5.2")
-by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The
-SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International
-License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
-
-data/races.json, data/classes.json and data/backgrounds.json come from the
-SRD 5.2; the other files in data/ come from the SRD 5.1.
+Changes: the text was split into entries and laid out as data. The summaries
+and short introductions of the species, classes and backgrounds are this
+package's own (part 2).
 
 2. This package's own work (widgets/, tools/, manifest.json, README.md)
 
 Copyright (c) Chronicle Team. Licensed under the Creative Commons Attribution
 4.0 International License: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Dungeons & Dragons and D&D are trademarks of Wizards of the Coast LLC. This
-package is not published, endorsed or affiliated with Wizards of the Coast.
+This is an independent, unofficial package, compatible with fifth edition.

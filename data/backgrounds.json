@@ -8,13 +8,13 @@
       "ability_scores": "Intelligence, Wisdom, Charisma",
       "feat": "Magic Initiate (Cleric)",
       "skill_proficiencies": "Insight, Religion",
-      "tool_proficiency": "Calligrapher's Supplies",
-      "equipment": "Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP"
+      "tool_proficiency": "Calligrapher’s Supplies",
+      "equipment": "Choose A or B: (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP"
     },
     "tags": [
       "religious"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "criminal",
@@ -25,13 +25,13 @@
       "ability_scores": "Dexterity, Constitution, Intelligence",
       "feat": "Alert",
       "skill_proficiencies": "Sleight of Hand, Stealth",
-      "tool_proficiency": "Thieves' Tools",
-      "equipment": "2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP"
+      "tool_proficiency": "Thieves’ Tools",
+      "equipment": "Choose A or B: (A) 2 Daggers, Thieves’ Tools, Crowbar, 2 Pouches, Traveler’s Clothes, 16 GP; or (B) 50 GP"
     },
     "tags": [
       "underworld"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "sage",
@@ -42,13 +42,13 @@
       "ability_scores": "Constitution, Intelligence, Wisdom",
       "feat": "Magic Initiate (Wizard)",
       "skill_proficiencies": "Arcana, History",
-      "tool_proficiency": "Calligrapher's Supplies",
-      "equipment": "Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP"
+      "tool_proficiency": "Calligrapher’s Supplies",
+      "equipment": "Choose A or B: (A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP"
     },
     "tags": [
       "scholar"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "soldier",
@@ -59,12 +59,12 @@
       "ability_scores": "Strength, Dexterity, Constitution",
       "feat": "Savage Attacker",
       "skill_proficiencies": "Athletics, Intimidation",
-      "tool_proficiency": "One kind of Gaming Set",
-      "equipment": "Spear, Shortbow, 20 Arrows, Gaming Set, Healer's Kit, Quiver, Traveler's Clothes, 14 GP"
+      "tool_proficiency": "Choose one kind of Gaming Set",
+      "equipment": "Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer’s Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP"
     },
     "tags": [
       "martial"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   }
 ]

@@ -9,7 +9,7 @@
  *
  * The DM's number is the only yardstick. The panel never calls a fight easy or
  * deadly itself: parties differ, and the DM knows theirs. A creature's XP comes
- * from its challenge rating through the SRD 5.1 table below; a figure a page
+ * from its challenge rating through the SRD 5.2.1 table below; a figure a page
  * does not give (no page, no CR, no level) is said to be missing and left out
  * of the total, never guessed.
  *
@@ -26,7 +26,7 @@ var EncounterTotals = (function () {
   // The largest party number the panel stores; anything above is a typo.
   var MAX_HANDLES = 10000000;
 
-  // Experience Points by Challenge Rating, from the SRD 5.1 (CC-BY-4.0, see
+  // Experience Points by Challenge Rating, from the SRD 5.2.1 (CC-BY-4.0, see
   // LICENSE). CR 0 is 10 XP for a creature with an attack and 0 for one
   // without; the table gives both, so the page's own "(0 XP)" wins when it
   // says so, and 10 is used otherwise.

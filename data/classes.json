@@ -5,16 +5,291 @@
     "summary": "A fierce warrior who fights in a primal rage.",
     "description": "Barbarians channel a primal rage that makes them hard to kill and devastating in melee.",
     "properties": {
-      "hit_die": "d12",
       "primary_ability": "Strength",
+      "hit_die": "d12",
       "saving_throws": "Strength, Constitution",
-      "armor_training": "Light armor, Medium armor, Shields"
+      "proficiency_choices": "Choose 2: Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival",
+      "weapon_proficiencies": "Simple and Martial weapons",
+      "armor_training": "Light and Medium armor and Shields",
+      "starting_equipment": "Choose A or B: (A) Greataxe, 4 Handaxes, Explorer’s Pack, and 15 GP; or (B) 75 GP",
+      "subclasses": [
+        {
+          "name": "Path of the Berserker",
+          "description": "Barbarians who walk the Path of the Berserker direct their Rage primarily toward violence. Their path is one of untrammeled fury, and they thrill in the chaos of battle as they allow their Rage to seize and empower them."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Rage, Unarmored Defense, Weapon Mastery",
+          "rages": 2,
+          "rage_damage": "+2",
+          "weapon_mastery": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Danger Sense, Reckless Attack",
+          "rages": 2,
+          "rage_damage": "+2",
+          "weapon_mastery": 2
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Barbarian Subclass, Primal Knowledge",
+          "rages": 3,
+          "rage_damage": "+2",
+          "weapon_mastery": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "rages": 3,
+          "rage_damage": "+2",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Extra Attack, Fast Movement",
+          "rages": 3,
+          "rage_damage": "+2",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "rages": 4,
+          "rage_damage": "+2",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Feral Instinct, Instinctive Pounce",
+          "rages": 4,
+          "rage_damage": "+2",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "rages": 4,
+          "rage_damage": "+2",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Brutal Strike",
+          "rages": 4,
+          "rage_damage": "+3",
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "rages": 4,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Relentless Rage",
+          "rages": 4,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "rages": 5,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Improved Brutal Strike",
+          "rages": 5,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "rages": 5,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Persistent Rage",
+          "rages": 5,
+          "rage_damage": "+3",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "rages": 5,
+          "rage_damage": "+4",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Improved Brutal Strike",
+          "rages": 6,
+          "rage_damage": "+4",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Indomitable Might",
+          "rages": 6,
+          "rage_damage": "+4",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "rages": 6,
+          "rage_damage": "+4",
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Primal Champion",
+          "rages": 6,
+          "rage_damage": "+4",
+          "weapon_mastery": 4
+        }
+      ],
+      "subclasses_display": "Path of the Berserker",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Rage, Unarmored Defense, Weapon Mastery. Proficiency bonus +2; rages 2; rage damage +2; weapon mastery 2."
+        },
+        {
+          "name": "Level 2",
+          "description": "Danger Sense, Reckless Attack. Proficiency bonus +2; rages 2; rage damage +2; weapon mastery 2."
+        },
+        {
+          "name": "Level 3",
+          "description": "Barbarian Subclass, Primal Knowledge. Proficiency bonus +2; rages 3; rage damage +2; weapon mastery 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; rages 3; rage damage +2; weapon mastery 3."
+        },
+        {
+          "name": "Level 5",
+          "description": "Extra Attack, Fast Movement. Proficiency bonus +3; rages 3; rage damage +2; weapon mastery 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; rages 4; rage damage +2; weapon mastery 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Feral Instinct, Instinctive Pounce. Proficiency bonus +3; rages 4; rage damage +2; weapon mastery 3."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; rages 4; rage damage +2; weapon mastery 3."
+        },
+        {
+          "name": "Level 9",
+          "description": "Brutal Strike. Proficiency bonus +4; rages 4; rage damage +3; weapon mastery 3."
+        },
+        {
+          "name": "Level 10",
+          "description": "Subclass feature. Proficiency bonus +4; rages 4; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 11",
+          "description": "Relentless Rage. Proficiency bonus +4; rages 4; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; rages 5; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 13",
+          "description": "Improved Brutal Strike. Proficiency bonus +5; rages 5; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; rages 5; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 15",
+          "description": "Persistent Rage. Proficiency bonus +5; rages 5; rage damage +3; weapon mastery 4."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; rages 5; rage damage +4; weapon mastery 4."
+        },
+        {
+          "name": "Level 17",
+          "description": "Improved Brutal Strike. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
+        },
+        {
+          "name": "Level 18",
+          "description": "Indomitable Might. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
+        },
+        {
+          "name": "Level 20",
+          "description": "Primal Champion. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "rage"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "bard",
@@ -22,17 +297,397 @@
     "summary": "An inspiring performer whose magic is woven from words and music.",
     "description": "Bards use music, story, and magic to inspire allies, undermine foes, and cast spells.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Charisma",
+      "hit_die": "d8",
       "saving_throws": "Dexterity, Charisma",
-      "armor_training": "Light armor"
+      "proficiency_choices": "Choose any 3 skills (see “Playing the Game”)",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "Light armor",
+      "starting_equipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer’s Pack, and 19 GP; or (B) 90 GP",
+      "tool_proficiencies": "Choose 3 Musical Instruments (see “Equipment”)",
+      "subclasses": [
+        {
+          "name": "College of Lore",
+          "description": "Bards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college’s members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Bardic Inspiration, Spellcasting",
+          "bardic_die": "D6",
+          "cantrips": 2,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Expertise, Jack of All Trades",
+          "bardic_die": "D6",
+          "cantrips": 2,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Bard Subclass",
+          "bardic_die": "D6",
+          "cantrips": 2,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "bardic_die": "D6",
+          "cantrips": 3,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Font of Inspiration",
+          "bardic_die": "D8",
+          "cantrips": 3,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "bardic_die": "D8",
+          "cantrips": 3,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Countercharm",
+          "bardic_die": "D8",
+          "cantrips": 3,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "bardic_die": "D8",
+          "cantrips": 3,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Expertise",
+          "bardic_die": "D8",
+          "cantrips": 3,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Magical Secrets",
+          "bardic_die": "D10",
+          "cantrips": 4,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "bardic_die": "D10",
+          "cantrips": 4,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "bardic_die": "D10",
+          "cantrips": 4,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "bardic_die": "D10",
+          "cantrips": 4,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "bardic_die": "D10",
+          "cantrips": 4,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 19,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Superior Inspiration",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 20,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 21,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Words of Creation",
+          "bardic_die": "D12",
+          "cantrips": 4,
+          "prepared_spells": 22,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 2,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        }
+      ],
+      "subclasses_display": "College of Lore",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Bardic Inspiration, Spellcasting. Proficiency bonus +2; bardic die D6; cantrips 2; prepared spells 4; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Expertise, Jack of All Trades. Proficiency bonus +2; bardic die D6; cantrips 2; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Bard Subclass. Proficiency bonus +2; bardic die D6; cantrips 2; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; bardic die D6; cantrips 3; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Font of Inspiration. Proficiency bonus +3; bardic die D8; cantrips 3; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; bardic die D8; cantrips 3; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Countercharm. Proficiency bonus +3; bardic die D8; cantrips 3; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; bardic die D8; cantrips 3; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Expertise. Proficiency bonus +4; bardic die D8; cantrips 3; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Magical Secrets. Proficiency bonus +4; bardic die D10; cantrips 4; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Proficiency bonus +4; bardic die D10; cantrips 4; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; bardic die D10; cantrips 4; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; bardic die D10; cantrips 4; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; bardic die D10; cantrips 4; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 15",
+          "description": "Proficiency bonus +5; bardic die D12; cantrips 4; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; bardic die D12; cantrips 4; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 17",
+          "description": "Proficiency bonus +6; bardic die D12; cantrips 4; prepared spells 19; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 18",
+          "description": "Superior Inspiration. Proficiency bonus +6; bardic die D12; cantrips 4; prepared spells 20; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; bardic die D12; cantrips 4; prepared spells 21; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 20",
+          "description": "Words of Creation. Proficiency bonus +6; bardic die D12; cantrips 4; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "arcane",
       "spellcaster",
       "support"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "cleric",
@@ -40,17 +695,394 @@
     "summary": "A priestly champion who wields divine magic in service of a higher power.",
     "description": "Clerics are intermediaries between the mortal world and the distant planes of the gods, and draw on divine magic to heal and to smite.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Wisdom",
+      "hit_die": "d8",
       "saving_throws": "Wisdom, Charisma",
-      "armor_training": "Light armor, Medium armor, Shields"
+      "proficiency_choices": "Choose 2: History, Insight, Medicine, Persuasion, or Religion",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "Light and Medium armor and Shields",
+      "starting_equipment": "Choose A or B: (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest’s Pack, and 7 GP; or (B) 110 GP",
+      "subclasses": [
+        {
+          "name": "Life Domain",
+          "description": "The Life Domain focuses on the positive energy that helps sustain all life in the multiverse. Clerics who tap into this domain are masters of healing, using that life force to cure many hurts.\n\nExistence itself relies on the positive energy associated with this domain, so a Cleric of almost any religious tradition might choose it. This domain is particularly associated with agricultural deities, gods of healing or endurance, and gods of home and community. Religious orders of healing also seek the magic of this domain."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Spellcasting, Divine Order",
+          "cantrips": 3,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Channel Divinity",
+          "channel_divinity": 2,
+          "cantrips": 3,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Cleric Subclass",
+          "channel_divinity": 2,
+          "cantrips": 3,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 2,
+          "cantrips": 4,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Sear Undead",
+          "channel_divinity": 2,
+          "cantrips": 4,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "channel_divinity": 3,
+          "cantrips": 4,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Blessed Strikes",
+          "channel_divinity": 3,
+          "cantrips": 4,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 3,
+          "cantrips": 4,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "channel_divinity": 3,
+          "cantrips": 4,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Divine Intervention",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Improved Blessed Strikes",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "channel_divinity": 3,
+          "cantrips": 5,
+          "prepared_spells": 19,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "channel_divinity": 4,
+          "cantrips": 5,
+          "prepared_spells": 20,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "channel_divinity": 4,
+          "cantrips": 5,
+          "prepared_spells": 21,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Greater Divine Intervention",
+          "channel_divinity": 4,
+          "cantrips": 5,
+          "prepared_spells": 22,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 2,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        }
+      ],
+      "subclasses_display": "Life Domain",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Spellcasting, Divine Order. Proficiency bonus +2; cantrips 3; prepared spells 4; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Channel Divinity. Proficiency bonus +2; channel divinity 2; cantrips 3; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Cleric Subclass. Proficiency bonus +2; channel divinity 2; cantrips 3; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; channel divinity 2; cantrips 4; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Sear Undead. Proficiency bonus +3; channel divinity 2; cantrips 4; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; channel divinity 3; cantrips 4; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Blessed Strikes. Proficiency bonus +3; channel divinity 3; cantrips 4; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; channel divinity 3; cantrips 4; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Proficiency bonus +4; channel divinity 3; cantrips 4; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Divine Intervention. Proficiency bonus +4; channel divinity 3; cantrips 5; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Proficiency bonus +4; channel divinity 3; cantrips 5; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; channel divinity 3; cantrips 5; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; channel divinity 3; cantrips 5; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 14",
+          "description": "Improved Blessed Strikes. Proficiency bonus +5; channel divinity 3; cantrips 5; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 15",
+          "description": "Proficiency bonus +5; channel divinity 3; cantrips 5; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; channel divinity 3; cantrips 5; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 17",
+          "description": "Subclass feature. Proficiency bonus +6; channel divinity 3; cantrips 5; prepared spells 19; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 18",
+          "description": "Proficiency bonus +6; channel divinity 4; cantrips 5; prepared spells 20; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; channel divinity 4; cantrips 5; prepared spells 21; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 20",
+          "description": "Greater Divine Intervention. Proficiency bonus +6; channel divinity 4; cantrips 5; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "divine",
       "spellcaster",
       "healer"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "druid",
@@ -58,17 +1090,396 @@
     "summary": "A wielder of nature's magic who can shift into animal forms.",
     "description": "Druids draw on the power of nature to cast spells and to take the shape of beasts.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Wisdom",
+      "hit_die": "d8",
       "saving_throws": "Intelligence, Wisdom",
-      "armor_training": "Light armor, Shields"
+      "proficiency_choices": "Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "Light armor and Shields",
+      "starting_equipment": "Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer’s Pack, Herbalism Kit, and 9 GP; or (B) 50 GP",
+      "tool_proficiencies": "Herbalism Kit",
+      "subclasses": [
+        {
+          "name": "Circle of the Land",
+          "description": "The Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle’s wisest members preside as the chief priests of their communities."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Spellcasting, Druidic, Primal Order",
+          "cantrips": 2,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Wild Shape, Wild Companion",
+          "wild_shape": 2,
+          "cantrips": 2,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Druid Subclass",
+          "wild_shape": 2,
+          "cantrips": 2,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "wild_shape": 2,
+          "cantrips": 3,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Wild Resurgence",
+          "wild_shape": 2,
+          "cantrips": 3,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "wild_shape": 3,
+          "cantrips": 3,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Elemental Fury",
+          "wild_shape": 3,
+          "cantrips": 3,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "wild_shape": 3,
+          "cantrips": 3,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "wild_shape": 3,
+          "cantrips": 3,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Improved Elemental Fury",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "wild_shape": 3,
+          "cantrips": 4,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "wild_shape": 4,
+          "cantrips": 4,
+          "prepared_spells": 19,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Beast Spells",
+          "wild_shape": 4,
+          "cantrips": 4,
+          "prepared_spells": 20,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "wild_shape": 4,
+          "cantrips": 4,
+          "prepared_spells": 21,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Archdruid",
+          "wild_shape": 4,
+          "cantrips": 4,
+          "prepared_spells": 22,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 2,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        }
+      ],
+      "subclasses_display": "Circle of the Land",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Spellcasting, Druidic, Primal Order. Proficiency bonus +2; cantrips 2; prepared spells 4; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Wild Shape, Wild Companion. Proficiency bonus +2; wild shape 2; cantrips 2; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Druid Subclass. Proficiency bonus +2; wild shape 2; cantrips 2; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; wild shape 2; cantrips 3; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Wild Resurgence. Proficiency bonus +3; wild shape 2; cantrips 3; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; wild shape 3; cantrips 3; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Elemental Fury. Proficiency bonus +3; wild shape 3; cantrips 3; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; wild shape 3; cantrips 3; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Proficiency bonus +4; wild shape 3; cantrips 3; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Subclass feature. Proficiency bonus +4; wild shape 3; cantrips 4; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Proficiency bonus +4; wild shape 3; cantrips 4; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; wild shape 3; cantrips 4; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; wild shape 3; cantrips 4; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; wild shape 3; cantrips 4; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 15",
+          "description": "Improved Elemental Fury. Proficiency bonus +5; wild shape 3; cantrips 4; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; wild shape 3; cantrips 4; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 17",
+          "description": "Proficiency bonus +6; wild shape 4; cantrips 4; prepared spells 19; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 18",
+          "description": "Beast Spells. Proficiency bonus +6; wild shape 4; cantrips 4; prepared spells 20; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; wild shape 4; cantrips 4; prepared spells 21; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 20",
+          "description": "Archdruid. Proficiency bonus +6; wild shape 4; cantrips 4; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "primal",
       "spellcaster",
       "shapeshifter"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "fighter",
@@ -76,16 +1487,271 @@
     "summary": "A master of martial combat, skilled with a variety of weapons and armor.",
     "description": "Fighters are skilled with every weapon and every form of armor, and have the broadest training in combat.",
     "properties": {
-      "hit_die": "d10",
       "primary_ability": "Strength or Dexterity",
+      "hit_die": "d10",
       "saving_throws": "Strength, Constitution",
-      "armor_training": "Light armor, Medium armor, Heavy armor, Shields"
+      "proficiency_choices": "Choose 2: Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Persuasion, Perception, or Survival",
+      "weapon_proficiencies": "Simple and Martial weapons",
+      "armor_training": "Light, Medium, and Heavy armor and Shields",
+      "starting_equipment": "Choose A, B, or C: (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer’s Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer’s Pack, and 11 GP; or (C) 155 GP",
+      "subclasses": [
+        {
+          "name": "Champion",
+          "description": "A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Fighting Style, Second Wind, Weapon Mastery",
+          "second_wind": 2,
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Action Surge (one use), Tactical Mind",
+          "second_wind": 2,
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Fighter Subclass",
+          "second_wind": 2,
+          "weapon_mastery": 3
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Extra Attack, Tactical Shift",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Indomitable (one use), Tactical Master",
+          "second_wind": 3,
+          "weapon_mastery": 4
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Two Extra Attacks",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Indomitable (two uses), Studied Attacks",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "second_wind": 4,
+          "weapon_mastery": 5
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "second_wind": 4,
+          "weapon_mastery": 6
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Action Surge (two uses), Indomitable (three uses)",
+          "second_wind": 4,
+          "weapon_mastery": 6
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "second_wind": 4,
+          "weapon_mastery": 6
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "second_wind": 4,
+          "weapon_mastery": 6
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Three Extra Attacks",
+          "second_wind": 4,
+          "weapon_mastery": 6
+        }
+      ],
+      "subclasses_display": "Champion",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Fighting Style, Second Wind, Weapon Mastery. Proficiency bonus +2; second wind 2; weapon mastery 3."
+        },
+        {
+          "name": "Level 2",
+          "description": "Action Surge (one use), Tactical Mind. Proficiency bonus +2; second wind 2; weapon mastery 3."
+        },
+        {
+          "name": "Level 3",
+          "description": "Fighter Subclass. Proficiency bonus +2; second wind 2; weapon mastery 3."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 5",
+          "description": "Extra Attack, Tactical Shift. Proficiency bonus +3; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 6",
+          "description": "Ability Score Improvement. Proficiency bonus +3; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 7",
+          "description": "Subclass feature. Proficiency bonus +3; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Indomitable (one use), Tactical Master. Proficiency bonus +4; second wind 3; weapon mastery 4."
+        },
+        {
+          "name": "Level 10",
+          "description": "Subclass feature. Proficiency bonus +4; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Two Extra Attacks. Proficiency bonus +4; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 13",
+          "description": "Indomitable (two uses), Studied Attacks. Proficiency bonus +5; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 14",
+          "description": "Ability Score Improvement. Proficiency bonus +5; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 15",
+          "description": "Subclass feature. Proficiency bonus +5; second wind 4; weapon mastery 5."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; second wind 4; weapon mastery 6."
+        },
+        {
+          "name": "Level 17",
+          "description": "Action Surge (two uses), Indomitable (three uses). Proficiency bonus +6; second wind 4; weapon mastery 6."
+        },
+        {
+          "name": "Level 18",
+          "description": "Subclass feature. Proficiency bonus +6; second wind 4; weapon mastery 6."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; second wind 4; weapon mastery 6."
+        },
+        {
+          "name": "Level 20",
+          "description": "Three Extra Attacks. Proficiency bonus +6; second wind 4; weapon mastery 6."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "versatile"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "monk",
@@ -93,16 +1759,290 @@
     "summary": "A martial artist who channels ki into swift unarmed strikes.",
     "description": "Monks fight with unarmed strikes and a pool of ki, moving with speed and precision rather than armor.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Dexterity and Wisdom",
+      "hit_die": "d8",
       "saving_throws": "Strength, Dexterity",
-      "armor_training": "None"
+      "proficiency_choices": "Choose 2: Acrobatics, Athletics, History, Insight, Religion, or Stealth",
+      "weapon_proficiencies": "Simple weapons and Martial weapons that have the Light property",
+      "armor_training": "None",
+      "starting_equipment": "Choose A or B: (A) Spear, 5 Daggers, Artisan’s Tools or Musical Instrument chosen for the tool proficiency above, Explorer’s Pack, and 11 GP; or (B) 50 GP",
+      "tool_proficiencies": "Choose one type of Artisan’s Tools or Musical Instrument (see “Equipment”)",
+      "subclasses": [
+        {
+          "name": "Warrior of the Open Hand",
+          "description": "Warriors of the Open Hand are masters of unarmed combat. They learn techniques to push and trip their opponents and manipulate their own energy to protect themselves from harm."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Martial Arts, Unarmored Defense",
+          "martial_arts": "1d6"
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Monk’s Focus, Unarmored Movement, Uncanny Metabolism",
+          "martial_arts": "1d6",
+          "focus_points": 2,
+          "unarmored_movement": "+10 ft."
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Deflect Attacks, Monk Subclass",
+          "martial_arts": "1d6",
+          "focus_points": 3,
+          "unarmored_movement": "+10 ft."
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement, Slow Fall",
+          "martial_arts": "1d6",
+          "focus_points": 4,
+          "unarmored_movement": "+10 ft."
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Extra Attack, Stunning Strike",
+          "martial_arts": "1d8",
+          "focus_points": 5,
+          "unarmored_movement": "+10 ft."
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Empowered Strikes, Subclass feature",
+          "martial_arts": "1d8",
+          "focus_points": 6,
+          "unarmored_movement": "+15 ft."
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Evasion",
+          "martial_arts": "1d8",
+          "focus_points": 7,
+          "unarmored_movement": "+15 ft."
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "martial_arts": "1d8",
+          "focus_points": 8,
+          "unarmored_movement": "+15 ft."
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Acrobatic Movement",
+          "martial_arts": "1d8",
+          "focus_points": 9,
+          "unarmored_movement": "+15 ft."
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Heightened Focus, Self-Restoration",
+          "martial_arts": "1d8",
+          "focus_points": 10,
+          "unarmored_movement": "+20 ft."
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "martial_arts": "1d10",
+          "focus_points": 11,
+          "unarmored_movement": "+20 ft."
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "martial_arts": "1d10",
+          "focus_points": 12,
+          "unarmored_movement": "+20 ft."
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Deflect Energy",
+          "martial_arts": "1d10",
+          "focus_points": 13,
+          "unarmored_movement": "+20 ft."
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Disciplined Survivor",
+          "martial_arts": "1d10",
+          "focus_points": 14,
+          "unarmored_movement": "+25 ft."
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Perfect Focus",
+          "martial_arts": "1d10",
+          "focus_points": 15,
+          "unarmored_movement": "+25 ft."
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "martial_arts": "1d10",
+          "focus_points": 16,
+          "unarmored_movement": "+25 ft."
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "martial_arts": "1d12",
+          "focus_points": 17,
+          "unarmored_movement": "+25 ft."
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Superior Defense",
+          "martial_arts": "1d12",
+          "focus_points": 18,
+          "unarmored_movement": "+30 ft."
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "martial_arts": "1d12",
+          "focus_points": 19,
+          "unarmored_movement": "+30 ft."
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Body and Mind",
+          "martial_arts": "1d12",
+          "focus_points": 20,
+          "unarmored_movement": "+30 ft."
+        }
+      ],
+      "subclasses_display": "Warrior of the Open Hand",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Martial Arts, Unarmored Defense. Proficiency bonus +2; martial arts 1d6."
+        },
+        {
+          "name": "Level 2",
+          "description": "Monk’s Focus, Unarmored Movement, Uncanny Metabolism. Proficiency bonus +2; martial arts 1d6; focus points 2; unarmored movement +10 ft."
+        },
+        {
+          "name": "Level 3",
+          "description": "Deflect Attacks, Monk Subclass. Proficiency bonus +2; martial arts 1d6; focus points 3; unarmored movement +10 ft."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement, Slow Fall. Proficiency bonus +2; martial arts 1d6; focus points 4; unarmored movement +10 ft."
+        },
+        {
+          "name": "Level 5",
+          "description": "Extra Attack, Stunning Strike. Proficiency bonus +3; martial arts 1d8; focus points 5; unarmored movement +10 ft."
+        },
+        {
+          "name": "Level 6",
+          "description": "Empowered Strikes, Subclass feature. Proficiency bonus +3; martial arts 1d8; focus points 6; unarmored movement +15 ft."
+        },
+        {
+          "name": "Level 7",
+          "description": "Evasion. Proficiency bonus +3; martial arts 1d8; focus points 7; unarmored movement +15 ft."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; martial arts 1d8; focus points 8; unarmored movement +15 ft."
+        },
+        {
+          "name": "Level 9",
+          "description": "Acrobatic Movement. Proficiency bonus +4; martial arts 1d8; focus points 9; unarmored movement +15 ft."
+        },
+        {
+          "name": "Level 10",
+          "description": "Heightened Focus, Self-Restoration. Proficiency bonus +4; martial arts 1d8; focus points 10; unarmored movement +20 ft."
+        },
+        {
+          "name": "Level 11",
+          "description": "Subclass feature. Proficiency bonus +4; martial arts 1d10; focus points 11; unarmored movement +20 ft."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; martial arts 1d10; focus points 12; unarmored movement +20 ft."
+        },
+        {
+          "name": "Level 13",
+          "description": "Deflect Energy. Proficiency bonus +5; martial arts 1d10; focus points 13; unarmored movement +20 ft."
+        },
+        {
+          "name": "Level 14",
+          "description": "Disciplined Survivor. Proficiency bonus +5; martial arts 1d10; focus points 14; unarmored movement +25 ft."
+        },
+        {
+          "name": "Level 15",
+          "description": "Perfect Focus. Proficiency bonus +5; martial arts 1d10; focus points 15; unarmored movement +25 ft."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; martial arts 1d10; focus points 16; unarmored movement +25 ft."
+        },
+        {
+          "name": "Level 17",
+          "description": "Subclass feature. Proficiency bonus +6; martial arts 1d12; focus points 17; unarmored movement +25 ft."
+        },
+        {
+          "name": "Level 18",
+          "description": "Superior Defense. Proficiency bonus +6; martial arts 1d12; focus points 18; unarmored movement +30 ft."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; martial arts 1d12; focus points 19; unarmored movement +30 ft."
+        },
+        {
+          "name": "Level 20",
+          "description": "Body and Mind. Proficiency bonus +6; martial arts 1d12; focus points 20; unarmored movement +30 ft."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "ki"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "paladin",
@@ -110,17 +2050,328 @@
     "summary": "A holy warrior bound by a sacred oath.",
     "description": "Paladins combine martial skill with divine magic, empowered by an oath they have sworn.",
     "properties": {
-      "hit_die": "d10",
       "primary_ability": "Strength and Charisma",
+      "hit_die": "d10",
       "saving_throws": "Wisdom, Charisma",
-      "armor_training": "Light armor, Medium armor, Heavy armor, Shields"
+      "proficiency_choices": "Choose 2: Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion",
+      "weapon_proficiencies": "Simple and Martial weapons",
+      "armor_training": "Light, Medium, and Heavy armor and Shields",
+      "starting_equipment": "Choose A or B: (A) Chain Mail, Shield, Longsword, 6 Javelins, Holy Symbol, Priest’s Pack, and 9 GP; or (B) 150 GP",
+      "subclasses": [
+        {
+          "name": "Oath of Devotion",
+          "description": "The Oath of Devotion binds Paladins to the ideals of justice and order. These Paladins meet the archetype of the knight in shining armor. They hold themselves to the highest standards of conduct, and some—for better or worse—hold the rest of the world to the same standards.\n\nMany who swear this oath are devoted to gods of law and good and use their gods’ tenets as the measure of personal devotion. Others hold angels as their ideals and incorporate images of angelic wings into their helmets or coats of arms.\n\nThese paladins share the following tenets:\n\n• Let your word be your promise.\n\n• Protect the weak and never fear to act.\n\n• Let your honorable deeds be an example."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Lay On Hands, Spellcasting, Weapon Mastery",
+          "prepared_spells": 2,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Fighting Style, Paladin’s Smite",
+          "prepared_spells": 3,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Channel Divinity, Paladin Subclass",
+          "channel_divinity": 2,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 2,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Extra Attack, Faithful Steed",
+          "channel_divinity": 2,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Aura of Protection",
+          "channel_divinity": 2,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "channel_divinity": 2,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 2,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Abjure Foes",
+          "channel_divinity": 2,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Aura of Courage",
+          "channel_divinity": 2,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Radiant Strikes",
+          "channel_divinity": 3,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 3,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "channel_divinity": 3,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Restoring Touch",
+          "channel_divinity": 3,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "channel_divinity": 3,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "channel_divinity": 3,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "channel_divinity": 3,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Aura Expansion",
+          "channel_divinity": 3,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "channel_divinity": 3,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "channel_divinity": 3,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        }
+      ],
+      "subclasses_display": "Oath of Devotion",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Lay On Hands, Spellcasting, Weapon Mastery. Proficiency bonus +2; prepared spells 2; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Fighting Style, Paladin’s Smite. Proficiency bonus +2; prepared spells 3; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Channel Divinity, Paladin Subclass. Proficiency bonus +2; channel divinity 2; prepared spells 4; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; channel divinity 2; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 5",
+          "description": "Extra Attack, Faithful Steed. Proficiency bonus +3; channel divinity 2; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 6",
+          "description": "Aura of Protection. Proficiency bonus +3; channel divinity 2; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 7",
+          "description": "Subclass feature. Proficiency bonus +3; channel divinity 2; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; channel divinity 2; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 9",
+          "description": "Abjure Foes. Proficiency bonus +4; channel divinity 2; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 10",
+          "description": "Aura of Courage. Proficiency bonus +4; channel divinity 2; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 11",
+          "description": "Radiant Strikes. Proficiency bonus +4; channel divinity 3; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; channel divinity 3; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; channel divinity 3; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 14",
+          "description": "Restoring Touch. Proficiency bonus +5; channel divinity 3; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 15",
+          "description": "Subclass feature. Proficiency bonus +5; channel divinity 3; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; channel divinity 3; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 17",
+          "description": "Proficiency bonus +6; channel divinity 3; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 18",
+          "description": "Aura Expansion. Proficiency bonus +6; channel divinity 3; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; channel divinity 3; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 20",
+          "description": "Subclass feature. Proficiency bonus +6; channel divinity 3; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "divine",
       "spellcaster"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "ranger",
@@ -128,17 +2379,332 @@
     "summary": "A hunter and scout who uses martial skill and nature magic.",
     "description": "Rangers track, hunt, and survive in the wild, supported by primal magic.",
     "properties": {
-      "hit_die": "d10",
       "primary_ability": "Dexterity and Wisdom",
+      "hit_die": "d10",
       "saving_throws": "Strength, Dexterity",
-      "armor_training": "Light armor, Medium armor, Shields"
+      "proficiency_choices": "Choose 3: Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, or Survival",
+      "weapon_proficiencies": "Simple and Martial weapons",
+      "armor_training": "Light and Medium armor and Shields",
+      "starting_equipment": "Choose A or B: (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer’s Pack, and 7 GP; or (B) 150 GP",
+      "subclasses": [
+        {
+          "name": "Hunter",
+          "description": "You stalk prey in the wilds and elsewhere, using your abilities as a Hunter to protect nature and people everywhere from forces that would destroy them."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Spellcasting, Favored Enemy, Weapon Mastery",
+          "favored_enemy": 2,
+          "prepared_spells": 2,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Deft Explorer, Fighting Style",
+          "favored_enemy": 2,
+          "prepared_spells": 3,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Ranger Subclass",
+          "favored_enemy": 2,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "favored_enemy": 2,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Extra Attack",
+          "favored_enemy": 3,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Roving",
+          "favored_enemy": 3,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "favored_enemy": 3,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "favored_enemy": 3,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Expertise",
+          "favored_enemy": 4,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Tireless",
+          "favored_enemy": 4,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "favored_enemy": 4,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "favored_enemy": 4,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Relentless Hunter",
+          "favored_enemy": 5,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Nature’s Veil",
+          "favored_enemy": 5,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "favored_enemy": 5,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "favored_enemy": 5,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Precise Hunter",
+          "favored_enemy": 6,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Feral Senses",
+          "favored_enemy": 6,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "favored_enemy": 6,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Foe Slayer",
+          "favored_enemy": 6,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        }
+      ],
+      "subclasses_display": "Hunter",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Spellcasting, Favored Enemy, Weapon Mastery. Proficiency bonus +2; favored enemy 2; prepared spells 2; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Deft Explorer, Fighting Style. Proficiency bonus +2; favored enemy 2; prepared spells 3; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Ranger Subclass. Proficiency bonus +2; favored enemy 2; prepared spells 4; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; favored enemy 2; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 5",
+          "description": "Extra Attack. Proficiency bonus +3; favored enemy 3; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 6",
+          "description": "Roving. Proficiency bonus +3; favored enemy 3; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 7",
+          "description": "Subclass feature. Proficiency bonus +3; favored enemy 3; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; favored enemy 3; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 9",
+          "description": "Expertise. Proficiency bonus +4; favored enemy 4; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 10",
+          "description": "Tireless. Proficiency bonus +4; favored enemy 4; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 11",
+          "description": "Subclass feature. Proficiency bonus +4; favored enemy 4; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; favored enemy 4; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 13",
+          "description": "Relentless Hunter. Proficiency bonus +5; favored enemy 5; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 14",
+          "description": "Nature’s Veil. Proficiency bonus +5; favored enemy 5; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 15",
+          "description": "Subclass feature. Proficiency bonus +5; favored enemy 5; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; favored enemy 5; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 17",
+          "description": "Precise Hunter. Proficiency bonus +6; favored enemy 6; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 18",
+          "description": "Feral Senses. Proficiency bonus +6; favored enemy 6; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; favored enemy 6; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 20",
+          "description": "Foe Slayer. Proficiency bonus +6; favored enemy 6; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "primal",
       "spellcaster"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "rogue",
@@ -146,16 +2712,252 @@
     "summary": "A stealthy expert who strikes where the enemy is weak.",
     "description": "Rogues rely on skill, stealth, and precise strikes, and are masters of finding and exploiting weakness.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Dexterity",
+      "hit_die": "d8",
       "saving_throws": "Dexterity, Intelligence",
-      "armor_training": "Light armor"
+      "proficiency_choices": "Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth",
+      "weapon_proficiencies": "Simple weapons and Martial weapons that have the Finesse or Light property",
+      "armor_training": "Light armor",
+      "starting_equipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves’ Tools, Burglar’s Pack, and 8 GP; or (B) 100 GP",
+      "tool_proficiencies": "Thieves’ Tools",
+      "subclasses": [
+        {
+          "name": "Thief",
+          "description": "A mix of burglar, treasure hunter, and explorer, you are the epitome of an adventurer. In addition to improving your agility and stealth, you gain abilities useful for delving into ruins and getting maximum benefit from the magic items you find there."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery",
+          "sneak_attack": "1d6"
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Cunning Action",
+          "sneak_attack": "1d6"
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Rogue Subclass, Steady Aim",
+          "sneak_attack": "2d6"
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "sneak_attack": "2d6"
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Cunning Strike, Uncanny Dodge",
+          "sneak_attack": "3d6"
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Expertise",
+          "sneak_attack": "3d6"
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Evasion, Reliable Talent",
+          "sneak_attack": "4d6"
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "sneak_attack": "4d6"
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "sneak_attack": "5d6"
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "sneak_attack": "5d6"
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Improved Cunning Strike",
+          "sneak_attack": "6d6"
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "sneak_attack": "6d6"
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "sneak_attack": "7d6"
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Devious Strikes",
+          "sneak_attack": "7d6"
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Slippery Mind",
+          "sneak_attack": "8d6"
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "sneak_attack": "8d6"
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "sneak_attack": "9d6"
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Elusive",
+          "sneak_attack": "9d6"
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "sneak_attack": "10d6"
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Stroke of Luck",
+          "sneak_attack": "10d6"
+        }
+      ],
+      "subclasses_display": "Thief",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery. Proficiency bonus +2; sneak attack 1d6."
+        },
+        {
+          "name": "Level 2",
+          "description": "Cunning Action. Proficiency bonus +2; sneak attack 1d6."
+        },
+        {
+          "name": "Level 3",
+          "description": "Rogue Subclass, Steady Aim. Proficiency bonus +2; sneak attack 2d6."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; sneak attack 2d6."
+        },
+        {
+          "name": "Level 5",
+          "description": "Cunning Strike, Uncanny Dodge. Proficiency bonus +3; sneak attack 3d6."
+        },
+        {
+          "name": "Level 6",
+          "description": "Expertise. Proficiency bonus +3; sneak attack 3d6."
+        },
+        {
+          "name": "Level 7",
+          "description": "Evasion, Reliable Talent. Proficiency bonus +3; sneak attack 4d6."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; sneak attack 4d6."
+        },
+        {
+          "name": "Level 9",
+          "description": "Subclass feature. Proficiency bonus +4; sneak attack 5d6."
+        },
+        {
+          "name": "Level 10",
+          "description": "Ability Score Improvement. Proficiency bonus +4; sneak attack 5d6."
+        },
+        {
+          "name": "Level 11",
+          "description": "Improved Cunning Strike. Proficiency bonus +4; sneak attack 6d6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; sneak attack 6d6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Subclass feature. Proficiency bonus +5; sneak attack 7d6."
+        },
+        {
+          "name": "Level 14",
+          "description": "Devious Strikes. Proficiency bonus +5; sneak attack 7d6."
+        },
+        {
+          "name": "Level 15",
+          "description": "Slippery Mind. Proficiency bonus +5; sneak attack 8d6."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; sneak attack 8d6."
+        },
+        {
+          "name": "Level 17",
+          "description": "Subclass feature. Proficiency bonus +6; sneak attack 9d6."
+        },
+        {
+          "name": "Level 18",
+          "description": "Elusive. Proficiency bonus +6; sneak attack 9d6."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; sneak attack 10d6."
+        },
+        {
+          "name": "Level 20",
+          "description": "Stroke of Luck. Proficiency bonus +6; sneak attack 10d6."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "martial",
       "skills"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "sorcerer",
@@ -163,16 +2965,394 @@
     "summary": "A spellcaster whose magic is innate, born of bloodline or fate.",
     "description": "Sorcerers hold magic in their blood and can bend their spells with sorcery points.",
     "properties": {
-      "hit_die": "d6",
       "primary_ability": "Charisma",
+      "hit_die": "d6",
       "saving_throws": "Constitution, Charisma",
-      "armor_training": "None"
+      "proficiency_choices": "Choose 2: Arcana, Deception, Insight, Intimidation, Persuasion, or Religion",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "None",
+      "starting_equipment": "Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer’s Pack, and 28 GP; or (B) 50 GP",
+      "subclasses": [
+        {
+          "name": "Draconic Sorcery",
+          "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Spellcasting, Innate Sorcery",
+          "cantrips": 4,
+          "prepared_spells": 2,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Font of Magic, Metamagic",
+          "sorcery_points": 2,
+          "cantrips": 4,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Sorcerer Subclass",
+          "sorcery_points": 3,
+          "cantrips": 4,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "sorcery_points": 4,
+          "cantrips": 5,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Sorcerous Restoration",
+          "sorcery_points": 5,
+          "cantrips": 5,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "sorcery_points": 6,
+          "cantrips": 5,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "features": "Sorcery Incarnate",
+          "sorcery_points": 7,
+          "cantrips": 5,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "sorcery_points": 8,
+          "cantrips": 5,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "sorcery_points": 9,
+          "cantrips": 5,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Metamagic",
+          "sorcery_points": 10,
+          "cantrips": 6,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "sorcery_points": 11,
+          "cantrips": 6,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "sorcery_points": 12,
+          "cantrips": 6,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "sorcery_points": 13,
+          "cantrips": 6,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "sorcery_points": 14,
+          "cantrips": 6,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "sorcery_points": 15,
+          "cantrips": 6,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "sorcery_points": 16,
+          "cantrips": 6,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Metamagic",
+          "sorcery_points": 17,
+          "cantrips": 6,
+          "prepared_spells": 19,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Subclass feature",
+          "sorcery_points": 18,
+          "cantrips": 6,
+          "prepared_spells": 20,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "sorcery_points": 19,
+          "cantrips": 6,
+          "prepared_spells": 21,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Arcane Apotheosis",
+          "sorcery_points": 20,
+          "cantrips": 6,
+          "prepared_spells": 22,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 2,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        }
+      ],
+      "subclasses_display": "Draconic Sorcery",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Spellcasting, Innate Sorcery. Proficiency bonus +2; cantrips 4; prepared spells 2; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Font of Magic, Metamagic. Proficiency bonus +2; sorcery points 2; cantrips 4; prepared spells 4; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Sorcerer Subclass. Proficiency bonus +2; sorcery points 3; cantrips 4; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; sorcery points 4; cantrips 5; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Sorcerous Restoration. Proficiency bonus +3; sorcery points 5; cantrips 5; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; sorcery points 6; cantrips 5; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Sorcery Incarnate. Proficiency bonus +3; sorcery points 7; cantrips 5; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; sorcery points 8; cantrips 5; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Proficiency bonus +4; sorcery points 9; cantrips 5; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Metamagic. Proficiency bonus +4; sorcery points 10; cantrips 6; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Proficiency bonus +4; sorcery points 11; cantrips 6; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; sorcery points 12; cantrips 6; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; sorcery points 13; cantrips 6; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; sorcery points 14; cantrips 6; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 15",
+          "description": "Proficiency bonus +5; sorcery points 15; cantrips 6; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; sorcery points 16; cantrips 6; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 17",
+          "description": "Metamagic. Proficiency bonus +6; sorcery points 17; cantrips 6; prepared spells 19; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 18",
+          "description": "Subclass feature. Proficiency bonus +6; sorcery points 18; cantrips 6; prepared spells 20; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; sorcery points 19; cantrips 6; prepared spells 21; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 20",
+          "description": "Arcane Apotheosis. Proficiency bonus +6; sorcery points 20; cantrips 6; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "arcane",
       "spellcaster"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "warlock",
@@ -180,17 +3360,329 @@
     "summary": "A seeker of power who bargains with an otherworldly patron.",
     "description": "Warlocks gain magic from a pact with a powerful being, casting a few potent spells that recover on a short rest.",
     "properties": {
-      "hit_die": "d8",
       "primary_ability": "Charisma",
+      "hit_die": "d8",
       "saving_throws": "Wisdom, Charisma",
-      "armor_training": "Light armor"
+      "proficiency_choices": "Choose 2: Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "Light armor",
+      "starting_equipment": "Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar’s Pack, and 15 GP; or (B) 100 GP",
+      "subclasses": [
+        {
+          "name": "Fiend Patron",
+          "description": "Your pact draws on the Lower Planes, the realms of perdition. You might forge a bargain with a demon lord, an archdevil, or another fiend that is especially mighty. That patron’s aims are evil—the corruption or destruction of all things, ultimately including you—and your path is defined by the extent to which you strive against those aims."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Eldritch Invocations, Pact Magic",
+          "eldritch_invocations": 1,
+          "cantrips": 2,
+          "prepared_spells": 2,
+          "spell_slots": 1,
+          "slot_level": 1
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Magical Cunning",
+          "eldritch_invocations": 3,
+          "cantrips": 2,
+          "prepared_spells": 3,
+          "spell_slots": 2,
+          "slot_level": 1
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Warlock Subclass",
+          "eldritch_invocations": 3,
+          "cantrips": 2,
+          "prepared_spells": 4,
+          "spell_slots": 2,
+          "slot_level": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "eldritch_invocations": 3,
+          "cantrips": 3,
+          "prepared_spells": 5,
+          "spell_slots": 2,
+          "slot_level": 2
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "eldritch_invocations": 5,
+          "cantrips": 3,
+          "prepared_spells": 6,
+          "spell_slots": 2,
+          "slot_level": 3
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "eldritch_invocations": 5,
+          "cantrips": 3,
+          "prepared_spells": 7,
+          "spell_slots": 2,
+          "slot_level": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "eldritch_invocations": 6,
+          "cantrips": 3,
+          "prepared_spells": 8,
+          "spell_slots": 2,
+          "slot_level": 4
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "eldritch_invocations": 6,
+          "cantrips": 3,
+          "prepared_spells": 9,
+          "spell_slots": 2,
+          "slot_level": 4
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "features": "Contact Patron",
+          "eldritch_invocations": 7,
+          "cantrips": 3,
+          "prepared_spells": 10,
+          "spell_slots": 2,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "eldritch_invocations": 7,
+          "cantrips": 4,
+          "prepared_spells": 10,
+          "spell_slots": 2,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "features": "Mystic Arcanum (level 6 spell)",
+          "eldritch_invocations": 7,
+          "cantrips": 4,
+          "prepared_spells": 11,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "eldritch_invocations": 8,
+          "cantrips": 4,
+          "prepared_spells": 11,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "features": "Mystic Arcanum (level 7 spell)",
+          "eldritch_invocations": 8,
+          "cantrips": 4,
+          "prepared_spells": 12,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "eldritch_invocations": 8,
+          "cantrips": 4,
+          "prepared_spells": 12,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "features": "Mystic Arcanum (level 8 spell)",
+          "eldritch_invocations": 9,
+          "cantrips": 4,
+          "prepared_spells": 13,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "eldritch_invocations": 9,
+          "cantrips": 4,
+          "prepared_spells": 13,
+          "spell_slots": 3,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "features": "Mystic Arcanum (level 9 spell)",
+          "eldritch_invocations": 9,
+          "cantrips": 4,
+          "prepared_spells": 14,
+          "spell_slots": 4,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "eldritch_invocations": 10,
+          "cantrips": 4,
+          "prepared_spells": 14,
+          "spell_slots": 4,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "eldritch_invocations": 10,
+          "cantrips": 4,
+          "prepared_spells": 15,
+          "spell_slots": 4,
+          "slot_level": 5
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Eldritch Master",
+          "eldritch_invocations": 10,
+          "cantrips": 4,
+          "prepared_spells": 15,
+          "spell_slots": 4,
+          "slot_level": 5
+        }
+      ],
+      "subclasses_display": "Fiend Patron",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Eldritch Invocations, Pact Magic. Proficiency bonus +2; eldritch invocations 1; cantrips 2; prepared spells 2; spell slots 1; slot level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Magical Cunning. Proficiency bonus +2; eldritch invocations 3; cantrips 2; prepared spells 3; spell slots 2; slot level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Warlock Subclass. Proficiency bonus +2; eldritch invocations 3; cantrips 2; prepared spells 4; spell slots 2; slot level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; eldritch invocations 3; cantrips 3; prepared spells 5; spell slots 2; slot level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Proficiency bonus +3; eldritch invocations 5; cantrips 3; prepared spells 6; spell slots 2; slot level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; eldritch invocations 5; cantrips 3; prepared spells 7; spell slots 2; slot level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Proficiency bonus +3; eldritch invocations 6; cantrips 3; prepared spells 8; spell slots 2; slot level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; eldritch invocations 6; cantrips 3; prepared spells 9; spell slots 2; slot level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Contact Patron. Proficiency bonus +4; eldritch invocations 7; cantrips 3; prepared spells 10; spell slots 2; slot level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Subclass feature. Proficiency bonus +4; eldritch invocations 7; cantrips 4; prepared spells 10; spell slots 2; slot level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Mystic Arcanum (level 6 spell). Proficiency bonus +4; eldritch invocations 7; cantrips 4; prepared spells 11; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; eldritch invocations 8; cantrips 4; prepared spells 11; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 13",
+          "description": "Mystic Arcanum (level 7 spell). Proficiency bonus +5; eldritch invocations 8; cantrips 4; prepared spells 12; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; eldritch invocations 8; cantrips 4; prepared spells 12; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 15",
+          "description": "Mystic Arcanum (level 8 spell). Proficiency bonus +5; eldritch invocations 9; cantrips 4; prepared spells 13; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; eldritch invocations 9; cantrips 4; prepared spells 13; spell slots 3; slot level 5."
+        },
+        {
+          "name": "Level 17",
+          "description": "Mystic Arcanum (level 9 spell). Proficiency bonus +6; eldritch invocations 9; cantrips 4; prepared spells 14; spell slots 4; slot level 5."
+        },
+        {
+          "name": "Level 18",
+          "description": "Proficiency bonus +6; eldritch invocations 10; cantrips 4; prepared spells 14; spell slots 4; slot level 5."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; eldritch invocations 10; cantrips 4; prepared spells 15; spell slots 4; slot level 5."
+        },
+        {
+          "name": "Level 20",
+          "description": "Eldritch Master. Proficiency bonus +6; eldritch invocations 10; cantrips 4; prepared spells 15; spell slots 4; slot level 5."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "arcane",
       "spellcaster",
       "pact"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "wizard",
@@ -198,15 +3690,372 @@
     "summary": "A scholarly magic-user capable of manipulating the structures of reality.",
     "description": "Wizards are supreme magic-users, defined as a class by the spells they cast, which they study and record in a spellbook.",
     "properties": {
-      "hit_die": "d6",
       "primary_ability": "Intelligence",
+      "hit_die": "d6",
       "saving_throws": "Intelligence, Wisdom",
-      "armor_training": "None"
+      "proficiency_choices": "Choose 2: Arcana, History, Insight, Investigation, Medicine, Nature, or Religion",
+      "weapon_proficiencies": "Simple weapons",
+      "armor_training": "None",
+      "starting_equipment": "Choose A or B: (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar’s Pack, and 5 GP; or (B) 55 GP",
+      "subclasses": [
+        {
+          "name": "Evoker",
+          "description": "Your studies focus on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some Evokers find employment in military forces, serving as artillery to blast armies from afar. Others use their power to protect others, while some seek their own gain."
+        }
+      ],
+      "level_table": [
+        {
+          "name": "Level 1",
+          "level": 1,
+          "proficiency_bonus": "+2",
+          "features": "Spellcasting, Ritual Adept, Arcane Recovery",
+          "cantrips": 3,
+          "prepared_spells": 4,
+          "level_1_spell_slots": 2
+        },
+        {
+          "name": "Level 2",
+          "level": 2,
+          "proficiency_bonus": "+2",
+          "features": "Scholar",
+          "cantrips": 3,
+          "prepared_spells": 5,
+          "level_1_spell_slots": 3
+        },
+        {
+          "name": "Level 3",
+          "level": 3,
+          "proficiency_bonus": "+2",
+          "features": "Wizard Subclass",
+          "cantrips": 3,
+          "prepared_spells": 6,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 2
+        },
+        {
+          "name": "Level 4",
+          "level": 4,
+          "proficiency_bonus": "+2",
+          "features": "Ability Score Improvement",
+          "cantrips": 4,
+          "prepared_spells": 7,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3
+        },
+        {
+          "name": "Level 5",
+          "level": 5,
+          "proficiency_bonus": "+3",
+          "features": "Memorize Spell",
+          "cantrips": 4,
+          "prepared_spells": 9,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 2
+        },
+        {
+          "name": "Level 6",
+          "level": 6,
+          "proficiency_bonus": "+3",
+          "features": "Subclass feature",
+          "cantrips": 4,
+          "prepared_spells": 10,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3
+        },
+        {
+          "name": "Level 7",
+          "level": 7,
+          "proficiency_bonus": "+3",
+          "cantrips": 4,
+          "prepared_spells": 11,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 1
+        },
+        {
+          "name": "Level 8",
+          "level": 8,
+          "proficiency_bonus": "+3",
+          "features": "Ability Score Improvement",
+          "cantrips": 4,
+          "prepared_spells": 12,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 2
+        },
+        {
+          "name": "Level 9",
+          "level": 9,
+          "proficiency_bonus": "+4",
+          "cantrips": 4,
+          "prepared_spells": 14,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 1
+        },
+        {
+          "name": "Level 10",
+          "level": 10,
+          "proficiency_bonus": "+4",
+          "features": "Subclass feature",
+          "cantrips": 5,
+          "prepared_spells": 15,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2
+        },
+        {
+          "name": "Level 11",
+          "level": 11,
+          "proficiency_bonus": "+4",
+          "cantrips": 5,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 12",
+          "level": 12,
+          "proficiency_bonus": "+4",
+          "features": "Ability Score Improvement",
+          "cantrips": 5,
+          "prepared_spells": 16,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1
+        },
+        {
+          "name": "Level 13",
+          "level": 13,
+          "proficiency_bonus": "+5",
+          "cantrips": 5,
+          "prepared_spells": 17,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 14",
+          "level": 14,
+          "proficiency_bonus": "+5",
+          "features": "Subclass feature",
+          "cantrips": 5,
+          "prepared_spells": 18,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1
+        },
+        {
+          "name": "Level 15",
+          "level": 15,
+          "proficiency_bonus": "+5",
+          "cantrips": 5,
+          "prepared_spells": 19,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 16",
+          "level": 16,
+          "proficiency_bonus": "+5",
+          "features": "Ability Score Improvement",
+          "cantrips": 5,
+          "prepared_spells": 21,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1
+        },
+        {
+          "name": "Level 17",
+          "level": 17,
+          "proficiency_bonus": "+6",
+          "cantrips": 5,
+          "prepared_spells": 22,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 2,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 18",
+          "level": 18,
+          "proficiency_bonus": "+6",
+          "features": "Spell Mastery",
+          "cantrips": 5,
+          "prepared_spells": 23,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 1,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 19",
+          "level": 19,
+          "proficiency_bonus": "+6",
+          "features": "Epic Boon",
+          "cantrips": 5,
+          "prepared_spells": 24,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 1,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        },
+        {
+          "name": "Level 20",
+          "level": 20,
+          "proficiency_bonus": "+6",
+          "features": "Signature Spells",
+          "cantrips": 5,
+          "prepared_spells": 25,
+          "level_1_spell_slots": 4,
+          "level_2_spell_slots": 3,
+          "level_3_spell_slots": 3,
+          "level_4_spell_slots": 3,
+          "level_5_spell_slots": 3,
+          "level_6_spell_slots": 2,
+          "level_7_spell_slots": 2,
+          "level_8_spell_slots": 1,
+          "level_9_spell_slots": 1
+        }
+      ],
+      "subclasses_display": "Evoker",
+      "levels": [
+        {
+          "name": "Level 1",
+          "description": "Spellcasting, Ritual Adept, Arcane Recovery. Proficiency bonus +2; cantrips 3; prepared spells 4; spell slots: 2 of level 1."
+        },
+        {
+          "name": "Level 2",
+          "description": "Scholar. Proficiency bonus +2; cantrips 3; prepared spells 5; spell slots: 3 of level 1."
+        },
+        {
+          "name": "Level 3",
+          "description": "Wizard Subclass. Proficiency bonus +2; cantrips 3; prepared spells 6; spell slots: 4 of level 1, 2 of level 2."
+        },
+        {
+          "name": "Level 4",
+          "description": "Ability Score Improvement. Proficiency bonus +2; cantrips 4; prepared spells 7; spell slots: 4 of level 1, 3 of level 2."
+        },
+        {
+          "name": "Level 5",
+          "description": "Memorize Spell. Proficiency bonus +3; cantrips 4; prepared spells 9; spell slots: 4 of level 1, 3 of level 2, 2 of level 3."
+        },
+        {
+          "name": "Level 6",
+          "description": "Subclass feature. Proficiency bonus +3; cantrips 4; prepared spells 10; spell slots: 4 of level 1, 3 of level 2, 3 of level 3."
+        },
+        {
+          "name": "Level 7",
+          "description": "Proficiency bonus +3; cantrips 4; prepared spells 11; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 1 of level 4."
+        },
+        {
+          "name": "Level 8",
+          "description": "Ability Score Improvement. Proficiency bonus +3; cantrips 4; prepared spells 12; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 2 of level 4."
+        },
+        {
+          "name": "Level 9",
+          "description": "Proficiency bonus +4; cantrips 4; prepared spells 14; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 1 of level 5."
+        },
+        {
+          "name": "Level 10",
+          "description": "Subclass feature. Proficiency bonus +4; cantrips 5; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
+        },
+        {
+          "name": "Level 11",
+          "description": "Proficiency bonus +4; cantrips 5; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 12",
+          "description": "Ability Score Improvement. Proficiency bonus +4; cantrips 5; prepared spells 16; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6."
+        },
+        {
+          "name": "Level 13",
+          "description": "Proficiency bonus +5; cantrips 5; prepared spells 17; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 14",
+          "description": "Subclass feature. Proficiency bonus +5; cantrips 5; prepared spells 18; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7."
+        },
+        {
+          "name": "Level 15",
+          "description": "Proficiency bonus +5; cantrips 5; prepared spells 19; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 16",
+          "description": "Ability Score Improvement. Proficiency bonus +5; cantrips 5; prepared spells 21; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8."
+        },
+        {
+          "name": "Level 17",
+          "description": "Proficiency bonus +6; cantrips 5; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 18",
+          "description": "Spell Mastery. Proficiency bonus +6; cantrips 5; prepared spells 23; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 1 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 19",
+          "description": "Epic Boon. Proficiency bonus +6; cantrips 5; prepared spells 24; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 1 of level 7, 1 of level 8, 1 of level 9."
+        },
+        {
+          "name": "Level 20",
+          "description": "Signature Spells. Proficiency bonus +6; cantrips 5; prepared spells 25; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
+        }
+      ],
+      "levels_display": "Levels 1 to 20"
     },
     "tags": [
       "arcane",
       "spellcaster"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   }
 ]

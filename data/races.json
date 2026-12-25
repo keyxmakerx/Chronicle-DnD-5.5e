@@ -5,17 +5,39 @@
     "summary": "Draconic folk with a breath weapon and the resistance of their ancestry.",
     "description": "Dragonborn carry the ancestry of dragons. They choose a draconic ancestry that sets the damage type of their breath weapon and their resistance.",
     "properties": {
-      "size": "Medium",
-      "speed": "30 ft.",
+      "size": "Medium (about 5–7 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Draconic Ancestry, Breath Weapon, Damage Resistance, Darkvision, Draconic Flight"
+      "species_traits": [
+        {
+          "name": "Draconic Ancestry",
+          "description": "Your lineage stems from a dragon progenitor. Choose the kind of dragon from the Draconic Ancestors table. Your choice affects your Breath Weapon and Damage Resistance traits as well as your appearance.\n\n**Dragon: Damage Type**\n\nBlack: Acid\n\nBlue: Lightning\n\nBrass: Fire\n\nBronze: Lightning\n\nCopper: Acid\n\nGold: Fire\n\nGreen: Poison\n\nRed: Fire\n\nSilver: Cold\n\nWhite: Cold"
+        },
+        {
+          "name": "Breath Weapon",
+          "description": "When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\n\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+        },
+        {
+          "name": "Damage Resistance",
+          "description": "You have Resistance to the damage type determined by your Draconic Ancestry trait."
+        },
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 60 feet."
+        },
+        {
+          "name": "Draconic Flight",
+          "description": "When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest."
+        }
+      ],
+      "species_traits_display": "Draconic Ancestry, Breath Weapon, Damage Resistance, Darkvision, Draconic Flight"
     },
     "tags": [
       "humanoid",
       "draconic",
       "darkvision"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "dwarf",
@@ -23,17 +45,35 @@
     "summary": "Bold and hardy, dwarves are skilled warriors, miners, and workers of stone.",
     "description": "Bold and hardy, dwarves are known as skilled warriors, miners, and workers of stone and metal. They are tough, see well in the dark, and have a knack for stonework.",
     "properties": {
-      "size": "Medium",
-      "speed": "30 ft.",
+      "size": "Medium (about 4–5 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Darkvision (120 ft.), Dwarven Resilience, Dwarven Toughness, Stonecunning"
+      "species_traits": [
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 120 feet."
+        },
+        {
+          "name": "Dwarven Resilience",
+          "description": "You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition."
+        },
+        {
+          "name": "Dwarven Toughness",
+          "description": "Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level."
+        },
+        {
+          "name": "Stonecunning",
+          "description": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\n\nYou can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+        }
+      ],
+      "species_traits_display": "Darkvision, Dwarven Resilience, Dwarven Toughness, Stonecunning"
     },
     "tags": [
       "humanoid",
       "darkvision",
       "resilience"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "elf",
@@ -41,17 +81,39 @@
     "summary": "A slender, graceful people with a deep connection to magic and nature.",
     "description": "Elves are a magical people of otherworldly grace. Each belongs to a lineage that grants a particular magical gift, and all share keen senses and a trance in place of sleep.",
     "properties": {
-      "size": "Medium",
-      "speed": "30 ft.",
+      "size": "Medium (about 5–6 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+      "species_traits": [
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 60 feet."
+        },
+        {
+          "name": "Elven Lineage",
+          "description": "You are part of a lineage that grants you supernatural abilities. Choose a lineage from the Elven Lineages table. You gain the level 1 benefit of that lineage.\n\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\n\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).\n\n**Lineage | Level 1 | Level 3 | Level 5**\n\nDrow | The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip. | Faerie Fire | Darkness\n\nHigh Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step\n\nWood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace"
+        },
+        {
+          "name": "Fey Ancestry",
+          "description": "You have Advantage on saving throws you make to avoid or end the Charmed condition."
+        },
+        {
+          "name": "Keen Senses",
+          "description": "You have proficiency in the Insight, Perception, or Survival skill."
+        },
+        {
+          "name": "Trance",
+          "description": "You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness."
+        }
+      ],
+      "species_traits_display": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
     },
     "tags": [
       "humanoid",
       "fey-ancestry",
       "darkvision"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "gnome",
@@ -59,17 +121,39 @@
     "summary": "Small, curious folk whose lineage grants either forest or tinkering magic.",
     "description": "Gnomes are small, inquisitive people. Their lineage gives them a magical gift suited to the forest or to clever tinkering, and a natural wariness of magic used against them.",
     "properties": {
-      "size": "Small",
-      "speed": "30 ft.",
+      "size": "Small (about 3–4 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Darkvision, Gnomish Cunning, Gnomish Lineage"
+      "species_traits": [
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 60 feet."
+        },
+        {
+          "name": "Gnomish Cunning",
+          "description": "You have Advantage on Intelligence, Wisdom, and Charisma saving throws."
+        },
+        {
+          "name": "Gnomish Lineage",
+          "description": "You are part of a lineage that grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):"
+        },
+        {
+          "name": "Forest Gnome",
+          "description": "You know the Minor Illusion cantrip. You also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell."
+        },
+        {
+          "name": "Rock Gnome",
+          "description": "You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny clockwork device (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
+        }
+      ],
+      "species_traits_display": "Darkvision, Gnomish Cunning, Gnomish Lineage, Forest Gnome, Rock Gnome"
     },
     "tags": [
       "humanoid",
       "darkvision",
       "small"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "goliath",
@@ -77,17 +161,55 @@
     "summary": "Towering folk descended from giants, strong and hardy in mountain country.",
     "description": "Goliaths are tall and powerfully built. Each carries a boon from a type of giant in their ancestry and can briefly grow larger.",
     "properties": {
-      "size": "Medium",
-      "speed": "35 ft.",
+      "size": "Medium (about 7–8 feet tall)",
+      "speed": "35 feet",
       "creature_type": "Humanoid",
-      "traits": "Giant Ancestry, Large Form, Powerful Build"
+      "species_traits": [
+        {
+          "name": "Giant Ancestry",
+          "description": "You are descended from Giants. Choose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:"
+        },
+        {
+          "name": "Cloud’s Jaunt (Cloud Giant)",
+          "description": "As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see."
+        },
+        {
+          "name": "Fire’s Burn (Fire Giant)",
+          "description": "When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target."
+        },
+        {
+          "name": "Frost’s Chill (Frost Giant)",
+          "description": "When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn."
+        },
+        {
+          "name": "Hill’s Tumble (Hill Giant)",
+          "description": "When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition."
+        },
+        {
+          "name": "Stone’s Endurance (Stone Giant)",
+          "description": "When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total."
+        },
+        {
+          "name": "Storm’s Thunder (Storm Giant)",
+          "description": "When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature."
+        },
+        {
+          "name": "Large Form",
+          "description": "Starting at character level 5, you can change your size to Large as a Bonus Action if you’re in a big enough space. This transformation lasts for 10 minutes or until you end it (no action required). For that duration, you have Advantage on Strength checks, and your Speed increases by 10 feet. Once you use this trait, you can’t use it again until you finish a Long Rest."
+        },
+        {
+          "name": "Powerful Build",
+          "description": "You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity."
+        }
+      ],
+      "species_traits_display": "Giant Ancestry, Cloud’s Jaunt (Cloud Giant), Fire’s Burn (Fire Giant), Frost’s Chill (Frost Giant), Hill’s Tumble (Hill Giant), Stone’s Endurance (Stone Giant), Storm’s Thunder (Storm Giant), Large Form, Powerful Build"
     },
     "tags": [
       "humanoid",
       "giant-ancestry",
       "strong"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "halfling",
@@ -95,17 +217,35 @@
     "summary": "Small, brave, and lucky wanderers who slip easily out of danger.",
     "description": "Halflings are small folk known for courage, nimble movement, and good fortune. They can slip past larger creatures and shrug off fear.",
     "properties": {
-      "size": "Small",
-      "speed": "30 ft.",
+      "size": "Small (about 2–3 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Brave, Halfling Nimbleness, Luck, Naturally Stealthy"
+      "species_traits": [
+        {
+          "name": "Brave",
+          "description": "You have Advantage on saving throws you make to avoid or end the Frightened condition."
+        },
+        {
+          "name": "Halfling Nimbleness",
+          "description": "You can move through the space of any creature that is a size larger than you, but you can’t stop in the same space."
+        },
+        {
+          "name": "Luck",
+          "description": "When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll."
+        },
+        {
+          "name": "Naturally Stealthy",
+          "description": "You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you."
+        }
+      ],
+      "species_traits_display": "Brave, Halfling Nimbleness, Luck, Naturally Stealthy"
     },
     "tags": [
       "humanoid",
       "lucky",
       "small"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "human",
@@ -113,16 +253,30 @@
     "summary": "The most adaptable and ambitious people among the common species.",
     "description": "Humans are the most adaptable and ambitious people among the common species. They are resourceful, skilled, and versatile, and they take an extra feat of their choice.",
     "properties": {
-      "size": "Medium or Small",
-      "speed": "30 ft.",
+      "size": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Resourceful, Skillful, Versatile"
+      "species_traits": [
+        {
+          "name": "Resourceful",
+          "description": "You gain Heroic Inspiration whenever you finish a Long Rest."
+        },
+        {
+          "name": "Skillful",
+          "description": "You gain proficiency in one skill of your choice."
+        },
+        {
+          "name": "Versatile",
+          "description": "You gain an Origin feat of your choice (see “Feats”). Skilled is recommended."
+        }
+      ],
+      "species_traits_display": "Resourceful, Skillful, Versatile"
     },
     "tags": [
       "humanoid",
       "versatile"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "orc",
@@ -130,17 +284,31 @@
     "summary": "Tireless, powerful folk who surge with energy in a fight.",
     "description": "Orcs are powerful and enduring. They see well in the dark, can dash forward with a burst of adrenaline, and refuse to fall at the edge of death.",
     "properties": {
-      "size": "Medium",
-      "speed": "30 ft.",
+      "size": "Medium (about 6–7 feet tall)",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Adrenaline Rush, Darkvision (120 ft.), Relentless Endurance"
+      "species_traits": [
+        {
+          "name": "Adrenaline Rush",
+          "description": "You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.\n\nYou can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest."
+        },
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 120 feet."
+        },
+        {
+          "name": "Relentless Endurance",
+          "description": "When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can’t do so again until you finish a Long Rest."
+        }
+      ],
+      "species_traits_display": "Adrenaline Rush, Darkvision, Relentless Endurance"
     },
     "tags": [
       "humanoid",
       "darkvision",
       "endurance"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   },
   {
     "id": "tiefling",
@@ -148,16 +316,30 @@
     "summary": "Heirs of the Lower Planes, marked by fiendish magic.",
     "description": "Tieflings carry a fiendish legacy that grants resistance and innate spells according to their ancestry, and an unsettling presence.",
     "properties": {
-      "size": "Small or Medium",
-      "speed": "30 ft.",
+      "size": "Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species",
+      "speed": "30 feet",
       "creature_type": "Humanoid",
-      "traits": "Darkvision, Fiendish Legacy, Otherworldly Presence"
+      "species_traits": [
+        {
+          "name": "Darkvision",
+          "description": "You have Darkvision with a range of 60 feet."
+        },
+        {
+          "name": "Fiendish Legacy",
+          "description": "You are the recipient of a legacy that grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the level 1 benefit of the chosen legacy.\n\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\n\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\n\n**Legacy | Level 1 | Level 3 | Level 5**\n\nAbyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person\n\nChthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement\n\nInfernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness"
+        },
+        {
+          "name": "Otherworldly Presence",
+          "description": "You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish Legacy trait."
+        }
+      ],
+      "species_traits_display": "Darkvision, Fiendish Legacy, Otherworldly Presence"
     },
     "tags": [
       "humanoid",
       "fiendish",
       "darkvision"
     ],
-    "source": "SRD 5.2"
+    "source": "SRD 5.2.1"
   }
 ]

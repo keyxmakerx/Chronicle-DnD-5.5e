@@ -227,8 +227,14 @@
             { "step": "race", "property": "hit_points_per_level" },
             { "modifier_of": "con" }
           ] },
-          { "fields": ["ac"], "parts": [{ "value": 10 }, { "modifier_of": "dex" }] },
-          { "fields": ["proficiency_bonus"], "parts": [{ "value": 2 }] }
+          { "fields": ["ac"], "keep": true, "parts": [
+            { "value": 10 },
+            { "modifier_of": "dex" },
+            { "step": "class", "property": "unarmored_defense", "modifier": true },
+            { "step": "subclass", "property": "unarmored_defense", "modifier": true }
+          ] },
+          { "fields": ["proficiency_bonus"], "parts": [{ "value": 2 }] },
+          { "fields": ["level"], "parts": [{ "value": 1 }] }
         ],
         "figures": [
           { "label": "Hit Points", "field": "hp_max" },

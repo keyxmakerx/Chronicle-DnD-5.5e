@@ -179,3 +179,16 @@ test('each class has twenty levels, and its features name a real class and subcl
     assert.ok(p.level >= 1 && p.level <= 20, id);
   }
 });
+
+test('a class or subclass whose features change Armor Class without armor names the score it adds', () => {
+  const said = {}, set = {};
+  for (const { properties: p, description } of data['class-features']) {
+    const m = /base Armor Class equals 10 plus your Dexterity and (\w+) modifiers/.exec(description);
+    if (m) said[p.subclass || p.class] = m[1].slice(0, 3).toLowerCase();
+  }
+  for (const { name, properties: p } of data.classes) {
+    for (const [who, props] of [[name, p], ...p.subclasses.map((s) => [s.name, s])]) if (props.unarmored_defense) set[who] = props.unarmored_defense;
+  }
+  assert.deepEqual(set, { Barbarian: 'con', Monk: 'wis', 'Draconic Sorcery': 'cha' });
+  assert.deepEqual(set, said);
+});

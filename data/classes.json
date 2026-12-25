@@ -286,7 +286,8 @@
           "description": "Primal Champion. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "unarmored_defense": "con"
     },
     "tags": [
       "martial",
@@ -2054,7 +2055,8 @@
           "description": "Body and Mind. Proficiency bonus +6; martial arts 1d12; focus points 20; unarmored movement +30 ft."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "unarmored_defense": "wis"
     },
     "tags": [
       "martial",
@@ -3002,7 +3004,8 @@
       "subclasses": [
         {
           "name": "Draconic Sorcery",
-          "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor."
+          "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.",
+          "unarmored_defense": "cha"
         }
       ],
       "level_table": [

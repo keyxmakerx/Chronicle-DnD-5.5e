@@ -187,9 +187,9 @@
       "category": "character",
       "foundry_actor_type": "character",
       "fields": [
-        { "key": "race", "label": "Species", "type": "string", "foundry_collection": "items", "foundry_item_type": ["race"], "foundry_item_single": true, "creator": { "needed": true } },
-        { "key": "class", "label": "Class", "type": "string", "creator": { "needed": true } },
-        { "key": "subclass", "label": "Subclass", "type": "string", "creator": { "at": 3, "from": { "step": "class", "property": "subclasses" } } },
+        { "key": "race", "label": "Species", "type": "string", "foundry_collection": "items", "foundry_item_type": ["race"], "foundry_item_single": true, "creator": { "needed": true, "grants": { "property": "pick_grants", "field": "skills_json", "fields": { "ability": "spells_json" } } } },
+        { "key": "class", "label": "Class", "type": "string", "foundry_collection": "items", "foundry_item_type": ["class"], "foundry_item_single": true, "creator": { "needed": true, "grants": { "property": "pick_grants", "field": "skills_json", "fields": { "ability": "spells_json" } } } },
+        { "key": "subclass", "label": "Subclass", "type": "string", "foundry_collection": "items", "foundry_item_type": ["subclass"], "foundry_item_single": true, "creator": { "at": 3, "from": { "step": "class", "property": "subclasses" } } },
         { "key": "level", "label": "Level", "type": "number", "foundry_path": "system.details.level", "foundry_writable": false },
         { "key": "alignment", "label": "Alignment", "type": "string" },
         { "key": "str", "label": "Strength", "type": "number", "foundry_path": "system.abilities.str.value" },
@@ -199,17 +199,34 @@
         { "key": "wis", "label": "Wisdom", "type": "number", "foundry_path": "system.abilities.wis.value" },
         { "key": "cha", "label": "Charisma", "type": "number", "foundry_path": "system.abilities.cha.value" },
         { "key": "hp_max", "label": "Max HP", "type": "number", "foundry_path": "system.attributes.hp.max" },
-        { "key": "hp_current", "label": "Current HP", "type": "number", "foundry_path": "system.attributes.hp.value" },
-        { "key": "ac", "label": "Armor Class", "type": "number", "foundry_path": "system.attributes.ac.value", "foundry_writable": false },
+        { "key": "hp_current", "label": "Current HP", "type": "number", "foundry_path": "system.attributes.hp.value", "play": { "edit": "owner", "kind": "counter", "max_field": "hp_max", "step": 1 } },
+        { "key": "hp_temp", "label": "Temporary HP", "type": "number", "foundry_path": "system.attributes.hp.temp", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "ac", "label": "Armor Class", "type": "number", "foundry_path": "system.attributes.ac.value", "foundry_writable": false, "play": { "edit": "owner", "kind": "counter", "min": 0, "max": 40, "step": 1 } },
         { "key": "speed", "label": "Speed", "type": "string", "foundry_path": "system.attributes.movement.walk", "foundry_writable": false },
         { "key": "proficiency_bonus", "label": "Proficiency Bonus", "type": "number", "foundry_path": "system.attributes.prof", "foundry_writable": false },
+        { "key": "slots_1", "label": "Level 1 spell slots left", "type": "number", "foundry_path": "system.spells.spell1.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_2", "label": "Level 2 spell slots left", "type": "number", "foundry_path": "system.spells.spell2.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_3", "label": "Level 3 spell slots left", "type": "number", "foundry_path": "system.spells.spell3.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_4", "label": "Level 4 spell slots left", "type": "number", "foundry_path": "system.spells.spell4.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_5", "label": "Level 5 spell slots left", "type": "number", "foundry_path": "system.spells.spell5.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_6", "label": "Level 6 spell slots left", "type": "number", "foundry_path": "system.spells.spell6.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_7", "label": "Level 7 spell slots left", "type": "number", "foundry_path": "system.spells.spell7.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_8", "label": "Level 8 spell slots left", "type": "number", "foundry_path": "system.spells.spell8.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "slots_9", "label": "Level 9 spell slots left", "type": "number", "foundry_path": "system.spells.spell9.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
+        { "key": "pact_slots", "label": "Pact Magic slots left", "type": "number", "foundry_path": "system.spells.pact.value", "play": { "edit": "owner", "kind": "counter", "min": 0, "step": 1 } },
         { "key": "cp", "label": "Copper (cp)", "type": "number", "foundry_path": "system.currency.cp" },
         { "key": "sp", "label": "Silver (sp)", "type": "number", "foundry_path": "system.currency.sp" },
         { "key": "ep", "label": "Electrum (ep)", "type": "number", "foundry_path": "system.currency.ep" },
         { "key": "gp", "label": "Gold (gp)", "type": "number", "foundry_path": "system.currency.gp" },
         { "key": "pp", "label": "Platinum (pp)", "type": "number", "foundry_path": "system.currency.pp" },
-        { "key": "background", "label": "Background", "type": "string", "foundry_collection": "items", "foundry_item_type": ["background"], "foundry_item_single": true, "creator": { "needed": true } },
+        { "key": "background", "label": "Background", "type": "string", "foundry_collection": "items", "foundry_item_type": ["background"], "foundry_item_single": true, "creator": { "needed": true, "grants": { "property": "pick_grants", "field": "skills_json", "fields": { "ability": "spells_json" } } } },
         { "key": "features_json", "label": "Features", "type": "string", "json_list": true, "format": "A JSON list as text, one entry per feature: its name, or an object with `name`, `description` and `level`" },
+        { "key": "skills_json", "label": "Skills", "type": "string", "json_list": true, "format": "A JSON list as text of the skills the hero is trained in, by name, e.g. [\"Arcana\", \"Sleight of Hand\"]" },
+        { "key": "expertise_json", "label": "Expertise", "type": "string", "json_list": true, "format": "A JSON list as text of the skills the hero has Expertise in, by name; each is also in the skills list", "play": { "edit": "owner", "kind": "names" } },
+        { "key": "foundry_skills_json", "label": "Skills from Foundry", "type": "string", "foundry_path": "system.skills", "foundry_writable": false },
+        { "key": "spells_json", "label": "Spells", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's cantrips and prepared spells: a name, or an object with `name`, `level` and `prepared`", "foundry_collection": "items", "foundry_item_type": ["spell"], "foundry_item_fields": { "name": "name", "level": "system.level", "prepared": "system.prepared" }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
+        { "key": "weapons_json", "label": "Weapons", "type": "string", "json_list": true, "format": "A JSON list as text of the hero's weapons: a name, or an object with `name`, `equipped`, `base` and `bonus`", "foundry_collection": "items", "foundry_item_type": ["weapon"], "foundry_item_fields": { "name": "name", "equipped": "system.equipped", "base": "system.type.baseItem", "bonus": "system.magicalBonus" }, "foundry_writable": true, "play": { "edit": "owner", "kind": "names" } },
+        { "key": "conditions_json", "label": "Conditions", "type": "string", "json_list": true, "format": "A JSON list as text of condition ids, e.g. [\"poisoned\", \"prone\"]", "foundry_path": "statuses", "foundry_writable": false, "play": { "edit": "owner", "kind": "conditions", "options": ["blinded", "charmed", "deafened", "exhaustion", "frightened", "grappled", "incapacitated", "invisible", "paralyzed", "petrified", "poisoned", "prone", "restrained", "stunned", "unconscious"], "to_foundry": true } },
         { "key": "player_name", "label": "Player Name", "type": "string" }
       ],
       "creator_order": ["class", "background", "race"],
@@ -330,6 +347,18 @@
   },
   "widgets": [
     {
+      "slug": "dnd-hero-sheet",
+      "name": "Hero Sheet",
+      "description": "The D&D hero sheet, read as one turn: hit points, Armor Class and spell slots, then actions, bonus actions and reactions. It takes the place of a hero page's content, through the manifest's renderers.",
+      "icon": "fa-shield-halved",
+      "script_file": "widgets/hero-sheet.js",
+      "on_sight": true,
+      "config": [
+        { "key": "entity_id", "label": "Entity ID", "type": "string" },
+        { "key": "campaign_id", "label": "Campaign ID", "type": "string" }
+      ]
+    },
+    {
       "slug": "encounter-totals",
       "name": "Encounter Totals",
       "description": "The fight's totals in the encounter builder: heroes and levels, creatures and XP, and a bar against the XP the DM says the party handles. Chronicle loads it itself; there is nothing to place.",
@@ -340,6 +369,10 @@
       "host_mounted": true,
       "config": []
     }
+  ],
+  "renderers": [
+    { "slug": "dnd5e-character", "widget": "dnd-hero-sheet", "description": "The hero sheet on the Character pages this package makes." },
+    { "preset_category": "character", "widget": "dnd-hero-sheet", "description": "The hero sheet on any other page type whose pages are heroes." }
   ],
   "relation_presets": [
     { "slug": "ally", "name": "Ally", "reverse_name": "Ally" },

@@ -110,7 +110,30 @@
         }
       ],
       "size_category": "Medium",
-      "species_traits_display": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+      "species_traits_display": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance",
+      "pick_grants": [
+        {
+          "label": "Elf",
+          "count": 1,
+          "options": [
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "humanoid",
@@ -278,7 +301,105 @@
         }
       ],
       "size_category": "Medium or Small",
-      "species_traits_display": "Resourceful, Skillful, Versatile"
+      "species_traits_display": "Resourceful, Skillful, Versatile",
+      "pick_grants": [
+        {
+          "label": "Human",
+          "count": 1,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Performance",
+              "value": "Performance",
+              "description": "Charisma."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Sleight of Hand",
+              "value": "Sleight of Hand",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "humanoid",

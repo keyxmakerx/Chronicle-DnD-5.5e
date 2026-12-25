@@ -1,6 +1,6 @@
 // Pins the character fields that travel to Foundry as items: race and
-// background swap the sheet's one item of that type, and class stays
-// Chronicle-only because it drives the dnd5e system's own advancement.
+// background swap the sheet's one item of that type, and class is only read
+// because it drives the dnd5e system's own advancement.
 //
 //   node --test tools/*.mjs
 import { test } from 'node:test';
@@ -21,10 +21,24 @@ test('race and background map to the one dnd5e item of their type', () => {
   }
 });
 
-test('class is not mapped: Foundry builds it with its own advancement', () => {
-  const f = field('class');
-  assert.equal(f.foundry_collection, undefined);
-  assert.equal(f.foundry_path, undefined);
+test('class and subclass are read off their items; the module never writes those types', () => {
+  for (const key of ['class', 'subclass']) {
+    const f = field(key);
+    assert.equal(f.foundry_collection, 'items', key);
+    assert.deepEqual(f.foundry_item_type, [key]);
+    assert.equal(f.foundry_item_single, true, key);
+    assert.equal(f.foundry_path, undefined, key);
+  }
+});
+
+test('spells and weapons travel both ways by name; skills and conditions keep Foundry\'s own shape', () => {
+  for (const [key, type] of [['spells_json', 'spell'], ['weapons_json', 'weapon']]) {
+    const f = field(key);
+    assert.deepEqual([f.foundry_collection, f.foundry_item_type, f.foundry_writable, f.json_list], ['items', [type], true, true], key);
+    assert.equal(f.foundry_item_fields.name, 'name', key);
+  }
+  assert.equal(field('skills_json').foundry_path, undefined, 'names picked in Chronicle are not Foundry\'s skill object');
+  assert.deepEqual([field('foundry_skills_json').foundry_path, field('foundry_skills_json').foundry_writable], ['system.skills', false]);
 });
 
 const monster = manifest.entity_presets.find((p) => p.slug === 'dnd5e-monster');

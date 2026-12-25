@@ -1,0 +1,2633 @@
+[
+  {
+    "id": "club",
+    "name": "Club",
+    "summary": "Simple Melee Weapon: 1d4 Bludgeoning, Light.",
+    "description": "Simple Melee Weapon. Damage 1d4 Bludgeoning. Properties: Light. Mastery: Slow.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 SP",
+      "weight": "2 lb.",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Light",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "dagger",
+    "name": "Dagger",
+    "summary": "Simple Melee Weapon: 1d4 Piercing, Finesse, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d4 Piercing. Properties: Finesse, Light, Thrown (Range 20/60). Mastery: Nick.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 GP",
+      "weight": "1 lb.",
+      "damage": "1d4 Piercing",
+      "weapon_properties": "Finesse, Light, Thrown (Range 20/60)",
+      "mastery": "Nick"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "greatclub",
+    "name": "Greatclub",
+    "summary": "Simple Melee Weapon: 1d8 Bludgeoning, Two-Handed.",
+    "description": "Simple Melee Weapon. Damage 1d8 Bludgeoning. Properties: Two-Handed. Mastery: Push.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 SP",
+      "weight": "10 lb.",
+      "damage": "1d8 Bludgeoning",
+      "weapon_properties": "Two-Handed",
+      "mastery": "Push"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "handaxe",
+    "name": "Handaxe",
+    "summary": "Simple Melee Weapon: 1d6 Slashing, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d6 Slashing. Properties: Light, Thrown (Range 20/60). Mastery: Vex.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 GP",
+      "weight": "2 lb.",
+      "damage": "1d6 Slashing",
+      "weapon_properties": "Light, Thrown (Range 20/60)",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "javelin",
+    "name": "Javelin",
+    "summary": "Simple Melee Weapon: 1d6 Piercing, Thrown (Range 30/120).",
+    "description": "Simple Melee Weapon. Damage 1d6 Piercing. Properties: Thrown (Range 30/120). Mastery: Slow.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 SP",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Thrown (Range 30/120)",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "light-hammer",
+    "name": "Light Hammer",
+    "summary": "Simple Melee Weapon: 1d4 Bludgeoning, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d4 Bludgeoning. Properties: Light, Thrown (Range 20/60). Mastery: Nick.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 GP",
+      "weight": "2 lb.",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Light, Thrown (Range 20/60)",
+      "mastery": "Nick"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "mace",
+    "name": "Mace",
+    "summary": "Simple Melee Weapon: 1d6 Bludgeoning.",
+    "description": "Simple Melee Weapon. Damage 1d6 Bludgeoning. Properties: none. Mastery: Sap.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 GP",
+      "weight": "4 lb.",
+      "damage": "1d6 Bludgeoning",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Quarterstaff",
+    "summary": "Simple Melee Weapon: 1d6 Bludgeoning, Versatile (1d8).",
+    "description": "Simple Melee Weapon. Damage 1d6 Bludgeoning. Properties: Versatile (1d8). Mastery: Topple.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 SP",
+      "weight": "4 lb.",
+      "damage": "1d6 Bludgeoning",
+      "weapon_properties": "Versatile (1d8)",
+      "mastery": "Topple"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "sickle",
+    "name": "Sickle",
+    "summary": "Simple Melee Weapon: 1d4 Slashing, Light.",
+    "description": "Simple Melee Weapon. Damage 1d4 Slashing. Properties: Light. Mastery: Nick.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 GP",
+      "weight": "2 lb.",
+      "damage": "1d4 Slashing",
+      "weapon_properties": "Light",
+      "mastery": "Nick"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "spear",
+    "name": "Spear",
+    "summary": "Simple Melee Weapon: 1d6 Piercing, Thrown (Range 20/60), Versatile (1d8).",
+    "description": "Simple Melee Weapon. Damage 1d6 Piercing. Properties: Thrown (Range 20/60), Versatile (1d8). Mastery: Sap.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 GP",
+      "weight": "3 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Thrown (Range 20/60), Versatile (1d8)",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "summary": "Simple Ranged Weapon: 1d4 Piercing, Finesse, Thrown (Range 20/60).",
+    "description": "Simple Ranged Weapon. Damage 1d4 Piercing. Properties: Finesse, Thrown (Range 20/60). Mastery: Vex.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "5 CP",
+      "weight": "1/4 lb.",
+      "damage": "1d4 Piercing",
+      "weapon_properties": "Finesse, Thrown (Range 20/60)",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "light-crossbow",
+    "name": "Light Crossbow",
+    "summary": "Simple Ranged Weapon: 1d8 Piercing, Ammunition (Range 80/320; Bolt), Loading, Two-Handed.",
+    "description": "Simple Ranged Weapon. Damage 1d8 Piercing. Properties: Ammunition (Range 80/320; Bolt), Loading, Two-Handed. Mastery: Slow.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "25 GP",
+      "weight": "5 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Ammunition (Range 80/320; Bolt), Loading, Two-Handed",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "summary": "Simple Ranged Weapon: 1d6 Piercing, Ammunition (Range 80/320; Arrow), Two-Handed.",
+    "description": "Simple Ranged Weapon. Damage 1d6 Piercing. Properties: Ammunition (Range 80/320; Arrow), Two-Handed. Mastery: Vex.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "25 GP",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Ammunition (Range 80/320; Arrow), Two-Handed",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "sling",
+    "name": "Sling",
+    "summary": "Simple Ranged Weapon: 1d4 Bludgeoning, Ammunition (Range 30/120; Bullet).",
+    "description": "Simple Ranged Weapon. Damage 1d4 Bludgeoning. Properties: Ammunition (Range 30/120; Bullet). Mastery: Slow.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "1 SP",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Ammunition (Range 30/120; Bullet)",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "battleaxe",
+    "name": "Battleaxe",
+    "summary": "Martial Melee Weapon: 1d8 Slashing, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Slashing. Properties: Versatile (1d10). Mastery: Topple.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 GP",
+      "weight": "4 lb.",
+      "damage": "1d8 Slashing",
+      "weapon_properties": "Versatile (1d10)",
+      "mastery": "Topple"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "flail",
+    "name": "Flail",
+    "summary": "Martial Melee Weapon: 1d8 Bludgeoning.",
+    "description": "Martial Melee Weapon. Damage 1d8 Bludgeoning. Properties: none. Mastery: Sap.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 GP",
+      "weight": "2 lb.",
+      "damage": "1d8 Bludgeoning",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "glaive",
+    "name": "Glaive",
+    "summary": "Martial Melee Weapon: 1d10 Slashing, Heavy, Reach, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Slashing. Properties: Heavy, Reach, Two-Handed. Mastery: Graze.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "20 GP",
+      "weight": "6 lb.",
+      "damage": "1d10 Slashing",
+      "weapon_properties": "Heavy, Reach, Two-Handed",
+      "mastery": "Graze"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "greataxe",
+    "name": "Greataxe",
+    "summary": "Martial Melee Weapon: 1d12 Slashing, Heavy, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 1d12 Slashing. Properties: Heavy, Two-Handed. Mastery: Cleave.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "30 GP",
+      "weight": "7 lb.",
+      "damage": "1d12 Slashing",
+      "weapon_properties": "Heavy, Two-Handed",
+      "mastery": "Cleave"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "summary": "Martial Melee Weapon: 2d6 Slashing, Heavy, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 2d6 Slashing. Properties: Heavy, Two-Handed. Mastery: Graze.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "50 GP",
+      "weight": "6 lb.",
+      "damage": "2d6 Slashing",
+      "weapon_properties": "Heavy, Two-Handed",
+      "mastery": "Graze"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "summary": "Martial Melee Weapon: 1d10 Slashing, Heavy, Reach, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Slashing. Properties: Heavy, Reach, Two-Handed. Mastery: Cleave.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "20 GP",
+      "weight": "6 lb.",
+      "damage": "1d10 Slashing",
+      "weapon_properties": "Heavy, Reach, Two-Handed",
+      "mastery": "Cleave"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "lance",
+    "name": "Lance",
+    "summary": "Martial Melee Weapon: 1d10 Piercing, Heavy, Reach, Two-Handed (unless mounted).",
+    "description": "Martial Melee Weapon. Damage 1d10 Piercing. Properties: Heavy, Reach, Two-Handed (unless mounted). Mastery: Topple.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 GP",
+      "weight": "6 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Heavy, Reach, Two-Handed (unless mounted)",
+      "mastery": "Topple"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "longsword",
+    "name": "Longsword",
+    "summary": "Martial Melee Weapon: 1d8 Slashing, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Slashing. Properties: Versatile (1d10). Mastery: Sap.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 GP",
+      "weight": "3 lb.",
+      "damage": "1d8 Slashing",
+      "weapon_properties": "Versatile (1d10)",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "maul",
+    "name": "Maul",
+    "summary": "Martial Melee Weapon: 2d6 Bludgeoning, Heavy, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 2d6 Bludgeoning. Properties: Heavy, Two-Handed. Mastery: Topple.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 GP",
+      "weight": "10 lb.",
+      "damage": "2d6 Bludgeoning",
+      "weapon_properties": "Heavy, Two-Handed",
+      "mastery": "Topple"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "morningstar",
+    "name": "Morningstar",
+    "summary": "Martial Melee Weapon: 1d8 Piercing.",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: none. Mastery: Sap.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 GP",
+      "weight": "4 lb.",
+      "damage": "1d8 Piercing",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "pike",
+    "name": "Pike",
+    "summary": "Martial Melee Weapon: 1d10 Piercing, Heavy, Reach, Two-Handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Piercing. Properties: Heavy, Reach, Two-Handed. Mastery: Push.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 GP",
+      "weight": "18 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Heavy, Reach, Two-Handed",
+      "mastery": "Push"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "rapier",
+    "name": "Rapier",
+    "summary": "Martial Melee Weapon: 1d8 Piercing, Finesse.",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: Finesse. Mastery: Vex.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "25 GP",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Finesse",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "scimitar",
+    "name": "Scimitar",
+    "summary": "Martial Melee Weapon: 1d6 Slashing, Finesse, Light.",
+    "description": "Martial Melee Weapon. Damage 1d6 Slashing. Properties: Finesse, Light. Mastery: Nick.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "25 GP",
+      "weight": "3 lb.",
+      "damage": "1d6 Slashing",
+      "weapon_properties": "Finesse, Light",
+      "mastery": "Nick"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "shortsword",
+    "name": "Shortsword",
+    "summary": "Martial Melee Weapon: 1d6 Piercing, Finesse, Light.",
+    "description": "Martial Melee Weapon. Damage 1d6 Piercing. Properties: Finesse, Light. Mastery: Vex.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 GP",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Finesse, Light",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "trident",
+    "name": "Trident",
+    "summary": "Martial Melee Weapon: 1d8 Piercing, Thrown (Range 20/60), Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: Thrown (Range 20/60), Versatile (1d10). Mastery: Topple.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 GP",
+      "weight": "4 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Thrown (Range 20/60), Versatile (1d10)",
+      "mastery": "Topple"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "warhammer",
+    "name": "Warhammer",
+    "summary": "Martial Melee Weapon: 1d8 Bludgeoning, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Bludgeoning. Properties: Versatile (1d10). Mastery: Push.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 GP",
+      "weight": "5 lb.",
+      "damage": "1d8 Bludgeoning",
+      "weapon_properties": "Versatile (1d10)",
+      "mastery": "Push"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "war-pick",
+    "name": "War Pick",
+    "summary": "Martial Melee Weapon: 1d8 Piercing, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: Versatile (1d10). Mastery: Sap.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 GP",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Versatile (1d10)",
+      "mastery": "Sap"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "whip",
+    "name": "Whip",
+    "summary": "Martial Melee Weapon: 1d4 Slashing, Finesse, Reach.",
+    "description": "Martial Melee Weapon. Damage 1d4 Slashing. Properties: Finesse, Reach. Mastery: Slow.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "2 GP",
+      "weight": "3 lb.",
+      "damage": "1d4 Slashing",
+      "weapon_properties": "Finesse, Reach",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "blowgun",
+    "name": "Blowgun",
+    "summary": "Martial Ranged Weapon: 1 Piercing, Ammunition (Range 25/100; Needle), Loading.",
+    "description": "Martial Ranged Weapon. Damage 1 Piercing. Properties: Ammunition (Range 25/100; Needle), Loading. Mastery: Vex.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "10 GP",
+      "weight": "1 lb.",
+      "damage": "1 Piercing",
+      "weapon_properties": "Ammunition (Range 25/100; Needle), Loading",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "hand-crossbow",
+    "name": "Hand Crossbow",
+    "summary": "Martial Ranged Weapon: 1d6 Piercing, Ammunition (Range 30/120; Bolt), Light, Loading.",
+    "description": "Martial Ranged Weapon. Damage 1d6 Piercing. Properties: Ammunition (Range 30/120; Bolt), Light, Loading. Mastery: Vex.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "75 GP",
+      "weight": "3 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Ammunition (Range 30/120; Bolt), Light, Loading",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "heavy-crossbow",
+    "name": "Heavy Crossbow",
+    "summary": "Martial Ranged Weapon: 1d10 Piercing, Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed.",
+    "description": "Martial Ranged Weapon. Damage 1d10 Piercing. Properties: Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed. Mastery: Push.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "50 GP",
+      "weight": "18 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed",
+      "mastery": "Push"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "longbow",
+    "name": "Longbow",
+    "summary": "Martial Ranged Weapon: 1d8 Piercing, Ammunition (Range 150/600; Arrow), Heavy, Two-Handed.",
+    "description": "Martial Ranged Weapon. Damage 1d8 Piercing. Properties: Ammunition (Range 150/600; Arrow), Heavy, Two-Handed. Mastery: Slow.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "50 GP",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Ammunition (Range 150/600; Arrow), Heavy, Two-Handed",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "musket",
+    "name": "Musket",
+    "summary": "Martial Ranged Weapon: 1d12 Piercing, Ammunition (Range 40/120; Bullet), Loading, Two-Handed.",
+    "description": "Martial Ranged Weapon. Damage 1d12 Piercing. Properties: Ammunition (Range 40/120; Bullet), Loading, Two-Handed. Mastery: Slow.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "500 GP",
+      "weight": "10 lb.",
+      "damage": "1d12 Piercing",
+      "weapon_properties": "Ammunition (Range 40/120; Bullet), Loading, Two-Handed",
+      "mastery": "Slow"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "pistol",
+    "name": "Pistol",
+    "summary": "Martial Ranged Weapon: 1d10 Piercing, Ammunition (Range 30/90; Bullet), Loading.",
+    "description": "Martial Ranged Weapon. Damage 1d10 Piercing. Properties: Ammunition (Range 30/90; Bullet), Loading. Mastery: Vex.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "250 GP",
+      "weight": "3 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Ammunition (Range 30/90; Bullet), Loading",
+      "mastery": "Vex"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "padded-armor",
+    "name": "Padded Armor",
+    "summary": "Light Armor: AC 11 + Dex modifier.",
+    "description": "Light Armor. Armor Class 11 + Dex modifier. You have Disadvantage on Dexterity (Stealth) checks while wearing it. 1 Minute to Don or Doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "5 GP",
+      "weight": "8 lb.",
+      "armor_class": "11 + Dex modifier",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "leather-armor",
+    "name": "Leather Armor",
+    "summary": "Light Armor: AC 11 + Dex modifier.",
+    "description": "Light Armor. Armor Class 11 + Dex modifier. 1 Minute to Don or Doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "10 GP",
+      "weight": "10 lb.",
+      "armor_class": "11 + Dex modifier"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "studded-leather-armor",
+    "name": "Studded Leather Armor",
+    "summary": "Light Armor: AC 12 + Dex modifier.",
+    "description": "Light Armor. Armor Class 12 + Dex modifier. 1 Minute to Don or Doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "45 GP",
+      "weight": "13 lb.",
+      "armor_class": "12 + Dex modifier"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "hide-armor",
+    "name": "Hide Armor",
+    "summary": "Medium Armor: AC 12 + Dex modifier (max 2).",
+    "description": "Medium Armor. Armor Class 12 + Dex modifier (max 2). 5 Minutes to Don and 1 Minute to Doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "10 GP",
+      "weight": "12 lb.",
+      "armor_class": "12 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "chain-shirt",
+    "name": "Chain Shirt",
+    "summary": "Medium Armor: AC 13 + Dex modifier (max 2).",
+    "description": "Medium Armor. Armor Class 13 + Dex modifier (max 2). 5 Minutes to Don and 1 Minute to Doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "50 GP",
+      "weight": "20 lb.",
+      "armor_class": "13 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "scale-mail",
+    "name": "Scale Mail",
+    "summary": "Medium Armor: AC 14 + Dex modifier (max 2).",
+    "description": "Medium Armor. Armor Class 14 + Dex modifier (max 2). You have Disadvantage on Dexterity (Stealth) checks while wearing it. 5 Minutes to Don and 1 Minute to Doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "50 GP",
+      "weight": "45 lb.",
+      "armor_class": "14 + Dex modifier (max 2)",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "breastplate",
+    "name": "Breastplate",
+    "summary": "Medium Armor: AC 14 + Dex modifier (max 2).",
+    "description": "Medium Armor. Armor Class 14 + Dex modifier (max 2). 5 Minutes to Don and 1 Minute to Doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "400 GP",
+      "weight": "20 lb.",
+      "armor_class": "14 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "half-plate-armor",
+    "name": "Half Plate Armor",
+    "summary": "Medium Armor: AC 15 + Dex modifier (max 2).",
+    "description": "Medium Armor. Armor Class 15 + Dex modifier (max 2). You have Disadvantage on Dexterity (Stealth) checks while wearing it. 5 Minutes to Don and 1 Minute to Doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "750 GP",
+      "weight": "40 lb.",
+      "armor_class": "15 + Dex modifier (max 2)",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ring-mail",
+    "name": "Ring Mail",
+    "summary": "Heavy Armor: AC 14.",
+    "description": "Heavy Armor. Armor Class 14. You have Disadvantage on Dexterity (Stealth) checks while wearing it. 10 Minutes to Don and 5 Minutes to Doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "30 GP",
+      "weight": "40 lb.",
+      "armor_class": "14",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "chain-mail",
+    "name": "Chain Mail",
+    "summary": "Heavy Armor: AC 16.",
+    "description": "Heavy Armor. Armor Class 16. Strength 13 needed to keep your full speed. You have Disadvantage on Dexterity (Stealth) checks while wearing it. 10 Minutes to Don and 5 Minutes to Doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "75 GP",
+      "weight": "55 lb.",
+      "armor_class": "16",
+      "strength": "Str 13",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "splint-armor",
+    "name": "Splint Armor",
+    "summary": "Heavy Armor: AC 17.",
+    "description": "Heavy Armor. Armor Class 17. Strength 15 needed to keep your full speed. You have Disadvantage on Dexterity (Stealth) checks while wearing it. 10 Minutes to Don and 5 Minutes to Doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "200 GP",
+      "weight": "60 lb.",
+      "armor_class": "17",
+      "strength": "Str 15",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "plate-armor",
+    "name": "Plate Armor",
+    "summary": "Heavy Armor: AC 18.",
+    "description": "Heavy Armor. Armor Class 18. Strength 15 needed to keep your full speed. You have Disadvantage on Dexterity (Stealth) checks while wearing it. 10 Minutes to Don and 5 Minutes to Doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "1,500 GP",
+      "weight": "65 lb.",
+      "armor_class": "18",
+      "strength": "Str 15",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "shield",
+    "name": "Shield",
+    "summary": "Shield: AC +2.",
+    "description": "Shield. Armor Class +2. Utilize Action to Don or Doff.",
+    "properties": {
+      "kind": "Shield",
+      "cost": "10 GP",
+      "weight": "6 lb.",
+      "armor_class": "+2"
+    },
+    "tags": [
+      "armor",
+      "shield"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "alchemists-supplies",
+    "name": "Alchemist’s Supplies",
+    "summary": "Artisan’s tool: identify a substance (DC 15), or start a fire (DC 15).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 8 lb.\n\n**Utilize.** Identify a substance (DC 15), or start a fire (DC 15)\n\n**Craft.** Acid, Alchemist’s Fire, Component Pouch, Oil, Paper, Perfume",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "50 GP",
+      "weight": "8 lb.",
+      "ability": "Intelligence",
+      "utilize": "Identify a substance (DC 15), or start a fire (DC 15)",
+      "craft": "Acid, Alchemist’s Fire, Component Pouch, Oil, Paper, Perfume"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "brewers-supplies",
+    "name": "Brewer’s Supplies",
+    "summary": "Artisan’s tool: detect poisoned drink (DC 15), or identify alcohol (DC 10).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 9 lb.\n\n**Utilize.** Detect poisoned drink (DC 15), or identify alcohol (DC 10)\n\n**Craft.** Antitoxin",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "20 GP",
+      "weight": "9 lb.",
+      "ability": "Intelligence",
+      "utilize": "Detect poisoned drink (DC 15), or identify alcohol (DC 10)",
+      "craft": "Antitoxin"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "calligraphers-supplies",
+    "name": "Calligrapher’s Supplies",
+    "summary": "Artisan’s tool: write text with impressive flourishes that guard against forgery (DC 15).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Write text with impressive flourishes that guard against forgery (DC 15)\n\n**Craft.** Ink, Spell Scroll",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Write text with impressive flourishes that guard against forgery (DC 15)",
+      "craft": "Ink, Spell Scroll"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "carpenters-tools",
+    "name": "Carpenter’s Tools",
+    "summary": "Artisan’s tool: seal or pry open a door or container (DC 20).",
+    "description": "**Ability.** Strength\n\n**Weight.** 6 lb.\n\n**Utilize.** Seal or pry open a door or container (DC 20)\n\n**Craft.** Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "8 GP",
+      "weight": "6 lb.",
+      "ability": "Strength",
+      "utilize": "Seal or pry open a door or container (DC 20)",
+      "craft": "Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "cartographers-tools",
+    "name": "Cartographer’s Tools",
+    "summary": "Artisan’s tool: draft a map of a small area (DC 15).",
+    "description": "**Ability.** Wisdom\n\n**Weight.** 6 lb.\n\n**Utilize.** Draft a map of a small area (DC 15)\n\n**Craft.** Map",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "15 GP",
+      "weight": "6 lb.",
+      "ability": "Wisdom",
+      "utilize": "Draft a map of a small area (DC 15)",
+      "craft": "Map"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "cobblers-tools",
+    "name": "Cobbler’s Tools",
+    "summary": "Artisan’s tool: modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)\n\n**Craft.** Climber’s Kit",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "5 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)",
+      "craft": "Climber’s Kit"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "cooks-utensils",
+    "name": "Cook’s Utensils",
+    "summary": "Artisan’s tool: improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15).",
+    "description": "**Ability.** Wisdom\n\n**Weight.** 8 lb.\n\n**Utilize.** Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)\n\n**Craft.** Rations",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 GP",
+      "weight": "8 lb.",
+      "ability": "Wisdom",
+      "utilize": "Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)",
+      "craft": "Rations"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "glassblowers-tools",
+    "name": "Glassblower’s Tools",
+    "summary": "Artisan’s tool: discern what a glass object held in the past 24 hours (DC 15).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 5 lb.\n\n**Utilize.** Discern what a glass object held in the past 24 hours (DC 15)\n\n**Craft.** Glass Bottle, Magnifying Glass, Spyglass, Vial",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "30 GP",
+      "weight": "5 lb.",
+      "ability": "Intelligence",
+      "utilize": "Discern what a glass object held in the past 24 hours (DC 15)",
+      "craft": "Glass Bottle, Magnifying Glass, Spyglass, Vial"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "jewelers-tools",
+    "name": "Jeweler’s Tools",
+    "summary": "Artisan’s tool: discern a gem’s value (DC 15).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 2 lb.\n\n**Utilize.** Discern a gem’s value (DC 15)\n\n**Craft.** Arcane Focus, Holy Symbol",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "25 GP",
+      "weight": "2 lb.",
+      "ability": "Intelligence",
+      "utilize": "Discern a gem’s value (DC 15)",
+      "craft": "Arcane Focus, Holy Symbol"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "leatherworkers-tools",
+    "name": "Leatherworker’s Tools",
+    "summary": "Artisan’s tool: add a design to a leather item (DC 10).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Add a design to a leather item (DC 10)\n\n**Craft.** Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "5 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Add a design to a leather item (DC 10)",
+      "craft": "Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "masons-tools",
+    "name": "Mason’s Tools",
+    "summary": "Artisan’s tool: chisel a symbol or hole in stone (DC 10).",
+    "description": "**Ability.** Strength\n\n**Weight.** 8 lb.\n\n**Utilize.** Chisel a symbol or hole in stone (DC 10)\n\n**Craft.** Block and Tackle",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 GP",
+      "weight": "8 lb.",
+      "ability": "Strength",
+      "utilize": "Chisel a symbol or hole in stone (DC 10)",
+      "craft": "Block and Tackle"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "painters-supplies",
+    "name": "Painter’s Supplies",
+    "summary": "Artisan’s tool: paint a recognizable image of something you’ve seen (DC 10).",
+    "description": "**Ability.** Wisdom\n\n**Weight.** 5 lb.\n\n**Utilize.** Paint a recognizable image of something you’ve seen (DC 10)\n\n**Craft.** Druidic Focus, Holy Symbol",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 GP",
+      "weight": "5 lb.",
+      "ability": "Wisdom",
+      "utilize": "Paint a recognizable image of something you’ve seen (DC 10)",
+      "craft": "Druidic Focus, Holy Symbol"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "potters-tools",
+    "name": "Potter’s Tools",
+    "summary": "Artisan’s tool: discern what a ceramic object held in the past 24 hours (DC 15).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 3 lb.\n\n**Utilize.** Discern what a ceramic object held in the past 24 hours (DC 15)\n\n**Craft.** Jug, Lamp",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 GP",
+      "weight": "3 lb.",
+      "ability": "Intelligence",
+      "utilize": "Discern what a ceramic object held in the past 24 hours (DC 15)",
+      "craft": "Jug, Lamp"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "smiths-tools",
+    "name": "Smith’s Tools",
+    "summary": "Artisan’s tool: pry open a door or container (DC 20).",
+    "description": "**Ability.** Strength\n\n**Weight.** 8 lb.\n\n**Utilize.** Pry open a door or container (DC 20)\n\n**Craft.** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "20 GP",
+      "weight": "8 lb.",
+      "ability": "Strength",
+      "utilize": "Pry open a door or container (DC 20)",
+      "craft": "Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "tinkers-tools",
+    "name": "Tinker’s Tools",
+    "summary": "Artisan’s tool: assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 10 lb.\n\n**Utilize.** Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)\n\n**Craft.** Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "50 GP",
+      "weight": "10 lb.",
+      "ability": "Dexterity",
+      "utilize": "Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)",
+      "craft": "Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "weavers-tools",
+    "name": "Weaver’s Tools",
+    "summary": "Artisan’s tool: mend a tear in clothing (DC 10), or sew a Tiny design (DC 10).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)\n\n**Craft.** Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)",
+      "craft": "Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "woodcarvers-tools",
+    "name": "Woodcarver’s Tools",
+    "summary": "Artisan’s tool: carve a pattern in wood (DC 10).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Carve a pattern in wood (DC 10)\n\n**Craft.** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Carve a pattern in wood (DC 10)",
+      "craft": "Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "disguise-kit",
+    "name": "Disguise Kit",
+    "summary": "Other Tool: apply makeup (DC 10).",
+    "description": "**Ability.** Charisma\n\n**Weight.** 3 lb.\n\n**Utilize.** Apply makeup (DC 10)\n\n**Craft.** Costume",
+    "properties": {
+      "kind": "Tool",
+      "cost": "25 GP",
+      "weight": "3 lb.",
+      "ability": "Charisma",
+      "utilize": "Apply makeup (DC 10)",
+      "craft": "Costume"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "forgery-kit",
+    "name": "Forgery Kit",
+    "summary": "Other Tool: mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 5 lb.\n\n**Utilize.** Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)",
+    "properties": {
+      "kind": "Tool",
+      "cost": "15 GP",
+      "weight": "5 lb.",
+      "ability": "Dexterity",
+      "utilize": "Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "gaming-set",
+    "name": "Gaming Set",
+    "summary": "Other Tool: discern whether someone is cheating (DC 10), or win the game (DC 20).",
+    "description": "**Ability.** Wisdom\n\n**Utilize.** Discern whether someone is cheating (DC 10), or win the game (DC 20)\n\n**Variants.** Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
+    "properties": {
+      "kind": "Tool",
+      "cost": "Varies",
+      "ability": "Wisdom",
+      "utilize": "Discern whether someone is cheating (DC 10), or win the game (DC 20)"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "herbalism-kit",
+    "name": "Herbalism Kit",
+    "summary": "Other Tool: identify a plant (DC 10).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 3 lb.\n\n**Utilize.** Identify a plant (DC 10)\n\n**Craft.** Antitoxin, Candle, Healer’s Kit, Potion of Healing",
+    "properties": {
+      "kind": "Tool",
+      "cost": "5 GP",
+      "weight": "3 lb.",
+      "ability": "Intelligence",
+      "utilize": "Identify a plant (DC 10)",
+      "craft": "Antitoxin, Candle, Healer’s Kit, Potion of Healing"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "musical-instrument",
+    "name": "Musical Instrument",
+    "summary": "Other Tool: play a known tune (DC 10), or improvise a song (DC 15).",
+    "description": "**Ability.** Charisma\n\n**Weight.** Varies\n\n**Utilize.** Play a known tune (DC 10), or improvise a song (DC 15)\n\n**Variants.** Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)",
+    "properties": {
+      "kind": "Tool",
+      "cost": "Varies",
+      "weight": "Varies",
+      "ability": "Charisma",
+      "utilize": "Play a known tune (DC 10), or improvise a song (DC 15)"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "navigators-tools",
+    "name": "Navigator’s Tools",
+    "summary": "Other Tool: plot a course (DC 10), or determine position by stargazing (DC 15).",
+    "description": "**Ability.** Wisdom\n\n**Weight.** 2 lb.\n\n**Utilize.** Plot a course (DC 10), or determine position by stargazing (DC 15)",
+    "properties": {
+      "kind": "Tool",
+      "cost": "25 GP",
+      "weight": "2 lb.",
+      "ability": "Wisdom",
+      "utilize": "Plot a course (DC 10), or determine position by stargazing (DC 15)"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "poisoners-kit",
+    "name": "Poisoner’s Kit",
+    "summary": "Other Tool: detect a poisoned object (DC 10).",
+    "description": "**Ability.** Intelligence\n\n**Weight.** 2 lb.\n\n**Utilize.** Detect a poisoned object (DC 10)\n\n**Craft.** Basic Poison",
+    "properties": {
+      "kind": "Tool",
+      "cost": "50 GP",
+      "weight": "2 lb.",
+      "ability": "Intelligence",
+      "utilize": "Detect a poisoned object (DC 10)",
+      "craft": "Basic Poison"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "thieves-tools",
+    "name": "Thieves’ Tools",
+    "summary": "Other Tool: pick a lock (DC 15), or disarm a trap (DC 15).",
+    "description": "**Ability.** Dexterity\n\n**Weight.** 1 lb.\n\n**Utilize.** Pick a lock (DC 15), or disarm a trap (DC 15)",
+    "properties": {
+      "kind": "Tool",
+      "cost": "25 GP",
+      "weight": "1 lb.",
+      "ability": "Dexterity",
+      "utilize": "Pick a lock (DC 15), or disarm a trap (DC 15)"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "acid",
+    "name": "Acid",
+    "summary": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid.",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "alchemists-fire",
+    "name": "Alchemist’s Fire",
+    "summary": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist’s Fire.",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist’s Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see “Rules Glossary”).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ammunition",
+    "name": "Ammunition",
+    "summary": "Ammunition is required by a weapon that has the Ammunition property.",
+    "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\n**Ammunition**\n\n**Type | Amount | Storage | Weight | Cost**\n\nArrows | 20 | Quiver | 1 lb. | 1 GP\n\nBolts | 20 | Case | 1½ lb. | 1 GP\n\nBullets, Firearm | 10 | Pouch | 2 lb. | 3 GP\n\nBullets, Sling | 20 | Pouch | 1½ lb. | 4 CP\n\nNeedles | 50 | Pouch | 1 lb. | 1 GP",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "Varies",
+      "weight": "Varies"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "antitoxin",
+    "name": "Antitoxin",
+    "summary": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+    "description": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "arcane-focus",
+    "name": "Arcane Focus",
+    "summary": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic.",
+    "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\n**Arcane Focuses**\n\n**Focus | Weight | Cost**\n\nCrystal | 1 lb. | 10 GP\n\nOrb | 3 lb. | 20 GP\n\nRod | 2 lb. | 10 GP\n\nStaff (also a Quarterstaff) | 4 lb. | 5 GP\n\nWand | 1 lb. | 10 GP",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "Varies",
+      "weight": "Varies"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "backpack",
+    "name": "Backpack",
+    "summary": "A Backpack holds up to 30 pounds within 1 cubic foot.",
+    "description": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ball-bearings",
+    "name": "Ball Bearings",
+    "summary": "As a Utilize action, you can spill Ball Bearings from their pouch.",
+    "description": "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "barrel",
+    "name": "Barrel",
+    "summary": "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.",
+    "description": "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "70 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "basket",
+    "name": "Basket",
+    "summary": "A Basket holds up to 40 pounds within 2 cubic feet.",
+    "description": "A Basket holds up to 40 pounds within 2 cubic feet.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "4 SP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "bedroll",
+    "name": "Bedroll",
+    "summary": "A Bedroll sleeps one Small or Medium creature.",
+    "description": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “Gameplay Toolbox”).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "7 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "bell",
+    "name": "Bell",
+    "summary": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+    "description": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "blanket",
+    "name": "Blanket",
+    "summary": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see “Gameplay Toolbox”).",
+    "description": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see “Gameplay Toolbox”).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 SP",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "block-and-tackle",
+    "name": "Block and Tackle",
+    "summary": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+    "description": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "summary": "A Book contains fiction or nonfiction.",
+    "description": "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "bottle-glass",
+    "name": "Bottle, Glass",
+    "summary": "A Glass Bottle holds up to 11/2 pints.",
+    "description": "A Glass Bottle holds up to 11/2 pints.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "summary": "A Bucket holds up to half a cubic foot of contents.",
+    "description": "A Bucket holds up to half a cubic foot of contents.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 CP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "burglars-pack",
+    "name": "Burglar’s Pack",
+    "summary": "A Burglar’s Pack contains the following items.",
+    "description": "A Burglar’s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Waterskin.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "16 GP",
+      "weight": "42 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "caltrops",
+    "name": "Caltrops",
+    "summary": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself.",
+    "description": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "candle",
+    "name": "Candle",
+    "summary": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.",
+    "description": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 CP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "case-crossbow-bolt",
+    "name": "Case, Crossbow Bolt",
+    "summary": "A Crossbow Bolt Case holds up to 20 Bolts.",
+    "description": "A Crossbow Bolt Case holds up to 20 Bolts.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "case-map-or-scroll",
+    "name": "Case, Map or Scroll",
+    "summary": "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.",
+    "description": "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "chain",
+    "name": "Chain",
+    "summary": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength…",
+    "description": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "chest",
+    "name": "Chest",
+    "summary": "A Chest holds up to 12 cubic feet of contents.",
+    "description": "A Chest holds up to 12 cubic feet of contents.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "climbers-kit",
+    "name": "Climber’s Kit",
+    "summary": "A Climber’s Kit includes boot tips, gloves, pitons, and a harness.",
+    "description": "A Climber’s Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber’s Kit to anchor yourself; when you do, you can’t fall more than 25 feet from the anchor point, and you can’t move more than 25 feet from there without undoing the anchor as a Bonus Action.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 GP",
+      "weight": "12 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "clothes-fine",
+    "name": "Clothes, Fine",
+    "summary": "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details.",
+    "description": "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "15 GP",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "clothes-travelers",
+    "name": "Clothes, Traveler’s",
+    "summary": "Traveler’s Clothes are resilient garments designed for travel in various environments.",
+    "description": "Traveler’s Clothes are resilient garments designed for travel in various environments.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "component-pouch",
+    "name": "Component Pouch",
+    "summary": "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.",
+    "description": "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "costume",
+    "name": "Costume",
+    "summary": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+    "description": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "crowbar",
+    "name": "Crowbar",
+    "summary": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied.",
+    "description": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "diplomats-pack",
+    "name": "Diplomat’s Pack",
+    "summary": "A Diplomat’s Pack contains the following items.",
+    "description": "A Diplomat’s Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, and Tinderbox.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "39 GP",
+      "weight": "39 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "druidic-focus",
+    "name": "Druidic Focus",
+    "summary": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic.",
+    "description": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.\n\n**Druidic Focuses**\n\n**Focus | Weight | Cost**\n\nSprig of mistletoe | — | 1 GP\n\nWooden staff (also a Quarterstaff) | 4 lb. | 5 GP\n\nYew wand | 1 lb. | 10 GP",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "Varies",
+      "weight": "Varies"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "dungeoneers-pack",
+    "name": "Dungeoneer’s Pack",
+    "summary": "A Dungeoneer’s Pack contains the following items.",
+    "description": "A Dungeoneer’s Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "12 GP",
+      "weight": "55 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "entertainers-pack",
+    "name": "Entertainer’s Pack",
+    "summary": "An Entertainer’s Pack contains the following items.",
+    "description": "An Entertainer’s Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "40 GP",
+      "weight": "58½ lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "explorers-pack",
+    "name": "Explorer’s Pack",
+    "summary": "An Explorer’s Pack contains the following items.",
+    "description": "An Explorer’s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 GP",
+      "weight": "55 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "summary": "A Flask holds up to 1 pint.",
+    "description": "A Flask holds up to 1 pint.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 CP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "grappling-hook",
+    "name": "Grappling Hook",
+    "summary": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics)…",
+    "description": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "healers-kit",
+    "name": "Healer’s Kit",
+    "summary": "A Healer’s Kit has ten uses.",
+    "description": "A Healer’s Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "holy-symbol",
+    "name": "Holy Symbol",
+    "summary": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic.",
+    "description": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.\n\nThe table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.\n\n**Holy Symbols**\n\n**Symbol | Weight | Cost**\n\nAmulet (worn or held) | 1 lb. | 5 GP\n\nEmblem (borne on fabric or a Shield) | — | 5 GP\n\nReliquary (held) | 2 lb. | 5 GP",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "Varies",
+      "weight": "Varies"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "holy-water",
+    "name": "Holy Water",
+    "summary": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water.",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "hunting-trap",
+    "name": "Hunting Trap",
+    "summary": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center.",
+    "description": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ink",
+    "name": "Ink",
+    "summary": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+    "description": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ink-pen",
+    "name": "Ink Pen",
+    "summary": "Using Ink, an Ink Pen is used to write or draw.",
+    "description": "Using Ink, an Ink Pen is used to write or draw.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 CP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "jug",
+    "name": "Jug",
+    "summary": "A Jug holds up to 1 gallon.",
+    "description": "A Jug holds up to 1 gallon.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 CP",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ladder",
+    "name": "Ladder",
+    "summary": "A Ladder is 10 feet tall.",
+    "description": "A Ladder is 10 feet tall. You must climb to move up or down it.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 SP",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "lamp",
+    "name": "Lamp",
+    "summary": "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.",
+    "description": "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 SP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "lantern-bullseye",
+    "name": "Lantern, Bullseye",
+    "summary": "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+    "description": "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "lantern-hooded",
+    "name": "Lantern, Hooded",
+    "summary": "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet.",
+    "description": "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "lock",
+    "name": "Lock",
+    "summary": "A Lock comes with a key.",
+    "description": "A Lock comes with a key. Without the key, a creature can use Thieves’ Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "magnifying-glass",
+    "name": "Magnifying Glass",
+    "summary": "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item.",
+    "description": "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "100 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "manacles",
+    "name": "Manacles",
+    "summary": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC…",
+    "description": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.\n\nEach set of Manacles comes with a key. Without the key, a creature can use Thieves’ Tools to pick the Manacles’ lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "map",
+    "name": "Map",
+    "summary": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
+    "description": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "summary": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+    "description": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "net",
+    "name": "Net",
+    "summary": "When you take the Attack action, you can replace one of your attacks with throwing a Net.",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.\n\nTo escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "oil",
+    "name": "Oil",
+    "summary": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.",
+    "description": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.\n\n**Dousing a Creature or an Object.** When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.\n\n**Dousing a Space.** You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.\n\n**Fuel.** Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 SP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "summary": "One sheet of Paper can hold about 250 handwritten words.",
+    "description": "One sheet of Paper can hold about 250 handwritten words.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 SP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "parchment",
+    "name": "Parchment",
+    "summary": "One sheet of Parchment can hold about 250 handwritten words.",
+    "description": "One sheet of Parchment can hold about 250 handwritten words.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 SP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "perfume",
+    "name": "Perfume",
+    "summary": "Perfume comes in a 4-ounce vial.",
+    "description": "Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "poison-basic",
+    "name": "Poison, Basic",
+    "summary": "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition.",
+    "description": "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "100 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "pole",
+    "name": "Pole",
+    "summary": "A Pole is 10 feet long.",
+    "description": "A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 CP",
+      "weight": "7 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "pot-iron",
+    "name": "Pot, Iron",
+    "summary": "An Iron Pot holds up to 1 gallon.",
+    "description": "An Iron Pot holds up to 1 gallon.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "potion-of-healing",
+    "name": "Potion of Healing",
+    "summary": "This potion is a magic item.",
+    "description": "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 GP",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "pouch",
+    "name": "Pouch",
+    "summary": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+    "description": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 SP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "priests-pack",
+    "name": "Priest’s Pack",
+    "summary": "A Priest’s Pack contains the following items.",
+    "description": "A Priest’s Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "33 GP",
+      "weight": "29 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "quiver",
+    "name": "Quiver",
+    "summary": "A Quiver holds up to 20 Arrows.",
+    "description": "A Quiver holds up to 20 Arrows.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "ram-portable",
+    "name": "Ram, Portable",
+    "summary": "You can use a Portable Ram to break down doors.",
+    "description": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "4 GP",
+      "weight": "35 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "rations",
+    "name": "Rations",
+    "summary": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts.",
+    "description": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See “Malnutrition” in “Rules Glossary” for the risks of not eating.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 SP",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "robe",
+    "name": "Robe",
+    "summary": "A Robe has vocational or ceremonial significance.",
+    "description": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "rope",
+    "name": "Rope",
+    "summary": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check.",
+    "description": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.\n\nYou can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "sack",
+    "name": "Sack",
+    "summary": "A Sack holds up to 30 pounds within 1 cubic foot.",
+    "description": "A Sack holds up to 30 pounds within 1 cubic foot.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 CP",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "scholars-pack",
+    "name": "Scholar’s Pack",
+    "summary": "A Scholar’s Pack contains the following items.",
+    "description": "A Scholar’s Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "40 GP",
+      "weight": "22 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "shovel",
+    "name": "Shovel",
+    "summary": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.",
+    "description": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "signal-whistle",
+    "name": "Signal Whistle",
+    "summary": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.",
+    "description": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 CP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "spell-scroll",
+    "name": "Spell Scroll",
+    "summary": "A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll’s creator.",
+    "description": "A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll’s creator. If the spell is on your class’s spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.\n\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "Cantrip, 30 GP; Level 1, 50 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "spikes-iron",
+    "name": "Spikes, Iron",
+    "summary": "Iron Spikes come in bundles of ten.",
+    "description": "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "spyglass",
+    "name": "Spyglass",
+    "summary": "Objects viewed through a Spyglass are magnified to twice their size.",
+    "description": "Objects viewed through a Spyglass are magnified to twice their size.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1,000 GP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "string",
+    "name": "String",
+    "summary": "String is 10 feet long.",
+    "description": "String is 10 feet long. You can tie a knot in it as a Utilize action.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 SP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "tent",
+    "name": "Tent",
+    "summary": "A Tent sleeps up to two Small or Medium creatures.",
+    "description": "A Tent sleeps up to two Small or Medium creatures.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 GP",
+      "weight": "20 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "tinderbox",
+    "name": "Tinderbox",
+    "summary": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire.",
+    "description": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 SP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "torch",
+    "name": "Torch",
+    "summary": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+    "description": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 CP",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "vial",
+    "name": "Vial",
+    "summary": "A Vial holds up to 4 ounces.",
+    "description": "A Vial holds up to 4 ounces.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 GP"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  },
+  {
+    "id": "waterskin",
+    "name": "Waterskin",
+    "summary": "A Waterskin holds up to 4 pints.",
+    "description": "A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration (see “Rules Glossary”).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 SP",
+      "weight": "5 lb. (full)"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.2.1"
+  }
+]

@@ -200,6 +200,9 @@
           "weapon_mastery": 4
         }
       ],
+      "hit_die_max": 12,
+      "hit_die_average": 7,
+      "ability_arrays": "15, 13, 14, 10, 12, 8",
       "subclasses_display": "Path of the Berserker",
       "levels": [
         {
@@ -283,7 +286,47 @@
           "description": "Primal Champion. Proficiency bonus +6; rages 6; rage damage +4; weapon mastery 4."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "unarmored_defense": "con",
+      "armor_class_without_armor": "10 + Dexterity + Constitution",
+      "pick_grants": [
+        {
+          "label": "Barbarian",
+          "count": 2,
+          "options": [
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -597,6 +640,9 @@
           "level_9_spell_slots": 1
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "8, 14, 12, 13, 10, 15",
       "subclasses_display": "College of Lore",
       "levels": [
         {
@@ -680,7 +726,325 @@
           "description": "Words of Creation. Proficiency bonus +6; bardic die D12; cantrips 4; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Bard",
+          "count": 3,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Performance",
+              "value": "Performance",
+              "description": "Charisma."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Sleight of Hand",
+              "value": "Sleight of Hand",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        },
+        {
+          "label": "Bard",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Dancing Lights",
+              "value": "Dancing Lights",
+              "group": "Illusion",
+              "description": "You create up to four torch-size lights within range, making them appear as torches, lanterns, or glowing orbs that hover for the duration."
+            },
+            {
+              "name": "Light",
+              "value": "Light",
+              "group": "Evocation",
+              "description": "You touch one Large or smaller object that isn’t being worn or carried by someone else."
+            },
+            {
+              "name": "Mage Hand",
+              "value": "Mage Hand",
+              "group": "Conjuration",
+              "description": "A spectral, floating hand appears at a point you choose within range."
+            },
+            {
+              "name": "Mending",
+              "value": "Mending",
+              "group": "Transmutation",
+              "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin."
+            },
+            {
+              "name": "Message",
+              "value": "Message",
+              "group": "Transmutation",
+              "description": "You point toward a creature within range and whisper a message."
+            },
+            {
+              "name": "Minor Illusion",
+              "value": "Minor Illusion",
+              "group": "Illusion",
+              "description": "You create a sound or an image of an object within range that lasts for the duration."
+            },
+            {
+              "name": "Prestidigitation",
+              "value": "Prestidigitation",
+              "group": "Transmutation",
+              "description": "You create a magical effect within range."
+            },
+            {
+              "name": "Starry Wisp",
+              "value": "Starry Wisp",
+              "group": "Evocation",
+              "description": "You launch a mote of light at one creature or object within range."
+            },
+            {
+              "name": "True Strike",
+              "value": "True Strike",
+              "group": "Divination",
+              "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting."
+            },
+            {
+              "name": "Vicious Mockery",
+              "value": "Vicious Mockery",
+              "group": "Enchantment",
+              "description": "You unleash a string of insults laced with subtle enchantments at one creature you can see or hear within range."
+            }
+          ]
+        },
+        {
+          "label": "Bard",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 4,
+          "options": [
+            {
+              "name": "Animal Friendship",
+              "value": "Animal Friendship",
+              "group": "Enchantment",
+              "description": "Target a Beast that you can see within range."
+            },
+            {
+              "name": "Bane",
+              "value": "Bane",
+              "group": "Enchantment",
+              "description": "Up to three creatures of your choice that you can see within range must each make a Charisma saving throw."
+            },
+            {
+              "name": "Charm Person",
+              "value": "Charm Person",
+              "group": "Enchantment",
+              "description": "One Humanoid you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Color Spray",
+              "value": "Color Spray",
+              "group": "Illusion",
+              "description": "You launch a dazzling array of flashing, colorful light."
+            },
+            {
+              "name": "Command",
+              "value": "Command",
+              "group": "Enchantment",
+              "description": "You speak a one-word command to a creature you can see within range."
+            },
+            {
+              "name": "Comprehend Languages",
+              "value": "Comprehend Languages",
+              "group": "Divination",
+              "description": "For the duration, you understand the literal meaning of any language that you hear or see signed."
+            },
+            {
+              "name": "Cure Wounds",
+              "value": "Cure Wounds",
+              "group": "Abjuration",
+              "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Disguise Self",
+              "value": "Disguise Self",
+              "group": "Illusion",
+              "description": "You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends."
+            },
+            {
+              "name": "Dissonant Whispers",
+              "value": "Dissonant Whispers",
+              "group": "Enchantment",
+              "description": "One creature of your choice that you can see within range hears a discordant melody in its mind."
+            },
+            {
+              "name": "Faerie Fire",
+              "value": "Faerie Fire",
+              "group": "Evocation",
+              "description": "Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice)."
+            },
+            {
+              "name": "Feather Fall",
+              "value": "Feather Fall",
+              "group": "Transmutation",
+              "description": "Choose up to five falling creatures within range."
+            },
+            {
+              "name": "Healing Word",
+              "value": "Healing Word",
+              "group": "Abjuration",
+              "description": "A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Heroism",
+              "value": "Heroism",
+              "group": "Enchantment",
+              "description": "A willing creature you touch is imbued with bravery."
+            },
+            {
+              "name": "Hideous Laughter",
+              "value": "Hideous Laughter",
+              "group": "Enchantment",
+              "description": "One creature of your choice that you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Identify",
+              "value": "Identify",
+              "group": "Divination",
+              "description": "You touch an object throughout the spell’s casting."
+            },
+            {
+              "name": "Illusory Script",
+              "value": "Illusory Script",
+              "group": "Illusion",
+              "description": "You write on parchment, paper, or another suitable material and imbue it with an illusion that lasts for the duration."
+            },
+            {
+              "name": "Longstrider",
+              "value": "Longstrider",
+              "group": "Transmutation",
+              "description": "You touch a creature."
+            },
+            {
+              "name": "Silent Image",
+              "value": "Silent Image",
+              "group": "Illusion",
+              "description": "You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 15-foot Cube."
+            },
+            {
+              "name": "Sleep",
+              "value": "Sleep",
+              "group": "Enchantment",
+              "description": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at…"
+            },
+            {
+              "name": "Speak with Animals",
+              "value": "Speak with Animals",
+              "group": "Divination",
+              "description": "For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action’s skill options with them."
+            },
+            {
+              "name": "Thunderwave",
+              "value": "Thunderwave",
+              "group": "Evocation",
+              "description": "You unleash a wave of thunderous energy."
+            },
+            {
+              "name": "Unseen Servant",
+              "value": "Unseen Servant",
+              "group": "Conjuration",
+              "description": "This spell creates an Invisible, mindless, shapeless, Medium force that performs simple tasks at your command until the spell ends."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "arcane",
@@ -992,6 +1356,9 @@
           "level_9_spell_slots": 1
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "14, 8, 13, 10, 15, 12",
       "subclasses_display": "Life Domain",
       "levels": [
         {
@@ -1075,7 +1442,194 @@
           "description": "Greater Divine Intervention. Proficiency bonus +6; channel divinity 4; cantrips 5; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Cleric",
+          "count": 2,
+          "options": [
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            }
+          ]
+        },
+        {
+          "label": "Cleric",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 3,
+          "options": [
+            {
+              "name": "Guidance",
+              "value": "Guidance",
+              "group": "Divination",
+              "description": "You touch a willing creature and choose a skill."
+            },
+            {
+              "name": "Light",
+              "value": "Light",
+              "group": "Evocation",
+              "description": "You touch one Large or smaller object that isn’t being worn or carried by someone else."
+            },
+            {
+              "name": "Mending",
+              "value": "Mending",
+              "group": "Transmutation",
+              "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin."
+            },
+            {
+              "name": "Resistance",
+              "value": "Resistance",
+              "group": "Abjuration",
+              "description": "You touch a willing creature and choose a damage type."
+            },
+            {
+              "name": "Sacred Flame",
+              "value": "Sacred Flame",
+              "group": "Evocation",
+              "description": "Flame-like radiance descends on a creature that you can see within range."
+            },
+            {
+              "name": "Spare the Dying",
+              "value": "Spare the Dying",
+              "group": "Necromancy",
+              "description": "Choose a creature within range that has 0 Hit Points and isn’t dead."
+            },
+            {
+              "name": "Thaumaturgy",
+              "value": "Thaumaturgy",
+              "group": "Transmutation",
+              "description": "You manifest a minor wonder within range."
+            }
+          ]
+        },
+        {
+          "label": "Cleric",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 4,
+          "options": [
+            {
+              "name": "Bane",
+              "value": "Bane",
+              "group": "Enchantment",
+              "description": "Up to three creatures of your choice that you can see within range must each make a Charisma saving throw."
+            },
+            {
+              "name": "Bless",
+              "value": "Bless",
+              "group": "Enchantment",
+              "description": "You bless up to three creatures within range."
+            },
+            {
+              "name": "Command",
+              "value": "Command",
+              "group": "Enchantment",
+              "description": "You speak a one-word command to a creature you can see within range."
+            },
+            {
+              "name": "Create or Destroy Water",
+              "value": "Create or Destroy Water",
+              "group": "Transmutation",
+              "description": "You do one of the following."
+            },
+            {
+              "name": "Cure Wounds",
+              "value": "Cure Wounds",
+              "group": "Abjuration",
+              "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Detect Evil and Good",
+              "value": "Detect Evil and Good",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of any Aberration, Celestial, Elemental, Fey, Fiend, or Undead within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Poison and Disease",
+              "value": "Detect Poison and Disease",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within 30 feet of yourself."
+            },
+            {
+              "name": "Guiding Bolt",
+              "value": "Guiding Bolt",
+              "group": "Evocation",
+              "description": "You hurl a bolt of light toward a creature within range."
+            },
+            {
+              "name": "Healing Word",
+              "value": "Healing Word",
+              "group": "Abjuration",
+              "description": "A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Inflict Wounds",
+              "value": "Inflict Wounds",
+              "group": "Necromancy",
+              "description": "A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one."
+            },
+            {
+              "name": "Protection from Evil and Good",
+              "value": "Protection from Evil and Good",
+              "group": "Abjuration",
+              "description": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead."
+            },
+            {
+              "name": "Purify Food and Drink",
+              "value": "Purify Food and Drink",
+              "group": "Transmutation",
+              "description": "You remove poison and rot from nonmagical food and drink in a 5-foot-radius Sphere centered on a point within range."
+            },
+            {
+              "name": "Sanctuary",
+              "value": "Sanctuary",
+              "group": "Abjuration",
+              "description": "You ward a creature within range."
+            },
+            {
+              "name": "Shield of Faith",
+              "value": "Shield of Faith",
+              "group": "Abjuration",
+              "description": "A shimmering field surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "divine",
@@ -1389,6 +1943,9 @@
           "level_9_spell_slots": 1
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "8, 12, 14, 13, 15, 10",
       "subclasses_display": "Circle of the Land",
       "levels": [
         {
@@ -1472,7 +2029,251 @@
           "description": "Archdruid. Proficiency bonus +6; wild shape 4; cantrips 4; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Druid",
+          "count": 2,
+          "options": [
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        },
+        {
+          "label": "Druid",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Druidcraft",
+              "value": "Druidcraft",
+              "group": "Transmutation",
+              "description": "Whispering to the spirits of nature, you create one of the following effects within range."
+            },
+            {
+              "name": "Elementalism",
+              "value": "Elementalism",
+              "group": "Transmutation",
+              "description": "You exert control over the elements, creating one of the following effects within range."
+            },
+            {
+              "name": "Guidance",
+              "value": "Guidance",
+              "group": "Divination",
+              "description": "You touch a willing creature and choose a skill."
+            },
+            {
+              "name": "Mending",
+              "value": "Mending",
+              "group": "Transmutation",
+              "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin."
+            },
+            {
+              "name": "Message",
+              "value": "Message",
+              "group": "Transmutation",
+              "description": "You point toward a creature within range and whisper a message."
+            },
+            {
+              "name": "Poison Spray",
+              "value": "Poison Spray",
+              "group": "Necromancy",
+              "description": "You spray toxic mist at a creature within range."
+            },
+            {
+              "name": "Produce Flame",
+              "value": "Produce Flame",
+              "group": "Conjuration",
+              "description": "A flickering flame appears in your hand and remains there for the duration."
+            },
+            {
+              "name": "Resistance",
+              "value": "Resistance",
+              "group": "Abjuration",
+              "description": "You touch a willing creature and choose a damage type."
+            },
+            {
+              "name": "Shillelagh",
+              "value": "Shillelagh",
+              "group": "Transmutation",
+              "description": "A Club or Quarterstaff you are holding is imbued with nature’s power."
+            },
+            {
+              "name": "Spare the Dying",
+              "value": "Spare the Dying",
+              "group": "Necromancy",
+              "description": "Choose a creature within range that has 0 Hit Points and isn’t dead."
+            },
+            {
+              "name": "Starry Wisp",
+              "value": "Starry Wisp",
+              "group": "Evocation",
+              "description": "You launch a mote of light at one creature or object within range."
+            }
+          ]
+        },
+        {
+          "label": "Druid",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 4,
+          "options": [
+            {
+              "name": "Animal Friendship",
+              "value": "Animal Friendship",
+              "group": "Enchantment",
+              "description": "Target a Beast that you can see within range."
+            },
+            {
+              "name": "Charm Person",
+              "value": "Charm Person",
+              "group": "Enchantment",
+              "description": "One Humanoid you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Create or Destroy Water",
+              "value": "Create or Destroy Water",
+              "group": "Transmutation",
+              "description": "You do one of the following."
+            },
+            {
+              "name": "Cure Wounds",
+              "value": "Cure Wounds",
+              "group": "Abjuration",
+              "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Poison and Disease",
+              "value": "Detect Poison and Disease",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within 30 feet of yourself."
+            },
+            {
+              "name": "Entangle",
+              "value": "Entangle",
+              "group": "Conjuration",
+              "description": "Grasping plants sprout from the ground in a 20-foot square within range."
+            },
+            {
+              "name": "Faerie Fire",
+              "value": "Faerie Fire",
+              "group": "Evocation",
+              "description": "Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice)."
+            },
+            {
+              "name": "Fog Cloud",
+              "value": "Fog Cloud",
+              "group": "Conjuration",
+              "description": "You create a 20-foot-radius Sphere of fog centered on a point within range."
+            },
+            {
+              "name": "Goodberry",
+              "value": "Goodberry",
+              "group": "Conjuration",
+              "description": "Ten berries appear in your hand and are infused with magic for the duration."
+            },
+            {
+              "name": "Healing Word",
+              "value": "Healing Word",
+              "group": "Abjuration",
+              "description": "A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Ice Knife",
+              "value": "Ice Knife",
+              "group": "Conjuration",
+              "description": "You create a shard of ice and fling it at one creature within range."
+            },
+            {
+              "name": "Jump",
+              "value": "Jump",
+              "group": "Transmutation",
+              "description": "You touch a willing creature."
+            },
+            {
+              "name": "Longstrider",
+              "value": "Longstrider",
+              "group": "Transmutation",
+              "description": "You touch a creature."
+            },
+            {
+              "name": "Protection from Evil and Good",
+              "value": "Protection from Evil and Good",
+              "group": "Abjuration",
+              "description": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead."
+            },
+            {
+              "name": "Purify Food and Drink",
+              "value": "Purify Food and Drink",
+              "group": "Transmutation",
+              "description": "You remove poison and rot from nonmagical food and drink in a 5-foot-radius Sphere centered on a point within range."
+            },
+            {
+              "name": "Speak with Animals",
+              "value": "Speak with Animals",
+              "group": "Divination",
+              "description": "For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action’s skill options with them."
+            },
+            {
+              "name": "Thunderwave",
+              "value": "Thunderwave",
+              "group": "Evocation",
+              "description": "You unleash a wave of thunderous energy."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "primal",
@@ -1662,6 +2463,9 @@
           "weapon_mastery": 6
         }
       ],
+      "hit_die_max": 10,
+      "hit_die_average": 6,
+      "ability_arrays": "15, 14, 13, 8, 10, 12",
       "subclasses_display": "Champion",
       "levels": [
         {
@@ -1745,7 +2549,60 @@
           "description": "Three Extra Attacks. Proficiency bonus +6; second wind 4; weapon mastery 6."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Fighter",
+          "count": 2,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -1953,6 +2810,9 @@
           "unarmored_movement": "+30 ft."
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "12, 15, 13, 10, 14, 8",
       "subclasses_display": "Warrior of the Open Hand",
       "levels": [
         {
@@ -2036,7 +2896,47 @@
           "description": "Body and Mind. Proficiency bonus +6; martial arts 1d12; focus points 20; unarmored movement +30 ft."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "unarmored_defense": "wis",
+      "armor_class_without_armor": "10 + Dexterity + Wisdom",
+      "pick_grants": [
+        {
+          "label": "Monk",
+          "count": 2,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -2281,6 +3181,9 @@
           "level_5_spell_slots": 2
         }
       ],
+      "hit_die_max": 10,
+      "hit_die_average": 6,
+      "ability_arrays": "15, 10, 13, 8, 12, 14",
       "subclasses_display": "Oath of Devotion",
       "levels": [
         {
@@ -2364,7 +3267,134 @@
           "description": "Subclass feature. Proficiency bonus +6; channel divinity 3; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Paladin",
+          "count": 2,
+          "options": [
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            }
+          ]
+        },
+        {
+          "label": "Paladin",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Bless",
+              "value": "Bless",
+              "group": "Enchantment",
+              "description": "You bless up to three creatures within range."
+            },
+            {
+              "name": "Command",
+              "value": "Command",
+              "group": "Enchantment",
+              "description": "You speak a one-word command to a creature you can see within range."
+            },
+            {
+              "name": "Cure Wounds",
+              "value": "Cure Wounds",
+              "group": "Abjuration",
+              "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Detect Evil and Good",
+              "value": "Detect Evil and Good",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of any Aberration, Celestial, Elemental, Fey, Fiend, or Undead within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Poison and Disease",
+              "value": "Detect Poison and Disease",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within 30 feet of yourself."
+            },
+            {
+              "name": "Divine Favor",
+              "value": "Divine Favor",
+              "group": "Transmutation",
+              "description": "Until the spell ends, your attacks with weapons deal an extra 1d4 Radiant damage on a hit."
+            },
+            {
+              "name": "Divine Smite",
+              "value": "Divine Smite",
+              "group": "Evocation",
+              "description": "The target takes an extra 2d8 Radiant damage from the attack."
+            },
+            {
+              "name": "Heroism",
+              "value": "Heroism",
+              "group": "Enchantment",
+              "description": "A willing creature you touch is imbued with bravery."
+            },
+            {
+              "name": "Protection from Evil and Good",
+              "value": "Protection from Evil and Good",
+              "group": "Abjuration",
+              "description": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead."
+            },
+            {
+              "name": "Purify Food and Drink",
+              "value": "Purify Food and Drink",
+              "group": "Transmutation",
+              "description": "You remove poison and rot from nonmagical food and drink in a 5-foot-radius Sphere centered on a point within range."
+            },
+            {
+              "name": "Searing Smite",
+              "value": "Searing Smite",
+              "group": "Evocation",
+              "description": "As you hit the target, it takes an extra 1d6 Fire damage from the attack."
+            },
+            {
+              "name": "Shield of Faith",
+              "value": "Shield of Faith",
+              "group": "Abjuration",
+              "description": "A shimmering field surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -2614,6 +3644,9 @@
           "level_5_spell_slots": 2
         }
       ],
+      "hit_die_max": 10,
+      "hit_die_average": 6,
+      "ability_arrays": "12, 15, 13, 8, 14, 10",
       "subclasses_display": "Hunter",
       "levels": [
         {
@@ -2697,7 +3730,144 @@
           "description": "Foe Slayer. Proficiency bonus +6; favored enemy 6; prepared spells 15; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 2 of level 5."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Ranger",
+          "count": 3,
+          "options": [
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        },
+        {
+          "label": "Ranger",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Alarm",
+              "value": "Alarm",
+              "group": "Abjuration",
+              "description": "You set an alarm against intrusion."
+            },
+            {
+              "name": "Animal Friendship",
+              "value": "Animal Friendship",
+              "group": "Enchantment",
+              "description": "Target a Beast that you can see within range."
+            },
+            {
+              "name": "Cure Wounds",
+              "value": "Cure Wounds",
+              "group": "Abjuration",
+              "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Detect Poison and Disease",
+              "value": "Detect Poison and Disease",
+              "group": "Divination",
+              "description": "For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within 30 feet of yourself."
+            },
+            {
+              "name": "Ensnaring Strike",
+              "value": "Ensnaring Strike",
+              "group": "Conjuration",
+              "description": "As you hit the target, grasping vines appear on it, and it makes a Strength saving throw."
+            },
+            {
+              "name": "Entangle",
+              "value": "Entangle",
+              "group": "Conjuration",
+              "description": "Grasping plants sprout from the ground in a 20-foot square within range."
+            },
+            {
+              "name": "Fog Cloud",
+              "value": "Fog Cloud",
+              "group": "Conjuration",
+              "description": "You create a 20-foot-radius Sphere of fog centered on a point within range."
+            },
+            {
+              "name": "Goodberry",
+              "value": "Goodberry",
+              "group": "Conjuration",
+              "description": "Ten berries appear in your hand and are infused with magic for the duration."
+            },
+            {
+              "name": "Hunter’s Mark",
+              "value": "Hunter’s Mark",
+              "group": "Divination",
+              "description": "You magically mark one creature you can see within range as your quarry."
+            },
+            {
+              "name": "Jump",
+              "value": "Jump",
+              "group": "Transmutation",
+              "description": "You touch a willing creature."
+            },
+            {
+              "name": "Longstrider",
+              "value": "Longstrider",
+              "group": "Transmutation",
+              "description": "You touch a creature."
+            },
+            {
+              "name": "Speak with Animals",
+              "value": "Speak with Animals",
+              "group": "Divination",
+              "description": "For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action’s skill options with them."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -2868,6 +4038,9 @@
           "sneak_attack": "10d6"
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "12, 15, 13, 14, 10, 8",
       "subclasses_display": "Thief",
       "levels": [
         {
@@ -2951,7 +4124,65 @@
           "description": "Stroke of Luck. Proficiency bonus +6; sneak attack 10d6."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Rogue",
+          "count": 4,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Sleight of Hand",
+              "value": "Sleight of Hand",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "martial",
@@ -2975,7 +4206,9 @@
       "subclasses": [
         {
           "name": "Draconic Sorcery",
-          "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor."
+          "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.",
+          "unarmored_defense": "cha",
+          "armor_class_without_armor": "10 + Dexterity + Charisma"
         }
       ],
       "level_table": [
@@ -3263,6 +4496,9 @@
           "level_9_spell_slots": 1
         }
       ],
+      "hit_die_max": 6,
+      "hit_die_average": 4,
+      "ability_arrays": "10, 13, 14, 8, 12, 15",
       "subclasses_display": "Draconic Sorcery",
       "levels": [
         {
@@ -3346,7 +4582,289 @@
           "description": "Arcane Apotheosis. Proficiency bonus +6; sorcery points 20; cantrips 6; prepared spells 22; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Sorcerer",
+          "count": 2,
+          "options": [
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            }
+          ]
+        },
+        {
+          "label": "Sorcerer",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 4,
+          "options": [
+            {
+              "name": "Acid Splash",
+              "value": "Acid Splash",
+              "group": "Evocation",
+              "description": "You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere."
+            },
+            {
+              "name": "Chill Touch",
+              "value": "Chill Touch",
+              "group": "Necromancy",
+              "description": "Channeling the chill of the grave, make a melee spell attack against a target within reach."
+            },
+            {
+              "name": "Dancing Lights",
+              "value": "Dancing Lights",
+              "group": "Illusion",
+              "description": "You create up to four torch-size lights within range, making them appear as torches, lanterns, or glowing orbs that hover for the duration."
+            },
+            {
+              "name": "Elementalism",
+              "value": "Elementalism",
+              "group": "Transmutation",
+              "description": "You exert control over the elements, creating one of the following effects within range."
+            },
+            {
+              "name": "Fire Bolt",
+              "value": "Fire Bolt",
+              "group": "Evocation",
+              "description": "You hurl a mote of fire at a creature or an object within range."
+            },
+            {
+              "name": "Light",
+              "value": "Light",
+              "group": "Evocation",
+              "description": "You touch one Large or smaller object that isn’t being worn or carried by someone else."
+            },
+            {
+              "name": "Mage Hand",
+              "value": "Mage Hand",
+              "group": "Conjuration",
+              "description": "A spectral, floating hand appears at a point you choose within range."
+            },
+            {
+              "name": "Mending",
+              "value": "Mending",
+              "group": "Transmutation",
+              "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin."
+            },
+            {
+              "name": "Message",
+              "value": "Message",
+              "group": "Transmutation",
+              "description": "You point toward a creature within range and whisper a message."
+            },
+            {
+              "name": "Minor Illusion",
+              "value": "Minor Illusion",
+              "group": "Illusion",
+              "description": "You create a sound or an image of an object within range that lasts for the duration."
+            },
+            {
+              "name": "Poison Spray",
+              "value": "Poison Spray",
+              "group": "Necromancy",
+              "description": "You spray toxic mist at a creature within range."
+            },
+            {
+              "name": "Prestidigitation",
+              "value": "Prestidigitation",
+              "group": "Transmutation",
+              "description": "You create a magical effect within range."
+            },
+            {
+              "name": "Ray of Frost",
+              "value": "Ray of Frost",
+              "group": "Evocation",
+              "description": "A frigid beam of blue-white light streaks toward a creature within range."
+            },
+            {
+              "name": "Shocking Grasp",
+              "value": "Shocking Grasp",
+              "group": "Evocation",
+              "description": "Lightning springs from you to a creature that you try to touch."
+            },
+            {
+              "name": "Sorcerous Burst",
+              "value": "Sorcerous Burst",
+              "group": "Evocation",
+              "description": "You cast sorcerous energy at one creature or object within range."
+            },
+            {
+              "name": "True Strike",
+              "value": "True Strike",
+              "group": "Divination",
+              "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting."
+            }
+          ]
+        },
+        {
+          "label": "Sorcerer",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Burning Hands",
+              "value": "Burning Hands",
+              "group": "Evocation",
+              "description": "A thin sheet of flames shoots forth from you."
+            },
+            {
+              "name": "Charm Person",
+              "value": "Charm Person",
+              "group": "Enchantment",
+              "description": "One Humanoid you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Chromatic Orb",
+              "value": "Chromatic Orb",
+              "group": "Evocation",
+              "description": "You hurl an orb of energy at a target within range."
+            },
+            {
+              "name": "Color Spray",
+              "value": "Color Spray",
+              "group": "Illusion",
+              "description": "You launch a dazzling array of flashing, colorful light."
+            },
+            {
+              "name": "Comprehend Languages",
+              "value": "Comprehend Languages",
+              "group": "Divination",
+              "description": "For the duration, you understand the literal meaning of any language that you hear or see signed."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Disguise Self",
+              "value": "Disguise Self",
+              "group": "Illusion",
+              "description": "You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends."
+            },
+            {
+              "name": "Expeditious Retreat",
+              "value": "Expeditious Retreat",
+              "group": "Transmutation",
+              "description": "You take the Dash action, and until the spell ends, you can take that action again as a Bonus Action."
+            },
+            {
+              "name": "False Life",
+              "value": "False Life",
+              "group": "Necromancy",
+              "description": "You gain 2d4 + 4 Temporary Hit Points."
+            },
+            {
+              "name": "Feather Fall",
+              "value": "Feather Fall",
+              "group": "Transmutation",
+              "description": "Choose up to five falling creatures within range."
+            },
+            {
+              "name": "Fog Cloud",
+              "value": "Fog Cloud",
+              "group": "Conjuration",
+              "description": "You create a 20-foot-radius Sphere of fog centered on a point within range."
+            },
+            {
+              "name": "Grease",
+              "value": "Grease",
+              "group": "Conjuration",
+              "description": "Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into Difficult Terrain for the duration."
+            },
+            {
+              "name": "Ice Knife",
+              "value": "Ice Knife",
+              "group": "Conjuration",
+              "description": "You create a shard of ice and fling it at one creature within range."
+            },
+            {
+              "name": "Jump",
+              "value": "Jump",
+              "group": "Transmutation",
+              "description": "You touch a willing creature."
+            },
+            {
+              "name": "Mage Armor",
+              "value": "Mage Armor",
+              "group": "Abjuration",
+              "description": "You touch a willing creature who isn’t wearing armor."
+            },
+            {
+              "name": "Magic Missile",
+              "value": "Magic Missile",
+              "group": "Evocation",
+              "description": "You create three glowing darts of magical force."
+            },
+            {
+              "name": "Ray of Sickness",
+              "value": "Ray of Sickness",
+              "group": "Necromancy",
+              "description": "You shoot a greenish ray at a creature within range."
+            },
+            {
+              "name": "Shield",
+              "value": "Shield",
+              "group": "Abjuration",
+              "description": "An imperceptible barrier of magical force protects you."
+            },
+            {
+              "name": "Silent Image",
+              "value": "Silent Image",
+              "group": "Illusion",
+              "description": "You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 15-foot Cube."
+            },
+            {
+              "name": "Sleep",
+              "value": "Sleep",
+              "group": "Enchantment",
+              "description": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at…"
+            },
+            {
+              "name": "Thunderwave",
+              "value": "Thunderwave",
+              "group": "Evocation",
+              "description": "You unleash a wave of thunderous energy."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "arcane",
@@ -3592,6 +5110,9 @@
           "slot_level": 5
         }
       ],
+      "hit_die_max": 8,
+      "hit_die_average": 5,
+      "ability_arrays": "8, 14, 13, 12, 10, 15",
       "subclasses_display": "Fiend Patron",
       "levels": [
         {
@@ -3675,7 +5196,186 @@
           "description": "Eldritch Master. Proficiency bonus +6; eldritch invocations 10; cantrips 4; prepared spells 15; spell slots 4; slot level 5."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Warlock",
+          "count": 2,
+          "options": [
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            }
+          ]
+        },
+        {
+          "label": "Warlock",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Chill Touch",
+              "value": "Chill Touch",
+              "group": "Necromancy",
+              "description": "Channeling the chill of the grave, make a melee spell attack against a target within reach."
+            },
+            {
+              "name": "Eldritch Blast",
+              "value": "Eldritch Blast",
+              "group": "Evocation",
+              "description": "You hurl a beam of crackling energy."
+            },
+            {
+              "name": "Mage Hand",
+              "value": "Mage Hand",
+              "group": "Conjuration",
+              "description": "A spectral, floating hand appears at a point you choose within range."
+            },
+            {
+              "name": "Minor Illusion",
+              "value": "Minor Illusion",
+              "group": "Illusion",
+              "description": "You create a sound or an image of an object within range that lasts for the duration."
+            },
+            {
+              "name": "Poison Spray",
+              "value": "Poison Spray",
+              "group": "Necromancy",
+              "description": "You spray toxic mist at a creature within range."
+            },
+            {
+              "name": "Prestidigitation",
+              "value": "Prestidigitation",
+              "group": "Transmutation",
+              "description": "You create a magical effect within range."
+            },
+            {
+              "name": "True Strike",
+              "value": "True Strike",
+              "group": "Divination",
+              "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting."
+            }
+          ]
+        },
+        {
+          "label": "Warlock",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 2,
+          "options": [
+            {
+              "name": "Bane",
+              "value": "Bane",
+              "group": "Enchantment",
+              "description": "Up to three creatures of your choice that you can see within range must each make a Charisma saving throw."
+            },
+            {
+              "name": "Charm Person",
+              "value": "Charm Person",
+              "group": "Enchantment",
+              "description": "One Humanoid you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Comprehend Languages",
+              "value": "Comprehend Languages",
+              "group": "Divination",
+              "description": "For the duration, you understand the literal meaning of any language that you hear or see signed."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Expeditious Retreat",
+              "value": "Expeditious Retreat",
+              "group": "Transmutation",
+              "description": "You take the Dash action, and until the spell ends, you can take that action again as a Bonus Action."
+            },
+            {
+              "name": "Hellish Rebuke",
+              "value": "Hellish Rebuke",
+              "group": "Evocation",
+              "description": "The creature that damaged you is momentarily surrounded by green flames."
+            },
+            {
+              "name": "Hex",
+              "value": "Hex",
+              "group": "Enchantment",
+              "description": "You place a curse on a creature that you can see within range."
+            },
+            {
+              "name": "Hideous Laughter",
+              "value": "Hideous Laughter",
+              "group": "Enchantment",
+              "description": "One creature of your choice that you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Illusory Script",
+              "value": "Illusory Script",
+              "group": "Illusion",
+              "description": "You write on parchment, paper, or another suitable material and imbue it with an illusion that lasts for the duration."
+            },
+            {
+              "name": "Protection from Evil and Good",
+              "value": "Protection from Evil and Good",
+              "group": "Abjuration",
+              "description": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead."
+            },
+            {
+              "name": "Speak with Animals",
+              "value": "Speak with Animals",
+              "group": "Divination",
+              "description": "For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action’s skill options with them."
+            },
+            {
+              "name": "Unseen Servant",
+              "value": "Unseen Servant",
+              "group": "Conjuration",
+              "description": "This spell creates an Invisible, mindless, shapeless, Medium force that performs simple tasks at your command until the spell ends."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "arcane",
@@ -3967,6 +5667,9 @@
           "level_9_spell_slots": 1
         }
       ],
+      "hit_die_max": 6,
+      "hit_die_average": 4,
+      "ability_arrays": "8, 12, 13, 15, 14, 10",
       "subclasses_display": "Evoker",
       "levels": [
         {
@@ -4050,7 +5753,342 @@
           "description": "Signature Spells. Proficiency bonus +6; cantrips 5; prepared spells 25; spell slots: 4 of level 1, 3 of level 2, 3 of level 3, 3 of level 4, 3 of level 5, 2 of level 6, 2 of level 7, 1 of level 8, 1 of level 9."
         }
       ],
-      "levels_display": "Levels 1 to 20"
+      "levels_display": "Levels 1 to 20",
+      "pick_grants": [
+        {
+          "label": "Wizard",
+          "count": 2,
+          "options": [
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            }
+          ]
+        },
+        {
+          "label": "Wizard",
+          "kind": "ability",
+          "noun": [
+            "cantrip",
+            "cantrips"
+          ],
+          "count": 3,
+          "options": [
+            {
+              "name": "Acid Splash",
+              "value": "Acid Splash",
+              "group": "Evocation",
+              "description": "You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere."
+            },
+            {
+              "name": "Chill Touch",
+              "value": "Chill Touch",
+              "group": "Necromancy",
+              "description": "Channeling the chill of the grave, make a melee spell attack against a target within reach."
+            },
+            {
+              "name": "Dancing Lights",
+              "value": "Dancing Lights",
+              "group": "Illusion",
+              "description": "You create up to four torch-size lights within range, making them appear as torches, lanterns, or glowing orbs that hover for the duration."
+            },
+            {
+              "name": "Elementalism",
+              "value": "Elementalism",
+              "group": "Transmutation",
+              "description": "You exert control over the elements, creating one of the following effects within range."
+            },
+            {
+              "name": "Fire Bolt",
+              "value": "Fire Bolt",
+              "group": "Evocation",
+              "description": "You hurl a mote of fire at a creature or an object within range."
+            },
+            {
+              "name": "Light",
+              "value": "Light",
+              "group": "Evocation",
+              "description": "You touch one Large or smaller object that isn’t being worn or carried by someone else."
+            },
+            {
+              "name": "Mage Hand",
+              "value": "Mage Hand",
+              "group": "Conjuration",
+              "description": "A spectral, floating hand appears at a point you choose within range."
+            },
+            {
+              "name": "Mending",
+              "value": "Mending",
+              "group": "Transmutation",
+              "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin."
+            },
+            {
+              "name": "Message",
+              "value": "Message",
+              "group": "Transmutation",
+              "description": "You point toward a creature within range and whisper a message."
+            },
+            {
+              "name": "Minor Illusion",
+              "value": "Minor Illusion",
+              "group": "Illusion",
+              "description": "You create a sound or an image of an object within range that lasts for the duration."
+            },
+            {
+              "name": "Poison Spray",
+              "value": "Poison Spray",
+              "group": "Necromancy",
+              "description": "You spray toxic mist at a creature within range."
+            },
+            {
+              "name": "Prestidigitation",
+              "value": "Prestidigitation",
+              "group": "Transmutation",
+              "description": "You create a magical effect within range."
+            },
+            {
+              "name": "Ray of Frost",
+              "value": "Ray of Frost",
+              "group": "Evocation",
+              "description": "A frigid beam of blue-white light streaks toward a creature within range."
+            },
+            {
+              "name": "Shocking Grasp",
+              "value": "Shocking Grasp",
+              "group": "Evocation",
+              "description": "Lightning springs from you to a creature that you try to touch."
+            },
+            {
+              "name": "True Strike",
+              "value": "True Strike",
+              "group": "Divination",
+              "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting."
+            }
+          ]
+        },
+        {
+          "label": "Wizard",
+          "kind": "ability",
+          "noun": [
+            "level 1 spell",
+            "level 1 spells"
+          ],
+          "count": 4,
+          "options": [
+            {
+              "name": "Alarm",
+              "value": "Alarm",
+              "group": "Abjuration",
+              "description": "You set an alarm against intrusion."
+            },
+            {
+              "name": "Burning Hands",
+              "value": "Burning Hands",
+              "group": "Evocation",
+              "description": "A thin sheet of flames shoots forth from you."
+            },
+            {
+              "name": "Charm Person",
+              "value": "Charm Person",
+              "group": "Enchantment",
+              "description": "One Humanoid you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Chromatic Orb",
+              "value": "Chromatic Orb",
+              "group": "Evocation",
+              "description": "You hurl an orb of energy at a target within range."
+            },
+            {
+              "name": "Color Spray",
+              "value": "Color Spray",
+              "group": "Illusion",
+              "description": "You launch a dazzling array of flashing, colorful light."
+            },
+            {
+              "name": "Comprehend Languages",
+              "value": "Comprehend Languages",
+              "group": "Divination",
+              "description": "For the duration, you understand the literal meaning of any language that you hear or see signed."
+            },
+            {
+              "name": "Detect Magic",
+              "value": "Detect Magic",
+              "group": "Divination",
+              "description": "For the duration, you sense the presence of magical effects within 30 feet of yourself."
+            },
+            {
+              "name": "Disguise Self",
+              "value": "Disguise Self",
+              "group": "Illusion",
+              "description": "You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends."
+            },
+            {
+              "name": "Expeditious Retreat",
+              "value": "Expeditious Retreat",
+              "group": "Transmutation",
+              "description": "You take the Dash action, and until the spell ends, you can take that action again as a Bonus Action."
+            },
+            {
+              "name": "False Life",
+              "value": "False Life",
+              "group": "Necromancy",
+              "description": "You gain 2d4 + 4 Temporary Hit Points."
+            },
+            {
+              "name": "Feather Fall",
+              "value": "Feather Fall",
+              "group": "Transmutation",
+              "description": "Choose up to five falling creatures within range."
+            },
+            {
+              "name": "Find Familiar",
+              "value": "Find Familiar",
+              "group": "Conjuration",
+              "description": "You gain the service of a familiar, a spirit that takes an animal form you choose: or another Beast that has a Challenge Rating of 0."
+            },
+            {
+              "name": "Floating Disk",
+              "value": "Floating Disk",
+              "group": "Conjuration",
+              "description": "This spell creates a circular, horizontal plane of force, 3 feet in diameter and 1 inch thick, that floats 3 feet above the ground in an unoccupied space of your choice that you can see within range."
+            },
+            {
+              "name": "Fog Cloud",
+              "value": "Fog Cloud",
+              "group": "Conjuration",
+              "description": "You create a 20-foot-radius Sphere of fog centered on a point within range."
+            },
+            {
+              "name": "Grease",
+              "value": "Grease",
+              "group": "Conjuration",
+              "description": "Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into Difficult Terrain for the duration."
+            },
+            {
+              "name": "Hideous Laughter",
+              "value": "Hideous Laughter",
+              "group": "Enchantment",
+              "description": "One creature of your choice that you can see within range makes a Wisdom saving throw."
+            },
+            {
+              "name": "Ice Knife",
+              "value": "Ice Knife",
+              "group": "Conjuration",
+              "description": "You create a shard of ice and fling it at one creature within range."
+            },
+            {
+              "name": "Identify",
+              "value": "Identify",
+              "group": "Divination",
+              "description": "You touch an object throughout the spell’s casting."
+            },
+            {
+              "name": "Illusory Script",
+              "value": "Illusory Script",
+              "group": "Illusion",
+              "description": "You write on parchment, paper, or another suitable material and imbue it with an illusion that lasts for the duration."
+            },
+            {
+              "name": "Jump",
+              "value": "Jump",
+              "group": "Transmutation",
+              "description": "You touch a willing creature."
+            },
+            {
+              "name": "Longstrider",
+              "value": "Longstrider",
+              "group": "Transmutation",
+              "description": "You touch a creature."
+            },
+            {
+              "name": "Mage Armor",
+              "value": "Mage Armor",
+              "group": "Abjuration",
+              "description": "You touch a willing creature who isn’t wearing armor."
+            },
+            {
+              "name": "Magic Missile",
+              "value": "Magic Missile",
+              "group": "Evocation",
+              "description": "You create three glowing darts of magical force."
+            },
+            {
+              "name": "Protection from Evil and Good",
+              "value": "Protection from Evil and Good",
+              "group": "Abjuration",
+              "description": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead."
+            },
+            {
+              "name": "Ray of Sickness",
+              "value": "Ray of Sickness",
+              "group": "Necromancy",
+              "description": "You shoot a greenish ray at a creature within range."
+            },
+            {
+              "name": "Shield",
+              "value": "Shield",
+              "group": "Abjuration",
+              "description": "An imperceptible barrier of magical force protects you."
+            },
+            {
+              "name": "Silent Image",
+              "value": "Silent Image",
+              "group": "Illusion",
+              "description": "You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 15-foot Cube."
+            },
+            {
+              "name": "Sleep",
+              "value": "Sleep",
+              "group": "Enchantment",
+              "description": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at…"
+            },
+            {
+              "name": "Thunderwave",
+              "value": "Thunderwave",
+              "group": "Evocation",
+              "description": "You unleash a wave of thunderous energy."
+            },
+            {
+              "name": "Unseen Servant",
+              "value": "Unseen Servant",
+              "group": "Conjuration",
+              "description": "This spell creates an Invisible, mindless, shapeless, Medium force that performs simple tasks at your command until the spell ends."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "arcane",

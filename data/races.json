@@ -30,6 +30,7 @@
           "description": "When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest."
         }
       ],
+      "size_category": "Medium",
       "species_traits_display": "Draconic Ancestry, Breath Weapon, Damage Resistance, Darkvision, Draconic Flight"
     },
     "tags": [
@@ -66,6 +67,8 @@
           "description": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\n\nYou can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
         }
       ],
+      "size_category": "Medium",
+      "hit_points_per_level": 1,
       "species_traits_display": "Darkvision, Dwarven Resilience, Dwarven Toughness, Stonecunning"
     },
     "tags": [
@@ -106,7 +109,31 @@
           "description": "You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness."
         }
       ],
-      "species_traits_display": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+      "size_category": "Medium",
+      "species_traits_display": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance",
+      "pick_grants": [
+        {
+          "label": "Elf",
+          "count": 1,
+          "options": [
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "humanoid",
@@ -146,6 +173,7 @@
           "description": "You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny clockwork device (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
         }
       ],
+      "size_category": "Small",
       "species_traits_display": "Darkvision, Gnomish Cunning, Gnomish Lineage, Forest Gnome, Rock Gnome"
     },
     "tags": [
@@ -202,6 +230,7 @@
           "description": "You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity."
         }
       ],
+      "size_category": "Medium",
       "species_traits_display": "Giant Ancestry, Cloud’s Jaunt (Cloud Giant), Fire’s Burn (Fire Giant), Frost’s Chill (Frost Giant), Hill’s Tumble (Hill Giant), Stone’s Endurance (Stone Giant), Storm’s Thunder (Storm Giant), Large Form, Powerful Build"
     },
     "tags": [
@@ -238,6 +267,7 @@
           "description": "You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you."
         }
       ],
+      "size_category": "Small",
       "species_traits_display": "Brave, Halfling Nimbleness, Luck, Naturally Stealthy"
     },
     "tags": [
@@ -270,7 +300,106 @@
           "description": "You gain an Origin feat of your choice (see “Feats”). Skilled is recommended."
         }
       ],
-      "species_traits_display": "Resourceful, Skillful, Versatile"
+      "size_category": "Medium or Small",
+      "species_traits_display": "Resourceful, Skillful, Versatile",
+      "pick_grants": [
+        {
+          "label": "Human",
+          "count": 1,
+          "options": [
+            {
+              "name": "Acrobatics",
+              "value": "Acrobatics",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Animal Handling",
+              "value": "Animal Handling",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Arcana",
+              "value": "Arcana",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Athletics",
+              "value": "Athletics",
+              "description": "Strength."
+            },
+            {
+              "name": "Deception",
+              "value": "Deception",
+              "description": "Charisma."
+            },
+            {
+              "name": "History",
+              "value": "History",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Insight",
+              "value": "Insight",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Intimidation",
+              "value": "Intimidation",
+              "description": "Charisma."
+            },
+            {
+              "name": "Investigation",
+              "value": "Investigation",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Medicine",
+              "value": "Medicine",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Nature",
+              "value": "Nature",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Perception",
+              "value": "Perception",
+              "description": "Wisdom."
+            },
+            {
+              "name": "Performance",
+              "value": "Performance",
+              "description": "Charisma."
+            },
+            {
+              "name": "Persuasion",
+              "value": "Persuasion",
+              "description": "Charisma."
+            },
+            {
+              "name": "Religion",
+              "value": "Religion",
+              "description": "Intelligence."
+            },
+            {
+              "name": "Sleight of Hand",
+              "value": "Sleight of Hand",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Stealth",
+              "value": "Stealth",
+              "description": "Dexterity."
+            },
+            {
+              "name": "Survival",
+              "value": "Survival",
+              "description": "Wisdom."
+            }
+          ]
+        }
+      ]
     },
     "tags": [
       "humanoid",
@@ -301,6 +430,7 @@
           "description": "When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can’t do so again until you finish a Long Rest."
         }
       ],
+      "size_category": "Medium",
       "species_traits_display": "Adrenaline Rush, Darkvision, Relentless Endurance"
     },
     "tags": [
@@ -333,6 +463,7 @@
           "description": "You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish Legacy trait."
         }
       ],
+      "size_category": "Medium or Small",
       "species_traits_display": "Darkvision, Fiendish Legacy, Otherworldly Presence"
     },
     "tags": [

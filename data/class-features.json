@@ -119,7 +119,47 @@
     "properties": {
       "class": "Barbarian",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "barbarian",
@@ -311,7 +351,17 @@
     "properties": {
       "class": "Barbarian",
       "level": 20,
-      "kind": "feature"
+      "kind": "feature",
+      "increases": [
+        {
+          "by": 4,
+          "max": 25,
+          "fields": [
+            "str",
+            "con"
+          ]
+        }
+      ]
     },
     "tags": [
       "barbarian",
@@ -479,7 +529,47 @@
     "properties": {
       "class": "Bard",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "bard",
@@ -727,7 +817,47 @@
     "properties": {
       "class": "Cleric",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "cleric",
@@ -1025,7 +1155,47 @@
     "properties": {
       "class": "Druid",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "druid",
@@ -1323,7 +1493,51 @@
     "properties": {
       "class": "Fighter",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            6,
+            8,
+            12,
+            14,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            6,
+            8,
+            12,
+            14,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "fighter",
@@ -1687,7 +1901,47 @@
     "properties": {
       "class": "Monk",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "monk",
@@ -1911,7 +2165,17 @@
     "properties": {
       "class": "Monk",
       "level": 20,
-      "kind": "feature"
+      "kind": "feature",
+      "increases": [
+        {
+          "by": 4,
+          "max": 25,
+          "fields": [
+            "dex",
+            "wis"
+          ]
+        }
+      ]
     },
     "tags": [
       "monk",
@@ -2111,7 +2375,47 @@
     "properties": {
       "class": "Paladin",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "paladin",
@@ -2457,7 +2761,47 @@
     "properties": {
       "class": "Ranger",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "ranger",
@@ -2835,7 +3179,49 @@
     "properties": {
       "class": "Rogue",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            10,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            10,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "rogue",
@@ -3181,7 +3567,47 @@
     "properties": {
       "class": "Sorcerer",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "sorcerer",
@@ -3262,7 +3688,22 @@
       "class": "Sorcerer",
       "subclass": "Draconic Sorcery",
       "level": 3,
-      "kind": "feature"
+      "kind": "feature",
+      "increases": [
+        {
+          "by": 3,
+          "fields": [
+            "hp_max"
+          ]
+        },
+        {
+          "by": 1,
+          "from": 4,
+          "fields": [
+            "hp_max"
+          ]
+        }
+      ]
     },
     "tags": [
       "sorcerer",
@@ -3415,7 +3856,47 @@
     "properties": {
       "class": "Warlock",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "warlock",
@@ -3665,7 +4146,47 @@
     "properties": {
       "class": "Wizard",
       "level": 4,
-      "kind": "ability score"
+      "kind": "ability score",
+      "increases": [
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        {
+          "choose": 1,
+          "by": 1,
+          "max": 20,
+          "fields": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "at": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      ]
     },
     "tags": [
       "wizard",

@@ -68,8 +68,10 @@ test('a list has its plain twin, and a category field that draws it', () => {
     const keys = new Set(c.fields.map((f) => f.key));
     for (const x of data[c.slug]) {
       for (const [k, v] of Object.entries(x.properties)) {
-        // The class table's numbers are for code; its `levels` twin is for reading.
-        if (!Array.isArray(v) || k === 'level_table') continue;
+        // The class table's numbers, a feature's raises and what a new hero
+        // picks are for code; the
+        // table's `levels` twin and the feature's words are for reading.
+        if (!Array.isArray(v) || k === 'level_table' || k === 'increases' || k === 'pick_grants') continue;
         assert.equal(typeof x.properties[k + '_display'], 'string', `${c.slug}/${x.id} ${k}`);
         assert.ok(keys.has(k + '_display'), `${c.slug} has no field for ${k}`);
       }
@@ -177,4 +179,34 @@ test('each class has twenty levels, and its features name a real class and subcl
     if (p.subclass !== undefined) assert.ok(subclasses.get(p.class).has(p.subclass), id);
     assert.ok(p.level >= 1 && p.level <= 20, id);
   }
+});
+
+test('a class or subclass whose features change Armor Class without armor names the score it adds', () => {
+  const said = {}, set = {};
+  for (const { properties: p, description } of data['class-features']) {
+    const m = /base Armor Class equals 10 plus your Dexterity and (\w+) modifiers/.exec(description);
+    if (m) said[p.subclass || p.class] = m[1].slice(0, 3).toLowerCase();
+  }
+  for (const { name, properties: p } of data.classes) {
+    for (const [who, props] of [[name, p], ...p.subclasses.map((s) => [s.name, s])]) if (props.unarmored_defense) set[who] = props.unarmored_defense;
+  }
+  assert.deepEqual(set, { Barbarian: 'con', Monk: 'wis', 'Draconic Sorcery': 'cha' });
+  assert.deepEqual(set, said);
+});
+
+test('what only the maths reads stays off the hero builder, and Armor Class without armor is in words', () => {
+  const hero = manifest.entity_presets.find((p) => p.category === 'character');
+  const words = { str: 'Strength', dex: 'Dexterity', con: 'Constitution', int: 'Intelligence', wis: 'Wisdom', cha: 'Charisma' };
+  const seen = new Set();
+  for (const { properties: p } of data.classes) {
+    for (const props of [p, ...p.subclasses]) {
+      for (const [k, v] of Object.entries(props)) {
+        seen.add(k);
+        if (words[v]) assert.ok(hero.creator_hides.includes(k), `${k} would print "${v}"`);
+      }
+      const adds = props.unarmored_defense ? `10 + Dexterity + ${words[props.unarmored_defense]}` : props.armor_bonus ? `${10 + Number(props.armor_bonus)} + Dexterity` : undefined;
+      assert.equal(props.armor_class_without_armor, adds);
+    }
+  }
+  assert.deepEqual(hero.creator_hides.filter((k) => !seen.has(k)), [], 'a hidden name no class carries');
 });

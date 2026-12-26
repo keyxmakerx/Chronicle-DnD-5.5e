@@ -193,3 +193,20 @@ test('a class or subclass whose features change Armor Class without armor names 
   assert.deepEqual(set, { Barbarian: 'con', Monk: 'wis', 'Draconic Sorcery': 'cha' });
   assert.deepEqual(set, said);
 });
+
+test('what only the maths reads stays off the hero builder, and Armor Class without armor is in words', () => {
+  const hero = manifest.entity_presets.find((p) => p.category === 'character');
+  const words = { str: 'Strength', dex: 'Dexterity', con: 'Constitution', int: 'Intelligence', wis: 'Wisdom', cha: 'Charisma' };
+  const seen = new Set();
+  for (const { properties: p } of data.classes) {
+    for (const props of [p, ...p.subclasses]) {
+      for (const [k, v] of Object.entries(props)) {
+        seen.add(k);
+        if (words[v]) assert.ok(hero.creator_hides.includes(k), `${k} would print "${v}"`);
+      }
+      const adds = props.unarmored_defense ? `10 + Dexterity + ${words[props.unarmored_defense]}` : props.armor_bonus ? `${10 + Number(props.armor_bonus)} + Dexterity` : undefined;
+      assert.equal(props.armor_class_without_armor, adds);
+    }
+  }
+  assert.deepEqual(hero.creator_hides.filter((k) => !seen.has(k)), [], 'a hidden name no class carries');
+});

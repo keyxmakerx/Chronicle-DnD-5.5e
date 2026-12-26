@@ -288,6 +288,7 @@
       ],
       "levels_display": "Levels 1 to 20",
       "unarmored_defense": "con",
+      "armor_class_without_armor": "10 + Dexterity + Constitution",
       "pick_grants": [
         {
           "label": "Barbarian",
@@ -2897,6 +2898,7 @@
       ],
       "levels_display": "Levels 1 to 20",
       "unarmored_defense": "wis",
+      "armor_class_without_armor": "10 + Dexterity + Wisdom",
       "pick_grants": [
         {
           "label": "Monk",
@@ -4205,7 +4207,8 @@
         {
           "name": "Draconic Sorcery",
           "description": "Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons’ power. Or perhaps you handled a treasure taken from a dragon’s hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.",
-          "unarmored_defense": "cha"
+          "unarmored_defense": "cha",
+          "armor_class_without_armor": "10 + Dexterity + Charisma"
         }
       ],
       "level_table": [

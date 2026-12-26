@@ -231,6 +231,7 @@
         { "key": "player_name", "label": "Player Name", "type": "string" }
       ],
       "creator_order": ["class", "background", "race"],
+      "creator_hides": ["ability_arrays", "hit_die_average", "hit_die_max", "level_table", "unarmored_defense"],
       "creator_numbers": {
         "modifier": { "base": 10, "per": 2 },
         "characteristics": {
